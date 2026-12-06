@@ -1,313 +1,313 @@
 state,blood_type,method,week,lo,hi,n,calibration_year
-Johor,A,Gradient-boosted trees,1,-41.78027590136617,40.69915842341095,359,2025
-Johor,A,Gradient-boosted trees,2,-39.27035971719758,42.55376925936574,352,2025
+Johor,A,Gradient-boosted trees,1,-40.33365791878131,40.21472837225605,359,2025
+Johor,A,Gradient-boosted trees,2,-39.607503292640786,41.893920210530865,352,2025
 Johor,A,Recent weekday average,1,-47.31410256410257,55.80128205128207,359,2025
 Johor,A,Recent weekday average,2,-47.455128205128204,56.41666666666666,352,2025
 Johor,A,Same weekday last week,1,-73.0,59.0,359,2025
 Johor,A,Same weekday last week,2,-77.0,72.0,352,2025
-Johor,AB,Gradient-boosted trees,1,-14.129932039431253,15.695669974473873,359,2025
-Johor,AB,Gradient-boosted trees,2,-14.232831872805022,15.32574447196906,352,2025
+Johor,AB,Gradient-boosted trees,1,-14.19694861716934,15.52396266100017,359,2025
+Johor,AB,Gradient-boosted trees,2,-14.054857533504801,15.199475562276248,352,2025
 Johor,AB,Recent weekday average,1,-10.916666666666664,21.5,359,2025
 Johor,AB,Recent weekday average,2,-11.006410256410255,20.282051282051285,352,2025
 Johor,AB,Same weekday last week,1,-22.0,20.0,359,2025
 Johor,AB,Same weekday last week,2,-25.0,20.0,352,2025
-Johor,B,Gradient-boosted trees,1,-52.621631809306905,57.80905049971352,359,2025
-Johor,B,Gradient-boosted trees,2,-50.724713306270104,60.450905544470515,352,2025
+Johor,B,Gradient-boosted trees,1,-52.19194480791984,56.64886671015958,359,2025
+Johor,B,Gradient-boosted trees,2,-49.93102047363638,60.663307324373505,352,2025
 Johor,B,Recent weekday average,1,-53.301282051282044,81.05769230769229,359,2025
 Johor,B,Recent weekday average,2,-53.608974358974365,81.38461538461539,352,2025
 Johor,B,Same weekday last week,1,-83.0,73.0,359,2025
 Johor,B,Same weekday last week,2,-89.0,88.0,352,2025
-Johor,O,Gradient-boosted trees,1,-75.96364801243004,65.22175877123613,359,2025
-Johor,O,Gradient-boosted trees,2,-74.90785410551337,69.66783584763164,352,2025
+Johor,O,Gradient-boosted trees,1,-71.39418453812931,64.26784084318717,359,2025
+Johor,O,Gradient-boosted trees,2,-71.60539853288759,68.78498419338683,352,2025
 Johor,O,Recent weekday average,1,-76.89743589743591,91.12820512820514,359,2025
 Johor,O,Recent weekday average,2,-76.84615384615387,92.44871794871796,352,2025
 Johor,O,Same weekday last week,1,-118.0,99.0,359,2025
 Johor,O,Same weekday last week,2,-121.0,106.0,352,2025
-Kedah,A,Gradient-boosted trees,1,-25.870318571749692,28.52503589403453,359,2025
-Kedah,A,Gradient-boosted trees,2,-25.610553871289852,30.16806037891334,352,2025
+Kedah,A,Gradient-boosted trees,1,-26.13227750903286,29.052114076417922,359,2025
+Kedah,A,Gradient-boosted trees,2,-26.34996753506759,29.226683607202332,352,2025
 Kedah,A,Recent weekday average,1,-29.08333333333333,35.07692307692308,359,2025
 Kedah,A,Recent weekday average,2,-29.602564102564102,35.33974358974359,352,2025
 Kedah,A,Same weekday last week,1,-38.0,36.0,359,2025
 Kedah,A,Same weekday last week,2,-47.0,43.0,352,2025
-Kedah,AB,Gradient-boosted trees,1,-7.336104182977543,10.36754151825225,359,2025
-Kedah,AB,Gradient-boosted trees,2,-7.4347069234340495,10.60733170740292,352,2025
+Kedah,AB,Gradient-boosted trees,1,-7.317208939694627,10.177323536233732,359,2025
+Kedah,AB,Gradient-boosted trees,2,-7.317292888649149,10.210783981386953,352,2025
 Kedah,AB,Recent weekday average,1,-7.737179487179489,11.724358974358974,359,2025
 Kedah,AB,Recent weekday average,2,-7.7564102564102555,12.26923076923077,352,2025
 Kedah,AB,Same weekday last week,1,-13.0,11.0,359,2025
 Kedah,AB,Same weekday last week,2,-13.0,13.0,352,2025
-Kedah,B,Gradient-boosted trees,1,-29.40515630066517,34.7997468506307,359,2025
-Kedah,B,Gradient-boosted trees,2,-29.537226326902527,33.477098151386286,352,2025
+Kedah,B,Gradient-boosted trees,1,-29.84062667783425,33.54943642254514,359,2025
+Kedah,B,Gradient-boosted trees,2,-28.592985885930688,32.21274658690068,352,2025
 Kedah,B,Recent weekday average,1,-31.71794871794873,39.27564102564102,359,2025
 Kedah,B,Recent weekday average,2,-32.18589743589743,37.16025641025641,352,2025
 Kedah,B,Same weekday last week,1,-47.0,52.0,359,2025
 Kedah,B,Same weekday last week,2,-67.0,53.0,352,2025
-Kedah,O,Gradient-boosted trees,1,-44.866730086254165,50.61476058910023,359,2025
-Kedah,O,Gradient-boosted trees,2,-44.54057955670709,49.38318269704695,352,2025
+Kedah,O,Gradient-boosted trees,1,-45.947861349741544,49.022242679967405,359,2025
+Kedah,O,Gradient-boosted trees,2,-44.185265423827445,47.614481825685544,352,2025
 Kedah,O,Recent weekday average,1,-48.53846153846155,62.96794871794873,359,2025
 Kedah,O,Recent weekday average,2,-48.55769230769232,63.78205128205127,352,2025
 Kedah,O,Same weekday last week,1,-73.0,67.0,359,2025
 Kedah,O,Same weekday last week,2,-84.0,74.0,352,2025
-Kelantan,A,Gradient-boosted trees,1,-29.32196796599864,45.17170425968811,359,2025
-Kelantan,A,Gradient-boosted trees,2,-30.58360563769088,44.43902619164314,352,2025
+Kelantan,A,Gradient-boosted trees,1,-28.446980922293832,44.75727443439381,359,2025
+Kelantan,A,Gradient-boosted trees,2,-29.97345619684033,44.31517102961793,352,2025
 Kelantan,A,Recent weekday average,1,-28.371794871794876,48.91025641025641,359,2025
 Kelantan,A,Recent weekday average,2,-29.243589743589737,49.19230769230769,352,2025
 Kelantan,A,Same weekday last week,1,-56.0,60.0,359,2025
 Kelantan,A,Same weekday last week,2,-59.0,59.0,352,2025
-Kelantan,AB,Gradient-boosted trees,1,-9.123772367431897,10.620750692514449,359,2025
-Kelantan,AB,Gradient-boosted trees,2,-9.269939860273531,10.423744228243024,352,2025
+Kelantan,AB,Gradient-boosted trees,1,-9.243145102402849,10.874298228724232,359,2025
+Kelantan,AB,Gradient-boosted trees,2,-9.388102052944777,10.641912596305627,352,2025
 Kelantan,AB,Recent weekday average,1,-7.7756410256410255,12.858974358974358,359,2025
 Kelantan,AB,Recent weekday average,2,-7.7243589743589745,13.076923076923077,352,2025
 Kelantan,AB,Same weekday last week,1,-16.0,16.0,359,2025
 Kelantan,AB,Same weekday last week,2,-18.0,15.0,352,2025
-Kelantan,B,Gradient-boosted trees,1,-29.41715817931589,38.638517704222934,359,2025
-Kelantan,B,Gradient-boosted trees,2,-28.78157093782042,38.947020579447795,352,2025
+Kelantan,B,Gradient-boosted trees,1,-29.428050225189793,38.91278980547584,359,2025
+Kelantan,B,Gradient-boosted trees,2,-29.036049957433136,38.560812316896616,352,2025
 Kelantan,B,Recent weekday average,1,-26.397435897435898,46.58974358974359,359,2025
 Kelantan,B,Recent weekday average,2,-26.371794871794876,48.05769230769231,352,2025
 Kelantan,B,Same weekday last week,1,-53.0,56.0,359,2025
 Kelantan,B,Same weekday last week,2,-52.0,53.0,352,2025
-Kelantan,O,Gradient-boosted trees,1,-44.381262285834225,56.8658004508641,359,2025
-Kelantan,O,Gradient-boosted trees,2,-44.71748749752838,57.862132350185504,352,2025
+Kelantan,O,Gradient-boosted trees,1,-44.024600015734336,57.032854917004585,359,2025
+Kelantan,O,Gradient-boosted trees,2,-46.288569341517416,56.345795394097706,352,2025
 Kelantan,O,Recent weekday average,1,-36.480769230769226,64.89102564102564,359,2025
 Kelantan,O,Recent weekday average,2,-36.269230769230774,64.69871794871796,352,2025
 Kelantan,O,Same weekday last week,1,-88.0,80.0,359,2025
 Kelantan,O,Same weekday last week,2,-81.0,78.0,352,2025
-Melaka,A,Gradient-boosted trees,1,-37.326376047149495,30.51327528046255,359,2025
-Melaka,A,Gradient-boosted trees,2,-36.8104472315882,30.88623551390029,352,2025
+Melaka,A,Gradient-boosted trees,1,-38.19591305216906,30.61622453503375,359,2025
+Melaka,A,Gradient-boosted trees,2,-36.85298332697923,29.972926261211796,352,2025
 Melaka,A,Recent weekday average,1,-35.32051282051282,32.25,359,2025
 Melaka,A,Recent weekday average,2,-36.147435897435884,32.237179487179475,352,2025
 Melaka,A,Same weekday last week,1,-57.0,54.0,359,2025
 Melaka,A,Same weekday last week,2,-54.0,61.0,352,2025
-Melaka,AB,Gradient-boosted trees,1,-11.472354626749656,11.939077002391954,359,2025
-Melaka,AB,Gradient-boosted trees,2,-11.253840581304743,11.470662864742849,352,2025
+Melaka,AB,Gradient-boosted trees,1,-11.589753229597662,12.095277401768953,359,2025
+Melaka,AB,Gradient-boosted trees,2,-11.24752801194321,11.476798745681911,352,2025
 Melaka,AB,Recent weekday average,1,-11.506410256410255,12.570512820512818,359,2025
 Melaka,AB,Recent weekday average,2,-11.42307692307692,12.532051282051285,352,2025
 Melaka,AB,Same weekday last week,1,-19.0,19.0,359,2025
 Melaka,AB,Same weekday last week,2,-18.0,18.0,352,2025
-Melaka,B,Gradient-boosted trees,1,-42.39930974674962,36.666371951128525,359,2025
-Melaka,B,Gradient-boosted trees,2,-42.327033547280394,36.700175763934794,352,2025
+Melaka,B,Gradient-boosted trees,1,-42.12009393940036,36.417874125320964,359,2025
+Melaka,B,Gradient-boosted trees,2,-42.03375718121717,36.55290159023488,352,2025
 Melaka,B,Recent weekday average,1,-40.77564102564102,40.77564102564102,359,2025
 Melaka,B,Recent weekday average,2,-40.89743589743591,41.41025641025641,352,2025
 Melaka,B,Same weekday last week,1,-57.0,60.0,359,2025
 Melaka,B,Same weekday last week,2,-58.0,62.0,352,2025
-Melaka,O,Gradient-boosted trees,1,-67.96851119695168,50.47969690155597,359,2025
-Melaka,O,Gradient-boosted trees,2,-66.92284673045828,49.893260506336276,352,2025
+Melaka,O,Gradient-boosted trees,1,-67.95421854434832,50.63185429326472,359,2025
+Melaka,O,Gradient-boosted trees,2,-65.77987576827888,52.896251859751686,352,2025
 Melaka,O,Recent weekday average,1,-57.891025641025635,57.87179487179486,359,2025
 Melaka,O,Recent weekday average,2,-61.07051282051282,58.42948717948718,352,2025
 Melaka,O,Same weekday last week,1,-90.0,93.0,359,2025
 Melaka,O,Same weekday last week,2,-94.0,90.0,352,2025
-Negeri Sembilan,A,Gradient-boosted trees,1,-25.53297093905428,34.33923538789634,359,2025
-Negeri Sembilan,A,Gradient-boosted trees,2,-26.614246459075503,34.69588487060682,352,2025
+Negeri Sembilan,A,Gradient-boosted trees,1,-25.683783971318547,34.29615113553293,359,2025
+Negeri Sembilan,A,Gradient-boosted trees,2,-26.091600228600896,35.5892294490275,352,2025
 Negeri Sembilan,A,Recent weekday average,1,-26.525641025641022,40.82692307692308,359,2025
 Negeri Sembilan,A,Recent weekday average,2,-26.794871794871796,40.858974358974365,352,2025
 Negeri Sembilan,A,Same weekday last week,1,-47.0,43.0,359,2025
 Negeri Sembilan,A,Same weekday last week,2,-55.0,50.0,352,2025
-Negeri Sembilan,AB,Gradient-boosted trees,1,-11.84345367890834,11.409410855597102,359,2025
-Negeri Sembilan,AB,Gradient-boosted trees,2,-12.977532448231862,11.78329395653946,352,2025
+Negeri Sembilan,AB,Gradient-boosted trees,1,-11.799865708595881,11.385596242880867,359,2025
+Negeri Sembilan,AB,Gradient-boosted trees,2,-12.89116705801636,11.862357942492622,352,2025
 Negeri Sembilan,AB,Recent weekday average,1,-12.03846153846154,13.147435897435898,359,2025
 Negeri Sembilan,AB,Recent weekday average,2,-12.67948717948718,13.173076923076923,352,2025
 Negeri Sembilan,AB,Same weekday last week,1,-17.0,15.0,359,2025
 Negeri Sembilan,AB,Same weekday last week,2,-18.0,17.0,352,2025
-Negeri Sembilan,B,Gradient-boosted trees,1,-28.61032485228047,34.03426443263082,359,2025
-Negeri Sembilan,B,Gradient-boosted trees,2,-30.879955772869224,32.73262239544833,352,2025
+Negeri Sembilan,B,Gradient-boosted trees,1,-28.78528884048336,33.209234739214054,359,2025
+Negeri Sembilan,B,Gradient-boosted trees,2,-30.03205517726849,33.92663274674241,352,2025
 Negeri Sembilan,B,Recent weekday average,1,-28.243589743589737,37.91666666666667,359,2025
 Negeri Sembilan,B,Recent weekday average,2,-28.448717948717942,38.31410256410257,352,2025
 Negeri Sembilan,B,Same weekday last week,1,-48.0,47.0,359,2025
 Negeri Sembilan,B,Same weekday last week,2,-50.0,55.0,352,2025
-Negeri Sembilan,O,Gradient-boosted trees,1,-47.40693697248446,58.32462433421978,359,2025
-Negeri Sembilan,O,Gradient-boosted trees,2,-49.288059905002314,59.58907992571514,352,2025
+Negeri Sembilan,O,Gradient-boosted trees,1,-46.27021234085058,57.91263097683445,359,2025
+Negeri Sembilan,O,Gradient-boosted trees,2,-46.60131736985008,59.3288123896358,352,2025
 Negeri Sembilan,O,Recent weekday average,1,-41.27564102564102,70.65384615384616,359,2025
 Negeri Sembilan,O,Recent weekday average,2,-41.09615384615384,72.4551282051282,352,2025
 Negeri Sembilan,O,Same weekday last week,1,-78.0,71.0,359,2025
 Negeri Sembilan,O,Same weekday last week,2,-83.0,89.0,352,2025
-Pahang,A,Gradient-boosted trees,1,-41.16953526649519,36.33147551814437,359,2025
-Pahang,A,Gradient-boosted trees,2,-44.67255642267864,37.045968963063615,352,2025
+Pahang,A,Gradient-boosted trees,1,-42.45159906121356,36.11451037342596,359,2025
+Pahang,A,Gradient-boosted trees,2,-44.81347568235492,36.83354197434436,352,2025
 Pahang,A,Recent weekday average,1,-40.80769230769231,44.43589743589743,359,2025
 Pahang,A,Recent weekday average,2,-41.74358974358974,45.16025641025641,352,2025
 Pahang,A,Same weekday last week,1,-45.0,54.0,359,2025
 Pahang,A,Same weekday last week,2,-60.0,59.0,352,2025
-Pahang,AB,Gradient-boosted trees,1,-11.33040433076517,11.505100595772717,359,2025
-Pahang,AB,Gradient-boosted trees,2,-11.708655920291875,11.392555210500529,352,2025
+Pahang,AB,Gradient-boosted trees,1,-11.318406211651904,11.630587045910307,359,2025
+Pahang,AB,Gradient-boosted trees,2,-11.46367076788917,11.428720592898372,352,2025
 Pahang,AB,Recent weekday average,1,-10.551282051282051,14.160256410256412,359,2025
 Pahang,AB,Recent weekday average,2,-10.762820512820511,14.083333333333332,352,2025
 Pahang,AB,Same weekday last week,1,-16.0,14.0,359,2025
 Pahang,AB,Same weekday last week,2,-19.0,17.0,352,2025
-Pahang,B,Gradient-boosted trees,1,-39.7121968660085,35.68774086328784,359,2025
-Pahang,B,Gradient-boosted trees,2,-40.640219439527584,37.27740457144931,352,2025
+Pahang,B,Gradient-boosted trees,1,-39.506778565246776,35.63673646775817,359,2025
+Pahang,B,Gradient-boosted trees,2,-41.46341405738116,37.18994362177435,352,2025
 Pahang,B,Recent weekday average,1,-33.17948717948718,45.121794871794876,359,2025
 Pahang,B,Recent weekday average,2,-34.19230769230769,45.07051282051282,352,2025
 Pahang,B,Same weekday last week,1,-54.0,51.0,359,2025
 Pahang,B,Same weekday last week,2,-56.0,67.0,352,2025
-Pahang,O,Gradient-boosted trees,1,-60.16840795927362,47.07030669324584,359,2025
-Pahang,O,Gradient-boosted trees,2,-61.30117933993728,45.25163289531477,352,2025
+Pahang,O,Gradient-boosted trees,1,-59.01609765247838,47.921066640726565,359,2025
+Pahang,O,Gradient-boosted trees,2,-61.38477910364611,46.73587905098927,352,2025
 Pahang,O,Recent weekday average,1,-55.18589743589746,66.08333333333334,359,2025
 Pahang,O,Recent weekday average,2,-55.71794871794873,66.93589743589743,352,2025
 Pahang,O,Same weekday last week,1,-75.0,79.0,359,2025
 Pahang,O,Same weekday last week,2,-80.0,91.0,352,2025
-Perak,A,Gradient-boosted trees,1,-62.35332542383861,55.36837559752283,359,2025
-Perak,A,Gradient-boosted trees,2,-62.21901384885166,52.612977740009825,352,2025
+Perak,A,Gradient-boosted trees,1,-63.87628601593974,54.078772566580994,359,2025
+Perak,A,Gradient-boosted trees,2,-63.11104473370051,54.51201928853936,352,2025
 Perak,A,Recent weekday average,1,-55.205128205128204,59.21153846153845,359,2025
 Perak,A,Recent weekday average,2,-55.15384615384616,60.77564102564102,352,2025
 Perak,A,Same weekday last week,1,-87.0,92.0,359,2025
 Perak,A,Same weekday last week,2,-81.0,85.0,352,2025
-Perak,AB,Gradient-boosted trees,1,-18.241570983486675,17.279924315592112,359,2025
-Perak,AB,Gradient-boosted trees,2,-19.304882811804248,18.523817477693456,352,2025
+Perak,AB,Gradient-boosted trees,1,-18.289253950822655,17.259789484632485,359,2025
+Perak,AB,Gradient-boosted trees,2,-19.417893599255166,17.66528269404192,352,2025
 Perak,AB,Recent weekday average,1,-18.705128205128204,18.858974358974358,359,2025
 Perak,AB,Recent weekday average,2,-18.83974358974359,18.97435897435897,352,2025
 Perak,AB,Same weekday last week,1,-24.0,30.0,359,2025
 Perak,AB,Same weekday last week,2,-24.0,28.0,352,2025
-Perak,B,Gradient-boosted trees,1,-69.16143323419283,61.49765166129458,359,2025
-Perak,B,Gradient-boosted trees,2,-67.14208778447517,58.809567947430054,352,2025
+Perak,B,Gradient-boosted trees,1,-69.48526930435384,61.43686862450417,359,2025
+Perak,B,Gradient-boosted trees,2,-67.83404760393512,60.38753738979983,352,2025
 Perak,B,Recent weekday average,1,-60.12820512820514,70.07692307692307,359,2025
 Perak,B,Recent weekday average,2,-61.08974358974359,70.36538461538461,352,2025
 Perak,B,Same weekday last week,1,-100.0,102.0,359,2025
 Perak,B,Same weekday last week,2,-85.0,92.0,352,2025
-Perak,O,Gradient-boosted trees,1,-103.88589136435212,87.91279396162804,359,2025
-Perak,O,Gradient-boosted trees,2,-104.36258027008284,85.00972854042749,352,2025
+Perak,O,Gradient-boosted trees,1,-104.0603187703494,90.54466154674884,359,2025
+Perak,O,Gradient-boosted trees,2,-105.22995261769364,88.30497687722277,352,2025
 Perak,O,Recent weekday average,1,-86.974358974359,90.75641025641022,359,2025
 Perak,O,Recent weekday average,2,-90.78846153846155,92.40384615384613,352,2025
 Perak,O,Same weekday last week,1,-137.0,138.0,359,2025
 Perak,O,Same weekday last week,2,-131.0,148.0,352,2025
-Pulau Pinang,A,Gradient-boosted trees,1,-39.486224856290846,44.0860124315966,359,2025
-Pulau Pinang,A,Gradient-boosted trees,2,-39.556753113034006,42.47190689222063,352,2025
+Pulau Pinang,A,Gradient-boosted trees,1,-39.618531368720085,43.75646186807907,359,2025
+Pulau Pinang,A,Gradient-boosted trees,2,-39.597481216363946,42.77423391555726,352,2025
 Pulau Pinang,A,Recent weekday average,1,-39.076923076923066,51.7371794871795,359,2025
 Pulau Pinang,A,Recent weekday average,2,-38.46153846153845,51.60256410256409,352,2025
 Pulau Pinang,A,Same weekday last week,1,-58.0,70.0,359,2025
 Pulau Pinang,A,Same weekday last week,2,-71.0,76.0,352,2025
-Pulau Pinang,AB,Gradient-boosted trees,1,-15.529834430799994,13.072987276364202,359,2025
-Pulau Pinang,AB,Gradient-boosted trees,2,-14.89709861851994,13.04086836369364,352,2025
+Pulau Pinang,AB,Gradient-boosted trees,1,-15.552523637026084,13.14982242427925,359,2025
+Pulau Pinang,AB,Gradient-boosted trees,2,-15.009192567315246,12.618934862167393,352,2025
 Pulau Pinang,AB,Recent weekday average,1,-16.07692307692308,16.16025641025641,359,2025
 Pulau Pinang,AB,Recent weekday average,2,-15.564102564102562,16.480769230769234,352,2025
 Pulau Pinang,AB,Same weekday last week,1,-19.0,20.0,359,2025
 Pulau Pinang,AB,Same weekday last week,2,-21.0,24.0,352,2025
-Pulau Pinang,B,Gradient-boosted trees,1,-52.34989444092639,34.10051056339921,359,2025
-Pulau Pinang,B,Gradient-boosted trees,2,-53.288697232918054,35.99665309112663,352,2025
+Pulau Pinang,B,Gradient-boosted trees,1,-52.32670177499429,35.293146959446915,359,2025
+Pulau Pinang,B,Gradient-boosted trees,2,-52.6094120946787,35.58652997732946,352,2025
 Pulau Pinang,B,Recent weekday average,1,-48.72435897435895,54.12820512820514,359,2025
 Pulau Pinang,B,Recent weekday average,2,-49.455128205128204,54.65384615384616,352,2025
 Pulau Pinang,B,Same weekday last week,1,-71.0,66.0,359,2025
 Pulau Pinang,B,Same weekday last week,2,-77.0,85.0,352,2025
-Pulau Pinang,O,Gradient-boosted trees,1,-81.87623304954923,73.51739066700816,359,2025
-Pulau Pinang,O,Gradient-boosted trees,2,-80.93506392596248,76.6879570406719,352,2025
+Pulau Pinang,O,Gradient-boosted trees,1,-79.88136959319417,74.77525041412969,359,2025
+Pulau Pinang,O,Gradient-boosted trees,2,-79.68439833842183,77.47492529873205,352,2025
 Pulau Pinang,O,Recent weekday average,1,-72.94230769230768,84.7371794871795,359,2025
 Pulau Pinang,O,Recent weekday average,2,-73.02564102564105,86.68589743589746,352,2025
 Pulau Pinang,O,Same weekday last week,1,-98.0,111.0,359,2025
 Pulau Pinang,O,Same weekday last week,2,-111.0,123.0,352,2025
-Sabah,A,Gradient-boosted trees,1,-56.06233007302205,48.8397542669683,359,2025
-Sabah,A,Gradient-boosted trees,2,-55.198138072571254,49.28594620338981,352,2025
+Sabah,A,Gradient-boosted trees,1,-56.5878263459374,49.81348671087747,359,2025
+Sabah,A,Gradient-boosted trees,2,-55.719919720368694,47.799227487353846,352,2025
 Sabah,A,Recent weekday average,1,-57.22435897435898,56.91666666666666,359,2025
 Sabah,A,Recent weekday average,2,-57.30769230769229,57.705128205128204,352,2025
 Sabah,A,Same weekday last week,1,-68.0,80.0,359,2025
 Sabah,A,Same weekday last week,2,-76.0,84.0,352,2025
-Sabah,AB,Gradient-boosted trees,1,-19.204715572278587,20.507641558991615,359,2025
-Sabah,AB,Gradient-boosted trees,2,-19.96988337097227,21.562197254274338,352,2025
+Sabah,AB,Gradient-boosted trees,1,-19.123689096125844,20.538426338138308,359,2025
+Sabah,AB,Gradient-boosted trees,2,-20.046435619658403,21.36383946093197,352,2025
 Sabah,AB,Recent weekday average,1,-18.269230769230766,22.506410256410263,359,2025
 Sabah,AB,Recent weekday average,2,-18.33974358974359,23.44871794871795,352,2025
 Sabah,AB,Same weekday last week,1,-22.0,27.0,359,2025
 Sabah,AB,Same weekday last week,2,-25.0,25.0,352,2025
-Sabah,B,Gradient-boosted trees,1,-65.47485335820076,53.719165208466535,359,2025
-Sabah,B,Gradient-boosted trees,2,-66.86360803277077,56.554302849888984,352,2025
+Sabah,B,Gradient-boosted trees,1,-64.01569502698578,54.281112173268696,359,2025
+Sabah,B,Gradient-boosted trees,2,-66.25014568217964,55.76870305251532,352,2025
 Sabah,B,Recent weekday average,1,-66.00641025641025,66.68589743589743,359,2025
 Sabah,B,Recent weekday average,2,-65.05769230769229,66.68589743589746,352,2025
 Sabah,B,Same weekday last week,1,-72.0,80.0,359,2025
 Sabah,B,Same weekday last week,2,-86.0,101.0,352,2025
-Sabah,O,Gradient-boosted trees,1,-118.10486361397295,94.08031560546459,359,2025
-Sabah,O,Gradient-boosted trees,2,-120.11833568453534,98.64796848178685,352,2025
+Sabah,O,Gradient-boosted trees,1,-114.76663676052982,94.89956586300451,359,2025
+Sabah,O,Gradient-boosted trees,2,-116.67331875487253,99.54296028980065,352,2025
 Sabah,O,Recent weekday average,1,-121.80769230769232,124.70512820512823,359,2025
 Sabah,O,Recent weekday average,2,-115.9230769230769,127.94230769230768,352,2025
 Sabah,O,Same weekday last week,1,-133.0,160.0,359,2025
 Sabah,O,Same weekday last week,2,-167.0,204.0,352,2025
-Sarawak,A,Gradient-boosted trees,1,-41.148673980018714,42.07701876966655,359,2025
-Sarawak,A,Gradient-boosted trees,2,-41.346701174973674,43.038909548831214,352,2025
+Sarawak,A,Gradient-boosted trees,1,-42.249624975340794,40.873601048399905,359,2025
+Sarawak,A,Gradient-boosted trees,2,-41.36782168338573,42.6177461252239,352,2025
 Sarawak,A,Recent weekday average,1,-48.03846153846155,51.769230769230745,359,2025
 Sarawak,A,Recent weekday average,2,-48.96794871794873,52.858974358974365,352,2025
 Sarawak,A,Same weekday last week,1,-64.0,60.0,359,2025
 Sarawak,A,Same weekday last week,2,-82.0,84.0,352,2025
-Sarawak,AB,Gradient-boosted trees,1,-12.663586546827084,18.283558843545386,359,2025
-Sarawak,AB,Gradient-boosted trees,2,-12.976773558428633,18.85786226111866,352,2025
+Sarawak,AB,Gradient-boosted trees,1,-12.454142490623383,18.543380808369946,359,2025
+Sarawak,AB,Gradient-boosted trees,2,-12.670650977562907,18.776154771479625,352,2025
 Sarawak,AB,Recent weekday average,1,-15.897435897435898,20.73717948717949,359,2025
 Sarawak,AB,Recent weekday average,2,-16.032051282051285,20.73717948717949,352,2025
 Sarawak,AB,Same weekday last week,1,-23.0,24.0,359,2025
 Sarawak,AB,Same weekday last week,2,-28.0,27.0,352,2025
-Sarawak,B,Gradient-boosted trees,1,-52.25920436203512,50.3780496392645,359,2025
-Sarawak,B,Gradient-boosted trees,2,-54.63433967220925,49.78154055992451,352,2025
+Sarawak,B,Gradient-boosted trees,1,-52.060605907984495,50.45168640198426,359,2025
+Sarawak,B,Gradient-boosted trees,2,-53.395924081832135,50.45580200494143,352,2025
 Sarawak,B,Recent weekday average,1,-58.58974358974359,70.71153846153845,359,2025
 Sarawak,B,Recent weekday average,2,-59.99358974358975,70.02564102564102,352,2025
 Sarawak,B,Same weekday last week,1,-80.0,71.0,359,2025
 Sarawak,B,Same weekday last week,2,-104.0,100.0,352,2025
-Sarawak,O,Gradient-boosted trees,1,-76.64027905579292,66.28898501433105,359,2025
-Sarawak,O,Gradient-boosted trees,2,-77.54317590267578,62.77369242553601,352,2025
+Sarawak,O,Gradient-boosted trees,1,-76.43067449953094,68.08467107565053,359,2025
+Sarawak,O,Gradient-boosted trees,2,-74.08234819428145,67.7792558043659,352,2025
 Sarawak,O,Recent weekday average,1,-76.4230769230769,92.06410256410254,359,2025
 Sarawak,O,Recent weekday average,2,-76.7371794871795,90.29487179487177,352,2025
 Sarawak,O,Same weekday last week,1,-109.0,112.0,359,2025
 Sarawak,O,Same weekday last week,2,-134.0,160.0,352,2025
-Selangor,A,Gradient-boosted trees,1,-42.96183075653934,39.89195099837971,359,2025
-Selangor,A,Gradient-boosted trees,2,-46.116756064293355,40.24943447639468,352,2025
+Selangor,A,Gradient-boosted trees,1,-42.32388525633931,39.90337077156471,359,2025
+Selangor,A,Gradient-boosted trees,2,-44.46656591404698,38.63607192886559,352,2025
 Selangor,A,Recent weekday average,1,-37.5,48.82051282051282,359,2025
 Selangor,A,Recent weekday average,2,-36.5,49.076923076923094,352,2025
 Selangor,A,Same weekday last week,1,-68.0,73.0,359,2025
 Selangor,A,Same weekday last week,2,-51.0,58.0,352,2025
-Selangor,AB,Gradient-boosted trees,1,-16.379346352003857,15.045351670230133,359,2025
-Selangor,AB,Gradient-boosted trees,2,-17.802138306858517,15.539269079419078,352,2025
+Selangor,AB,Gradient-boosted trees,1,-16.53639440690435,14.542526733210352,359,2025
+Selangor,AB,Gradient-boosted trees,2,-17.551211963860226,15.293960269626574,352,2025
 Selangor,AB,Recent weekday average,1,-17.108974358974358,17.807692307692307,359,2025
 Selangor,AB,Recent weekday average,2,-17.307692307692307,17.814102564102562,352,2025
 Selangor,AB,Same weekday last week,1,-22.0,20.0,359,2025
 Selangor,AB,Same weekday last week,2,-27.0,25.0,352,2025
-Selangor,B,Gradient-boosted trees,1,-45.09174082346064,38.59550338220072,359,2025
-Selangor,B,Gradient-boosted trees,2,-47.54648202995145,39.89964406715879,352,2025
+Selangor,B,Gradient-boosted trees,1,-45.83826640117968,38.42836080637403,359,2025
+Selangor,B,Gradient-boosted trees,2,-46.562244341575166,39.22938050724707,352,2025
 Selangor,B,Recent weekday average,1,-34.44230769230768,50.37179487179486,359,2025
 Selangor,B,Recent weekday average,2,-32.59615384615384,50.77564102564102,352,2025
 Selangor,B,Same weekday last week,1,-69.0,71.0,359,2025
 Selangor,B,Same weekday last week,2,-55.0,61.0,352,2025
-Selangor,O,Gradient-boosted trees,1,-67.60396105519999,64.67801729265273,359,2025
-Selangor,O,Gradient-boosted trees,2,-72.73171966589291,64.1198899883579,352,2025
+Selangor,O,Gradient-boosted trees,1,-70.52593374652093,66.19697859212619,359,2025
+Selangor,O,Gradient-boosted trees,2,-74.10497705546925,65.8016804465924,352,2025
 Selangor,O,Recent weekday average,1,-53.50641025641028,86.90384615384619,359,2025
 Selangor,O,Recent weekday average,2,-52.71153846153845,87.85897435897436,352,2025
 Selangor,O,Same weekday last week,1,-114.0,131.0,359,2025
 Selangor,O,Same weekday last week,2,-92.0,94.0,352,2025
-Terengganu,A,Gradient-boosted trees,1,-23.36195716409358,35.02249849263511,359,2025
-Terengganu,A,Gradient-boosted trees,2,-23.99391132773279,36.59775090002266,352,2025
-Terengganu,A,Recent weekday average,1,-21.99358974358975,44.967948717948715,359,2025
-Terengganu,A,Recent weekday average,2,-22.070512820512818,45.86538461538461,352,2025
+Terengganu,A,Gradient-boosted trees,1,-24.349946658286058,34.844655683742545,359,2025
+Terengganu,A,Gradient-boosted trees,2,-24.551898412263114,35.396508164823814,352,2025
+Terengganu,A,Recent weekday average,1,-22.0,44.96153846153845,359,2025
+Terengganu,A,Recent weekday average,2,-22.07692307692308,45.858974358974365,352,2025
 Terengganu,A,Same weekday last week,1,-44.0,42.0,359,2025
 Terengganu,A,Same weekday last week,2,-57.0,59.0,352,2025
-Terengganu,AB,Gradient-boosted trees,1,-8.789322137324461,10.672695362527513,359,2025
-Terengganu,AB,Gradient-boosted trees,2,-9.21408941503677,10.104090777277268,352,2025
+Terengganu,AB,Gradient-boosted trees,1,-8.61428819459353,10.611420705574702,359,2025
+Terengganu,AB,Gradient-boosted trees,2,-9.035124313061178,10.070693290428814,352,2025
 Terengganu,AB,Recent weekday average,1,-8.891025641025642,13.153846153846153,359,2025
 Terengganu,AB,Recent weekday average,2,-8.967948717948719,12.929487179487179,352,2025
 Terengganu,AB,Same weekday last week,1,-15.0,14.0,359,2025
 Terengganu,AB,Same weekday last week,2,-17.0,16.0,352,2025
-Terengganu,B,Gradient-boosted trees,1,-29.000669291918086,34.20497947858253,359,2025
-Terengganu,B,Gradient-boosted trees,2,-29.50083028164336,36.119569546649615,352,2025
-Terengganu,B,Recent weekday average,1,-24.230769230769226,46.76282051282051,359,2025
-Terengganu,B,Recent weekday average,2,-24.801282051282044,47.01282051282051,352,2025
+Terengganu,B,Gradient-boosted trees,1,-29.34519411309583,34.75987218684651,359,2025
+Terengganu,B,Gradient-boosted trees,2,-29.560251232656412,35.45500227579544,352,2025
+Terengganu,B,Recent weekday average,1,-24.224358974358978,46.769230769230774,359,2025
+Terengganu,B,Recent weekday average,2,-24.794871794871796,47.019230769230774,352,2025
 Terengganu,B,Same weekday last week,1,-43.0,42.0,359,2025
 Terengganu,B,Same weekday last week,2,-60.0,56.0,352,2025
-Terengganu,O,Gradient-boosted trees,1,-37.84879692583647,56.62334773000629,359,2025
-Terengganu,O,Gradient-boosted trees,2,-37.19914785305613,58.72777520537355,352,2025
-Terengganu,O,Recent weekday average,1,-35.87179487179486,67.9230769230769,359,2025
-Terengganu,O,Recent weekday average,2,-37.173076923076934,68.36538461538461,352,2025
+Terengganu,O,Gradient-boosted trees,1,-38.38165608541655,56.38493062585022,359,2025
+Terengganu,O,Gradient-boosted trees,2,-37.375487942527684,58.434045119690666,352,2025
+Terengganu,O,Recent weekday average,1,-35.87179487179486,67.92948717948718,359,2025
+Terengganu,O,Recent weekday average,2,-37.173076923076934,68.37179487179486,352,2025
 Terengganu,O,Same weekday last week,1,-57.0,69.0,359,2025
 Terengganu,O,Same weekday last week,2,-76.0,84.0,352,2025
-W.P. Kuala Lumpur,A,Gradient-boosted trees,1,-168.1702309673915,135.05878208581817,359,2025
-W.P. Kuala Lumpur,A,Gradient-boosted trees,2,-163.08681637656514,139.08518016738867,352,2025
+W.P. Kuala Lumpur,A,Gradient-boosted trees,1,-166.53235635739316,145.4800140864686,359,2025
+W.P. Kuala Lumpur,A,Gradient-boosted trees,2,-162.70948646431384,144.6955785402322,352,2025
 W.P. Kuala Lumpur,A,Recent weekday average,1,-164.9038461538462,225.56410256410254,359,2025
 W.P. Kuala Lumpur,A,Recent weekday average,2,-168.301282051282,231.03205128205127,352,2025
 W.P. Kuala Lumpur,A,Same weekday last week,1,-219.0,214.0,359,2025
 W.P. Kuala Lumpur,A,Same weekday last week,2,-251.0,240.0,352,2025
-W.P. Kuala Lumpur,AB,Gradient-boosted trees,1,-94.93442682319233,56.84372254399301,359,2025
-W.P. Kuala Lumpur,AB,Gradient-boosted trees,2,-106.7593703280601,63.07003723147699,352,2025
+W.P. Kuala Lumpur,AB,Gradient-boosted trees,1,-95.08728639346435,57.5502386482697,359,2025
+W.P. Kuala Lumpur,AB,Gradient-boosted trees,2,-107.53288860268503,62.28136095692861,352,2025
 W.P. Kuala Lumpur,AB,Recent weekday average,1,-117.56410256410257,64.80128205128204,359,2025
 W.P. Kuala Lumpur,AB,Recent weekday average,2,-118.02564102564105,64.69871794871796,352,2025
 W.P. Kuala Lumpur,AB,Same weekday last week,1,-96.0,110.0,359,2025
 W.P. Kuala Lumpur,AB,Same weekday last week,2,-148.0,149.0,352,2025
-W.P. Kuala Lumpur,B,Gradient-boosted trees,1,-162.72508349981263,161.6195807264544,359,2025
-W.P. Kuala Lumpur,B,Gradient-boosted trees,2,-154.453649623739,165.2446469114543,352,2025
-W.P. Kuala Lumpur,B,Recent weekday average,1,-183.78205128205127,228.67948717948707,359,2025
-W.P. Kuala Lumpur,B,Recent weekday average,2,-186.37179487179492,239.54487179487182,352,2025
+W.P. Kuala Lumpur,B,Gradient-boosted trees,1,-164.43765398505752,165.18945668240917,359,2025
+W.P. Kuala Lumpur,B,Gradient-boosted trees,2,-155.19304117291836,159.82662616782886,352,2025
+W.P. Kuala Lumpur,B,Recent weekday average,1,-183.78846153846143,228.6730769230769,359,2025
+W.P. Kuala Lumpur,B,Recent weekday average,2,-186.37820512820508,239.53846153846143,352,2025
 W.P. Kuala Lumpur,B,Same weekday last week,1,-214.0,241.0,359,2025
 W.P. Kuala Lumpur,B,Same weekday last week,2,-265.0,291.0,352,2025
-W.P. Kuala Lumpur,O,Gradient-boosted trees,1,-233.26685178335265,235.77717020985187,359,2025
-W.P. Kuala Lumpur,O,Gradient-boosted trees,2,-219.73458751339263,248.72936625012744,352,2025
-W.P. Kuala Lumpur,O,Recent weekday average,1,-275.68589743589746,344.48076923076906,359,2025
-W.P. Kuala Lumpur,O,Recent weekday average,2,-280.8076923076924,350.3974358974358,352,2025
-W.P. Kuala Lumpur,O,Same weekday last week,1,-334.0,374.0,359,2025
+W.P. Kuala Lumpur,O,Gradient-boosted trees,1,-226.2070610757355,242.58228057826796,359,2025
+W.P. Kuala Lumpur,O,Gradient-boosted trees,2,-218.0270396663077,249.7471382046756,352,2025
+W.P. Kuala Lumpur,O,Recent weekday average,1,-275.6794871794873,344.48717948717945,359,2025
+W.P. Kuala Lumpur,O,Recent weekday average,2,-280.801282051282,350.4038461538462,352,2025
+W.P. Kuala Lumpur,O,Same weekday last week,1,-335.0,374.0,359,2025
 W.P. Kuala Lumpur,O,Same weekday last week,2,-384.0,378.0,352,2025
