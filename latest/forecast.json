@@ -1,11 +1,11 @@
 {
- "issued": "2026-12-08",
+ "issued": "2026-12-09",
  "method": "Gradient-boosted trees",
  "range_level": 0.8,
  "calibration_year": 2025,
  "bulletin": {
-  "en": "Data to Tue 8 Dec 2026. For Wed 9 Dec 2026 to Tue 15 Dec 2026, 12 states and Kuala Lumpur are expected to collect about 11,457 donations in total. No state or blood group is expected to have a low week. Public holiday ahead: Birthday of The Sultan of Selangor on Fri 11 Dec 2026 (1 state). These are forecasts of donations collected, not of blood stock or hospital demand.",
-  "ms": "Data sehingga Selasa 8 Disember 2026. Bagi tempoh Rabu 9 Disember 2026 hingga Selasa 15 Disember 2026, 12 negeri dan Kuala Lumpur dijangka mengumpul kira-kira 11,457 derma darah secara keseluruhan. Tiada negeri atau kumpulan darah yang dijangka mengalami minggu yang rendah. Cuti umum akan datang: Hari Keputeraan Sultan Selangor pada Jumaat 11 Disember 2026 (1 negeri). Ini ialah ramalan jumlah derma yang dikumpul, bukan ramalan stok darah atau permintaan hospital."
+  "en": "Data to Wed 9 Dec 2026. For Thu 10 Dec 2026 to Wed 16 Dec 2026, 12 states and Kuala Lumpur are expected to collect about 11,478 donations in total. No state or blood group is expected to have a low week. Public holiday ahead: Birthday of The Sultan of Selangor on Fri 11 Dec 2026 (1 state). These are forecasts of donations collected, not of blood stock or hospital demand.",
+  "ms": "Data sehingga Rabu 9 Disember 2026. Bagi tempoh Khamis 10 Disember 2026 hingga Rabu 16 Disember 2026, 12 negeri dan Kuala Lumpur dijangka mengumpul kira-kira 11,478 derma darah secara keseluruhan. Tiada negeri atau kumpulan darah yang dijangka mengalami minggu yang rendah. Cuti umum akan datang: Hari Keputeraan Sultan Selangor pada Jumaat 11 Disember 2026 (1 negeri). Ini ialah ramalan jumlah derma yang dikumpul, bukan ramalan stok darah atau permintaan hospital."
  },
  "holidays": [
   {
@@ -19,179 +19,170 @@
   {
    "state": "Johor",
    "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 28.3,
-   "low": 13.9,
-   "high": 41.7
-  },
-  {
-   "state": "Johor",
-   "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 28.4,
    "low": 14.1,
-   "high": 41.8
+   "high": 41.9
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 14.2,
+   "h": 2,
+   "forecast": 14.1,
    "low": 0.0,
-   "high": 27.6
+   "high": 27.5
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 40.6,
-   "low": 26.2,
-   "high": 54.0
+   "low": 26.3,
+   "high": 54.1
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 57.9,
-   "low": 43.6,
-   "high": 71.4
+   "h": 4,
+   "forecast": 57.6,
+   "low": 43.3,
+   "high": 71.1
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 23.8,
-   "low": 9.4,
-   "high": 37.2
+   "h": 5,
+   "forecast": 23.9,
+   "low": 9.6,
+   "high": 37.3
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 30.2,
-   "low": 15.9,
-   "high": 43.6
+   "h": 6,
+   "forecast": 30.3,
+   "low": 16.0,
+   "high": 43.7
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 28.7,
-   "low": 14.5,
+   "low": 14.4,
    "high": 42.1
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 28.6,
-   "low": 14.5,
-   "high": 42.0
+   "h": 8,
+   "forecast": 28.7,
+   "low": 14.6,
+   "high": 42.1
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 14.3,
+   "h": 9,
+   "forecast": 14.2,
    "low": 0.1,
-   "high": 27.7
+   "high": 27.6
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 40.3,
-   "low": 26.2,
-   "high": 53.7
+   "h": 10,
+   "forecast": 40.2,
+   "low": 26.1,
+   "high": 53.6
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 56.6,
    "low": 42.4,
-   "high": 70.0
+   "high": 69.9
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 24.8,
-   "low": 10.6,
-   "high": 38.1
+   "h": 12,
+   "forecast": 24.2,
+   "low": 10.0,
+   "high": 37.5
   },
   {
    "state": "Johor",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 28.3,
-   "low": 14.1,
-   "high": 41.7
+   "h": 13,
+   "forecast": 28.2,
+   "low": 14.0,
+   "high": 41.6
   },
   {
    "state": "Johor",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 6.0,
-   "low": 1.3,
-   "high": 10.6
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 25.9,
+   "low": 11.7,
+   "high": 39.3
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 7.0,
+   "h": 1,
+   "forecast": 7.1,
    "low": 2.4,
-   "high": 11.6
+   "high": 11.7
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 3.4,
+   "h": 2,
+   "forecast": 3.3,
    "low": 0.0,
-   "high": 8.0
+   "high": 7.9
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 9.1,
-   "low": 4.4,
-   "high": 13.7
+   "h": 3,
+   "forecast": 8.9,
+   "low": 4.3,
+   "high": 13.5
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 11.9,
-   "low": 7.2,
-   "high": 16.5
+   "low": 7.3,
+   "high": 16.6
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 6.2,
    "low": 1.5,
    "high": 10.8
@@ -200,7 +191,7 @@
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 7.8,
    "low": 3.2,
    "high": 12.4
@@ -209,16 +200,16 @@
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 6.0,
-   "low": 1.4,
-   "high": 10.4
+   "low": 1.3,
+   "high": 10.6
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 7.0,
    "low": 2.4,
    "high": 11.4
@@ -227,8 +218,8 @@
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 3.4,
+   "h": 9,
+   "forecast": 3.3,
    "low": 0.0,
    "high": 7.8
   },
@@ -236,196 +227,196 @@
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 9.0,
-   "low": 4.4,
-   "high": 13.4
+   "h": 10,
+   "forecast": 8.8,
+   "low": 4.2,
+   "high": 13.2
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 11.8,
-   "low": 7.3,
-   "high": 16.3
+   "low": 7.2,
+   "high": 16.2
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 6.7,
-   "low": 2.1,
-   "high": 11.1
+   "h": 12,
+   "forecast": 6.4,
+   "low": 1.8,
+   "high": 10.8
   },
   {
    "state": "Johor",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 7.7,
    "low": 3.1,
    "high": 12.1
   },
   {
    "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 30.7,
-   "low": 14.2,
-   "high": 45.9
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 5.8,
+   "low": 1.2,
+   "high": 10.2
   },
   {
    "state": "Johor",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 32.8,
-   "low": 16.3,
-   "high": 48.0
+   "h": 1,
+   "forecast": 32.6,
+   "low": 16.2,
+   "high": 47.9
   },
   {
    "state": "Johor",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 16.5,
-   "low": 0.0,
-   "high": 31.7
+   "h": 2,
+   "forecast": 16.7,
+   "low": 0.3,
+   "high": 32.0
   },
   {
    "state": "Johor",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 43.4,
-   "low": 26.9,
-   "high": 58.6
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 62.8,
-   "low": 46.3,
-   "high": 78.0
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 28.0,
-   "low": 11.6,
-   "high": 43.2
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 34.8,
-   "low": 18.3,
-   "high": 50.0
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-16",
-   "h": 8,
-   "forecast": 31.2,
-   "low": 14.7,
-   "high": 46.5
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-17",
-   "h": 9,
-   "forecast": 33.0,
-   "low": 16.5,
-   "high": 48.3
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-18",
-   "h": 10,
-   "forecast": 16.5,
-   "low": 0.0,
-   "high": 31.8
-  },
-  {
-   "state": "Johor",
-   "blood_type": "B",
-   "date": "2026-12-19",
-   "h": 11,
-   "forecast": 43.4,
-   "low": 26.9,
+   "low": 27.0,
    "high": 58.7
   },
   {
    "state": "Johor",
    "blood_type": "B",
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 63.3,
+   "low": 46.8,
+   "high": 78.5
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-14",
+   "h": 5,
+   "forecast": 27.9,
+   "low": 11.4,
+   "high": 43.1
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 34.6,
+   "low": 18.1,
+   "high": 49.8
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-16",
+   "h": 7,
+   "forecast": 31.0,
+   "low": 14.5,
+   "high": 46.2
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-17",
+   "h": 8,
+   "forecast": 32.8,
+   "low": 16.4,
+   "high": 48.2
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-18",
+   "h": 9,
+   "forecast": 16.7,
+   "low": 0.3,
+   "high": 32.0
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
+   "date": "2026-12-19",
+   "h": 10,
+   "forecast": 43.2,
+   "low": 26.7,
+   "high": 58.5
+  },
+  {
+   "state": "Johor",
+   "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 61.8,
-   "low": 45.3,
-   "high": 77.1
+   "h": 11,
+   "forecast": 62.3,
+   "low": 45.8,
+   "high": 77.6
   },
   {
    "state": "Johor",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 29.0,
-   "low": 12.5,
-   "high": 44.3
+   "h": 12,
+   "forecast": 27.8,
+   "low": 11.3,
+   "high": 43.1
   },
   {
    "state": "Johor",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 32.1,
-   "low": 15.6,
-   "high": 47.4
+   "h": 13,
+   "forecast": 31.6,
+   "low": 15.1,
+   "high": 46.9
   },
   {
    "state": "Johor",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 46.4,
-   "low": 24.5,
-   "high": 69.5
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 27.1,
+   "low": 10.6,
+   "high": 42.4
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 53.6,
    "low": 31.7,
-   "high": 76.7
+   "high": 76.8
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 28.2,
-   "low": 6.3,
-   "high": 51.3
+   "h": 2,
+   "forecast": 28.6,
+   "low": 6.7,
+   "high": 51.8
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 72.0,
    "low": 50.1,
    "high": 95.1
@@ -434,169 +425,169 @@
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 102.1,
-   "low": 80.2,
-   "high": 125.2
+   "h": 4,
+   "forecast": 101.1,
+   "low": 79.2,
+   "high": 124.3
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 46.0,
-   "low": 24.1,
-   "high": 69.1
+   "h": 5,
+   "forecast": 45.3,
+   "low": 23.4,
+   "high": 68.4
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 56.2,
-   "low": 34.3,
-   "high": 79.3
+   "h": 6,
+   "forecast": 56.0,
+   "low": 34.1,
+   "high": 79.2
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 47.7,
-   "low": 24.6,
-   "high": 69.3
+   "h": 7,
+   "forecast": 47.1,
+   "low": 25.2,
+   "high": 70.2
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 54.2,
-   "low": 31.2,
-   "high": 75.8
+   "h": 8,
+   "forecast": 53.9,
+   "low": 30.9,
+   "high": 75.5
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 28.5,
-   "low": 5.5,
-   "high": 50.1
+   "h": 9,
+   "forecast": 28.6,
+   "low": 5.6,
+   "high": 50.2
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 70.2,
-   "low": 47.1,
-   "high": 91.8
+   "h": 10,
+   "forecast": 69.4,
+   "low": 46.4,
+   "high": 91.1
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 100.2,
-   "low": 77.2,
-   "high": 121.8
+   "h": 11,
+   "forecast": 98.4,
+   "low": 75.4,
+   "high": 120.1
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 45.8,
-   "low": 22.8,
-   "high": 67.4
+   "h": 12,
+   "forecast": 43.5,
+   "low": 20.4,
+   "high": 65.1
   },
   {
    "state": "Johor",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 50.2,
-   "low": 27.2,
-   "high": 71.8
+   "h": 13,
+   "forecast": 50.3,
+   "low": 27.3,
+   "high": 71.9
   },
   {
-   "state": "Kedah",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 14.4,
-   "low": 6.0,
-   "high": 23.5
+   "state": "Johor",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 40.4,
+   "low": 17.4,
+   "high": 62.0
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 11.3,
    "low": 2.9,
-   "high": 20.5
+   "high": 20.4
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 18.0,
-   "low": 9.5,
-   "high": 27.1
+   "h": 2,
+   "forecast": 17.7,
+   "low": 9.3,
+   "high": 26.9
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 13.5,
-   "low": 5.1,
-   "high": 22.7
+   "low": 5.0,
+   "high": 22.6
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 19.6,
-   "low": 11.2,
-   "high": 28.8
+   "h": 4,
+   "forecast": 19.4,
+   "low": 11.0,
+   "high": 28.6
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 12.1,
-   "low": 3.7,
-   "high": 21.3
+   "h": 5,
+   "forecast": 12.0,
+   "low": 3.6,
+   "high": 21.2
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 13.2,
-   "low": 4.8,
+   "low": 4.7,
    "high": 22.3
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 15.0,
-   "low": 6.9,
-   "high": 24.1
+   "h": 7,
+   "forecast": 14.7,
+   "low": 6.3,
+   "high": 23.8
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 11.7,
    "low": 3.6,
    "high": 20.8
@@ -605,16 +596,16 @@
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 18.8,
-   "low": 10.7,
-   "high": 27.8
+   "h": 9,
+   "forecast": 18.5,
+   "low": 10.4,
+   "high": 27.6
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 13.4,
    "low": 5.3,
    "high": 22.5
@@ -623,7 +614,7 @@
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 19.5,
    "low": 11.4,
    "high": 28.6
@@ -632,34 +623,34 @@
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 12.4,
-   "low": 4.3,
-   "high": 21.5
+   "h": 12,
+   "forecast": 12.7,
+   "low": 4.6,
+   "high": 21.8
   },
   {
    "state": "Kedah",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 12.6,
    "low": 4.5,
    "high": 21.7
   },
   {
    "state": "Kedah",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 4.1,
-   "low": 1.3,
-   "high": 7.7
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 13.7,
+   "low": 5.6,
+   "high": 22.8
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 3.2,
    "low": 0.4,
    "high": 6.8
@@ -668,7 +659,7 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 4.5,
    "low": 1.8,
    "high": 8.1
@@ -677,16 +668,16 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 3.9,
-   "low": 1.2,
+   "low": 1.1,
    "high": 7.5
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 4.6,
    "low": 1.9,
    "high": 8.2
@@ -695,7 +686,7 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 3.4,
    "low": 0.7,
    "high": 7.0
@@ -704,25 +695,25 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 3.3,
-   "low": 0.5,
+   "low": 0.6,
    "high": 6.9
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 4.1,
-   "low": 1.4,
-   "high": 7.7
+   "h": 7,
+   "forecast": 4.0,
+   "low": 1.3,
+   "high": 7.6
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 3.2,
    "low": 0.5,
    "high": 6.8
@@ -731,7 +722,7 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 4.6,
    "low": 1.9,
    "high": 8.2
@@ -740,7 +731,7 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 3.8,
    "low": 1.1,
    "high": 7.4
@@ -749,44 +740,44 @@
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 4.6,
-   "low": 1.8,
+   "low": 1.9,
    "high": 8.2
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 3.5,
-   "low": 0.7,
-   "high": 7.0
+   "low": 0.8,
+   "high": 7.1
   },
   {
    "state": "Kedah",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 3.2,
    "low": 0.5,
    "high": 6.8
   },
   {
    "state": "Kedah",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 16.4,
-   "low": 6.6,
-   "high": 29.4
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 3.9,
+   "low": 1.1,
+   "high": 7.5
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 12.4,
+   "h": 1,
+   "forecast": 12.5,
    "low": 2.7,
    "high": 25.5
   },
@@ -794,61 +785,61 @@
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 19.9,
-   "low": 10.1,
-   "high": 32.9
+   "h": 2,
+   "forecast": 19.7,
+   "low": 9.9,
+   "high": 32.8
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 16.6,
-   "low": 6.8,
-   "high": 29.6
+   "h": 3,
+   "forecast": 16.0,
+   "low": 6.2,
+   "high": 29.0
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 21.6,
-   "low": 11.9,
-   "high": 34.7
+   "h": 4,
+   "forecast": 21.4,
+   "low": 11.7,
+   "high": 34.5
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 13.3,
-   "low": 3.6,
-   "high": 26.4
+   "h": 5,
+   "forecast": 13.2,
+   "low": 3.4,
+   "high": 26.2
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 15.8,
-   "low": 6.1,
-   "high": 28.9
+   "h": 6,
+   "forecast": 15.7,
+   "low": 5.9,
+   "high": 28.8
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 17.2,
-   "low": 7.6,
-   "high": 30.0
+   "h": 7,
+   "forecast": 16.7,
+   "low": 7.0,
+   "high": 29.8
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 12.9,
    "low": 3.4,
    "high": 25.8
@@ -857,52 +848,106 @@
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 20.7,
-   "low": 11.2,
-   "high": 33.6
+   "h": 9,
+   "forecast": 20.6,
+   "low": 11.1,
+   "high": 33.5
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 16.4,
-   "low": 6.9,
-   "high": 29.3
+   "h": 10,
+   "forecast": 15.9,
+   "low": 6.4,
+   "high": 28.8
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 21.4,
-   "low": 11.9,
+   "h": 11,
+   "forecast": 21.5,
+   "low": 12.0,
    "high": 34.3
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 13.6,
-   "low": 4.1,
-   "high": 26.5
+   "h": 12,
+   "forecast": 13.9,
+   "low": 4.4,
+   "high": 26.8
   },
   {
    "state": "Kedah",
    "blood_type": "B",
    "date": "2026-12-22",
+   "h": 13,
+   "forecast": 14.9,
+   "low": 5.4,
+   "high": 27.8
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "B",
+   "date": "2026-12-23",
    "h": 14,
-   "forecast": 15.1,
-   "low": 5.6,
-   "high": 28.0
+   "forecast": 15.5,
+   "low": 6.0,
+   "high": 28.4
   },
   {
    "state": "Kedah",
    "blood_type": "O",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "h": 1,
+   "forecast": 18.1,
+   "low": 4.6,
+   "high": 35.0
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-11",
+   "h": 2,
+   "forecast": 29.3,
+   "low": 15.9,
+   "high": 46.2
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-12",
+   "h": 3,
+   "forecast": 22.7,
+   "low": 9.2,
+   "high": 39.6
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 34.6,
+   "low": 21.1,
+   "high": 51.4
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-14",
+   "h": 5,
+   "forecast": 19.5,
+   "low": 6.0,
+   "high": 36.4
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-15",
+   "h": 6,
    "forecast": 24.2,
    "low": 10.7,
    "high": 41.1
@@ -910,107 +955,53 @@
   {
    "state": "Kedah",
    "blood_type": "O",
-   "date": "2026-12-10",
-   "h": 2,
-   "forecast": 17.9,
-   "low": 4.4,
-   "high": 34.8
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "date": "2026-12-11",
-   "h": 3,
-   "forecast": 29.5,
-   "low": 16.0,
-   "high": 46.4
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "date": "2026-12-12",
-   "h": 4,
-   "forecast": 23.1,
-   "low": 9.6,
-   "high": 40.0
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 34.9,
-   "low": 21.4,
-   "high": 51.7
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 19.4,
-   "low": 5.9,
-   "high": 36.2
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 24.3,
-   "low": 10.8,
-   "high": 41.2
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 25.0,
-   "low": 11.3,
-   "high": 41.7
+   "h": 7,
+   "forecast": 25.4,
+   "low": 11.9,
+   "high": 42.3
   },
   {
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 18.4,
-   "low": 4.7,
-   "high": 35.1
+   "h": 8,
+   "forecast": 18.5,
+   "low": 4.8,
+   "high": 35.2
   },
   {
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 30.6,
-   "low": 16.9,
-   "high": 47.3
+   "h": 9,
+   "forecast": 30.5,
+   "low": 16.8,
+   "high": 47.2
   },
   {
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 22.7,
-   "low": 9.0,
-   "high": 39.4
+   "h": 10,
+   "forecast": 22.6,
+   "low": 8.8,
+   "high": 39.3
   },
   {
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 34.6,
-   "low": 20.9,
-   "high": 51.3
+   "h": 11,
+   "forecast": 34.4,
+   "low": 20.7,
+   "high": 51.1
   },
   {
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 19.5,
    "low": 5.8,
    "high": 36.2
@@ -1019,52 +1010,52 @@
    "state": "Kedah",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 23.0,
-   "low": 9.3,
-   "high": 39.7
+   "h": 13,
+   "forecast": 22.6,
+   "low": 8.9,
+   "high": 39.3
   },
   {
-   "state": "Kelantan",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 16.7,
-   "low": 6.9,
-   "high": 28.7
+   "state": "Kedah",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 23.1,
+   "low": 9.4,
+   "high": 39.8
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 12.8,
    "low": 3.0,
-   "high": 24.7
+   "high": 24.8
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 13.6,
    "low": 3.8,
-   "high": 25.5
+   "high": 25.6
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 17.5,
-   "low": 7.7,
-   "high": 29.5
+   "h": 3,
+   "forecast": 17.0,
+   "low": 7.2,
+   "high": 29.0
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 11.8,
    "low": 2.0,
    "high": 23.8
@@ -1073,52 +1064,52 @@
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 14.5,
-   "low": 4.7,
-   "high": 26.4
+   "h": 5,
+   "forecast": 14.6,
+   "low": 4.8,
+   "high": 26.6
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 14.9,
-   "low": 5.1,
-   "high": 26.9
+   "h": 6,
+   "forecast": 14.8,
+   "low": 4.9,
+   "high": 26.7
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 17.5,
-   "low": 7.6,
+   "low": 7.7,
    "high": 29.4
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 13.2,
-   "low": 3.4,
-   "high": 25.2
+   "h": 8,
+   "forecast": 13.1,
+   "low": 3.3,
+   "high": 25.1
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 14.0,
-   "low": 4.1,
-   "high": 25.9
+   "h": 9,
+   "forecast": 13.9,
+   "low": 4.0,
+   "high": 25.8
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 17.4,
    "low": 7.6,
    "high": 29.4
@@ -1127,43 +1118,43 @@
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 13.2,
-   "low": 3.3,
-   "high": 25.1
+   "h": 11,
+   "forecast": 12.4,
+   "low": 2.6,
+   "high": 24.4
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
    "date": "2026-12-21",
+   "h": 12,
+   "forecast": 14.5,
+   "low": 4.6,
+   "high": 26.4
+  },
+  {
+   "state": "Kelantan",
+   "blood_type": "A",
+   "date": "2026-12-22",
    "h": 13,
-   "forecast": 14.4,
+   "forecast": 14.3,
    "low": 4.5,
    "high": 26.3
   },
   {
    "state": "Kelantan",
    "blood_type": "A",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "h": 14,
-   "forecast": 14.1,
-   "low": 4.2,
-   "high": 26.1
-  },
-  {
-   "state": "Kelantan",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 4.1,
-   "low": 0.8,
-   "high": 7.8
+   "forecast": 17.0,
+   "low": 7.1,
+   "high": 28.9
   },
   {
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 3.4,
    "low": 0.2,
    "high": 7.2
@@ -1172,7 +1163,7 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 3.5,
    "low": 0.2,
    "high": 7.2
@@ -1181,16 +1172,16 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 4.3,
-   "low": 1.0,
-   "high": 8.0
+   "h": 3,
+   "forecast": 4.1,
+   "low": 0.9,
+   "high": 7.9
   },
   {
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 3.0,
    "low": 0.0,
    "high": 6.7
@@ -1199,34 +1190,34 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 4.2,
-   "low": 0.9,
-   "high": 7.9
-  },
-  {
-   "state": "Kelantan",
-   "blood_type": "AB",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 3.9,
-   "low": 0.6,
-   "high": 7.6
-  },
-  {
-   "state": "Kelantan",
-   "blood_type": "AB",
-   "date": "2026-12-16",
-   "h": 8,
-   "forecast": 4.1,
-   "low": 0.9,
+   "h": 5,
+   "forecast": 4.3,
+   "low": 1.0,
    "high": 8.0
   },
   {
    "state": "Kelantan",
    "blood_type": "AB",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 3.9,
+   "low": 0.7,
+   "high": 7.7
+  },
+  {
+   "state": "Kelantan",
+   "blood_type": "AB",
+   "date": "2026-12-16",
+   "h": 7,
+   "forecast": 4.1,
+   "low": 0.8,
+   "high": 7.8
+  },
+  {
+   "state": "Kelantan",
+   "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 3.5,
    "low": 0.2,
    "high": 7.4
@@ -1235,7 +1226,7 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 3.6,
    "low": 0.3,
    "high": 7.4
@@ -1244,7 +1235,7 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 4.1,
    "low": 0.9,
    "high": 8.0
@@ -1253,43 +1244,43 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 3.0,
    "low": 0.0,
-   "high": 6.8
+   "high": 6.9
   },
   {
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 4.1,
-   "low": 0.8,
-   "high": 8.0
+   "h": 12,
+   "forecast": 4.3,
+   "low": 1.0,
+   "high": 8.1
   },
   {
    "state": "Kelantan",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 3.8,
-   "low": 0.5,
+   "h": 13,
+   "forecast": 3.9,
+   "low": 0.6,
    "high": 7.7
   },
   {
    "state": "Kelantan",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 17.0,
-   "low": 6.8,
-   "high": 28.7
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 4.1,
+   "low": 0.8,
+   "high": 7.9
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 12.6,
    "low": 2.5,
    "high": 24.4
@@ -1298,79 +1289,79 @@
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 13.2,
-   "low": 3.1,
-   "high": 25.0
+   "h": 2,
+   "forecast": 13.1,
+   "low": 3.0,
+   "high": 24.9
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 15.4,
-   "low": 5.2,
-   "high": 27.1
+   "h": 3,
+   "forecast": 14.9,
+   "low": 4.8,
+   "high": 26.7
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 11.4,
-   "low": 1.3,
-   "high": 23.2
+   "h": 4,
+   "forecast": 11.5,
+   "low": 1.4,
+   "high": 23.3
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 14.1,
-   "low": 3.9,
-   "high": 25.8
+   "h": 5,
+   "forecast": 14.3,
+   "low": 4.1,
+   "high": 26.0
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 15.6,
-   "low": 5.4,
-   "high": 27.3
+   "h": 6,
+   "forecast": 15.3,
+   "low": 5.1,
+   "high": 27.0
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 17.9,
-   "low": 7.8,
-   "high": 30.1
+   "h": 7,
+   "forecast": 17.7,
+   "low": 7.6,
+   "high": 29.5
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 13.1,
-   "low": 3.1,
-   "high": 25.4
+   "low": 3.0,
+   "high": 25.3
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 13.6,
-   "low": 3.5,
-   "high": 25.8
+   "h": 9,
+   "forecast": 13.4,
+   "low": 3.3,
+   "high": 25.7
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 15.2,
    "low": 5.1,
    "high": 27.4
@@ -1379,107 +1370,107 @@
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 12.9,
-   "low": 2.8,
-   "high": 25.2
+   "h": 11,
+   "forecast": 12.1,
+   "low": 2.0,
+   "high": 24.3
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 14.1,
-   "low": 4.0,
-   "high": 26.3
+   "h": 12,
+   "forecast": 14.0,
+   "low": 3.9,
+   "high": 26.2
   },
   {
    "state": "Kelantan",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 14.6,
-   "low": 4.5,
-   "high": 26.8
+   "h": 13,
+   "forecast": 14.5,
+   "low": 4.4,
+   "high": 26.7
   },
   {
    "state": "Kelantan",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 24.4,
-   "low": 10.4,
-   "high": 41.6
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 16.9,
+   "low": 6.9,
+   "high": 29.2
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 19.0,
-   "low": 4.9,
-   "high": 36.2
+   "h": 1,
+   "forecast": 19.1,
+   "low": 5.1,
+   "high": 36.3
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 19.9,
-   "low": 5.9,
-   "high": 37.1
+   "h": 2,
+   "forecast": 19.6,
+   "low": 5.5,
+   "high": 36.8
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 22.4,
-   "low": 8.4,
-   "high": 39.6
+   "h": 3,
+   "forecast": 21.7,
+   "low": 7.7,
+   "high": 38.9
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 19.8,
-   "low": 5.8,
-   "high": 37.0
+   "h": 4,
+   "forecast": 20.1,
+   "low": 6.1,
+   "high": 37.3
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 20.9,
-   "low": 6.9,
-   "high": 38.1
+   "h": 5,
+   "forecast": 20.6,
+   "low": 6.6,
+   "high": 37.9
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 22.5,
-   "low": 8.5,
-   "high": 39.8
+   "h": 6,
+   "forecast": 22.6,
+   "low": 8.6,
+   "high": 39.9
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 24.9,
-   "low": 11.0,
-   "high": 42.0
+   "h": 7,
+   "forecast": 25.3,
+   "low": 11.3,
+   "high": 42.5
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 19.5,
+   "h": 8,
+   "forecast": 19.4,
    "low": 5.5,
    "high": 36.5
   },
@@ -1487,25 +1478,25 @@
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 20.2,
-   "low": 6.3,
-   "high": 37.3
+   "h": 9,
+   "forecast": 21.2,
+   "low": 7.2,
+   "high": 38.2
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 22.3,
-   "low": 8.4,
-   "high": 39.4
+   "h": 10,
+   "forecast": 21.9,
+   "low": 8.0,
+   "high": 39.0
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 20.2,
    "low": 6.2,
    "high": 37.2
@@ -1514,43 +1505,43 @@
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 20.0,
    "low": 6.0,
-   "high": 37.0
+   "high": 37.1
   },
   {
    "state": "Kelantan",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 21.3,
-   "low": 7.3,
-   "high": 38.3
+   "h": 13,
+   "forecast": 21.1,
+   "low": 7.2,
+   "high": 38.2
   },
   {
-   "state": "Melaka",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 19.8,
-   "low": 5.5,
-   "high": 35.6
+   "state": "Kelantan",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 24.1,
+   "low": 10.2,
+   "high": 41.2
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 19.0,
-   "low": 4.7,
-   "high": 34.8
+   "h": 1,
+   "forecast": 18.8,
+   "low": 4.5,
+   "high": 34.6
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 8.2,
    "low": 0.0,
    "high": 24.0
@@ -1559,115 +1550,115 @@
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 18.7,
-   "low": 4.4,
-   "high": 34.5
+   "h": 3,
+   "forecast": 18.4,
+   "low": 4.1,
+   "high": 34.2
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 43.5,
-   "low": 29.2,
-   "high": 59.3
+   "h": 4,
+   "forecast": 44.6,
+   "low": 30.3,
+   "high": 60.4
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 8.6,
+   "h": 5,
+   "forecast": 9.0,
    "low": 0.0,
-   "high": 24.4
+   "high": 24.8
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 17.9,
-   "low": 3.6,
-   "high": 33.7
+   "h": 6,
+   "forecast": 18.0,
+   "low": 3.7,
+   "high": 33.8
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 19.1,
-   "low": 5.2,
-   "high": 35.6
+   "low": 4.8,
+   "high": 34.9
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 18.8,
-   "low": 4.9,
-   "high": 35.2
+   "h": 8,
+   "forecast": 18.7,
+   "low": 4.8,
+   "high": 35.1
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 8.1,
+   "h": 9,
+   "forecast": 8.2,
    "low": 0.0,
-   "high": 24.5
+   "high": 24.6
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 18.3,
-   "low": 4.4,
-   "high": 34.7
+   "h": 10,
+   "forecast": 18.2,
+   "low": 4.3,
+   "high": 34.6
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 42.3,
-   "low": 28.4,
-   "high": 58.7
+   "h": 11,
+   "forecast": 42.1,
+   "low": 28.2,
+   "high": 58.5
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 9.8,
+   "h": 12,
+   "forecast": 9.9,
    "low": 0.0,
-   "high": 26.3
+   "high": 26.4
   },
   {
    "state": "Melaka",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 17.3,
-   "low": 3.4,
-   "high": 33.7
+   "h": 13,
+   "forecast": 17.5,
+   "low": 3.6,
+   "high": 33.9
   },
   {
    "state": "Melaka",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 6.0,
-   "low": 2.0,
-   "high": 11.1
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 18.1,
+   "low": 4.2,
+   "high": 34.5
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 4.9,
    "low": 0.9,
    "high": 9.9
@@ -1676,7 +1667,7 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 2.4,
    "low": 0.0,
    "high": 7.4
@@ -1685,26 +1676,26 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 4.7,
+   "h": 3,
+   "forecast": 4.6,
    "low": 0.7,
-   "high": 9.8
+   "high": 9.7
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 9.4,
-   "low": 5.4,
-   "high": 14.4
+   "h": 4,
+   "forecast": 9.8,
+   "low": 5.8,
+   "high": 14.8
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 2.6,
+   "h": 5,
+   "forecast": 2.7,
    "low": 0.0,
    "high": 7.7
   },
@@ -1712,7 +1703,7 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 4.6,
    "low": 0.6,
    "high": 9.6
@@ -1721,16 +1712,16 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 5.9,
-   "low": 1.8,
-   "high": 11.1
+   "h": 7,
+   "forecast": 5.8,
+   "low": 1.9,
+   "high": 10.9
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 4.8,
    "low": 0.7,
    "high": 10.0
@@ -1739,8 +1730,8 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 2.3,
+   "h": 9,
+   "forecast": 2.4,
    "low": 0.0,
    "high": 7.5
   },
@@ -1748,16 +1739,16 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 4.7,
-   "low": 0.6,
-   "high": 9.9
+   "h": 10,
+   "forecast": 4.6,
+   "low": 0.5,
+   "high": 9.8
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 9.3,
    "low": 5.2,
    "high": 14.5
@@ -1766,97 +1757,52 @@
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 3.0,
+   "h": 12,
+   "forecast": 2.9,
    "low": 0.0,
-   "high": 8.2
+   "high": 8.1
   },
   {
    "state": "Melaka",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 4.5,
-   "low": 0.3,
+   "low": 0.4,
    "high": 9.7
   },
   {
    "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 21.8,
-   "low": 6.3,
-   "high": 39.8
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 5.6,
+   "low": 1.5,
+   "high": 10.8
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 20.4,
-   "low": 4.9,
-   "high": 38.5
+   "h": 1,
+   "forecast": 20.1,
+   "low": 4.6,
+   "high": 38.1
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 9.1,
    "low": 0.0,
-   "high": 27.1
+   "high": 27.2
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 20.7,
-   "low": 5.1,
-   "high": 38.7
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 42.2,
-   "low": 26.7,
-   "high": 60.2
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 8.5,
-   "low": 0.0,
-   "high": 26.5
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 19.8,
-   "low": 4.2,
-   "high": 37.8
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-16",
-   "h": 8,
-   "forecast": 21.3,
-   "low": 5.7,
-   "high": 39.4
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "B",
-   "date": "2026-12-17",
-   "h": 9,
+   "h": 3,
    "forecast": 20.5,
    "low": 4.9,
    "high": 38.5
@@ -1864,224 +1810,269 @@
   {
    "state": "Melaka",
    "blood_type": "B",
-   "date": "2026-12-18",
-   "h": 10,
-   "forecast": 9.0,
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 43.7,
+   "low": 28.2,
+   "high": 61.7
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "B",
+   "date": "2026-12-14",
+   "h": 5,
+   "forecast": 8.9,
    "low": 0.0,
-   "high": 27.1
+   "high": 26.9
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "B",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 19.5,
+   "low": 3.9,
+   "high": 37.5
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "B",
+   "date": "2026-12-16",
+   "h": 7,
+   "forecast": 21.8,
+   "low": 6.3,
+   "high": 39.8
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "B",
+   "date": "2026-12-17",
+   "h": 8,
+   "forecast": 20.2,
+   "low": 4.6,
+   "high": 38.2
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "B",
+   "date": "2026-12-18",
+   "h": 9,
+   "forecast": 9.1,
+   "low": 0.0,
+   "high": 27.2
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 20.4,
-   "low": 4.8,
+   "h": 10,
+   "forecast": 20.5,
+   "low": 4.9,
    "high": 38.5
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 41.2,
-   "low": 25.6,
-   "high": 59.2
+   "h": 11,
+   "forecast": 40.8,
+   "low": 25.2,
+   "high": 58.9
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 10.0,
+   "h": 12,
+   "forecast": 9.8,
    "low": 0.0,
-   "high": 28.0
+   "high": 27.9
   },
   {
    "state": "Melaka",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 19.2,
-   "low": 3.5,
-   "high": 37.2
+   "h": 13,
+   "forecast": 18.8,
+   "low": 3.2,
+   "high": 36.9
   },
   {
    "state": "Melaka",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 33.5,
-   "low": 9.3,
-   "high": 59.3
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 20.4,
+   "low": 4.8,
+   "high": 38.5
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 31.7,
-   "low": 7.6,
-   "high": 57.5
+   "h": 1,
+   "forecast": 31.1,
+   "low": 7.0,
+   "high": 56.9
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 13.4,
+   "h": 2,
+   "forecast": 13.5,
    "low": 0.0,
-   "high": 39.2
+   "high": 39.3
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 33.9,
-   "low": 9.8,
-   "high": 59.7
+   "h": 3,
+   "forecast": 33.4,
+   "low": 9.2,
+   "high": 59.2
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 73.6,
-   "low": 49.5,
-   "high": 99.4
+   "h": 4,
+   "forecast": 75.8,
+   "low": 51.6,
+   "high": 101.5
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 14.9,
+   "h": 5,
+   "forecast": 15.3,
    "low": 0.0,
-   "high": 40.6
+   "high": 41.0
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 29.6,
-   "low": 5.5,
-   "high": 55.4
+   "h": 6,
+   "forecast": 29.2,
+   "low": 5.0,
+   "high": 55.0
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 33.1,
-   "low": 8.9,
-   "high": 59.2
+   "h": 7,
+   "forecast": 32.8,
+   "low": 8.6,
+   "high": 58.5
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 31.8,
-   "low": 7.7,
-   "high": 58.0
+   "h": 8,
+   "forecast": 31.4,
+   "low": 7.2,
+   "high": 57.5
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 13.5,
+   "h": 9,
+   "forecast": 13.6,
    "low": 0.0,
-   "high": 39.6
+   "high": 39.7
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 33.7,
-   "low": 9.6,
-   "high": 59.8
+   "h": 10,
+   "forecast": 33.4,
+   "low": 9.3,
+   "high": 59.5
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 72.7,
-   "low": 48.6,
-   "high": 98.8
+   "h": 11,
+   "forecast": 70.8,
+   "low": 46.7,
+   "high": 96.9
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 17.1,
+   "h": 12,
+   "forecast": 16.8,
    "low": 0.0,
-   "high": 43.2
+   "high": 42.9
   },
   {
    "state": "Melaka",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 28.3,
-   "low": 4.2,
-   "high": 54.4
+   "h": 13,
+   "forecast": 28.1,
+   "low": 3.9,
+   "high": 54.2
   },
   {
-   "state": "Negeri Sembilan",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 15.7,
-   "low": 5.6,
-   "high": 29.7
+   "state": "Melaka",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 28.7,
+   "low": 4.6,
+   "high": 54.9
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 14.1,
-   "low": 4.0,
+   "h": 1,
+   "forecast": 14.0,
+   "low": 3.9,
    "high": 28.0
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 6.2,
+   "h": 2,
+   "forecast": 6.4,
    "low": 0.0,
-   "high": 20.2
+   "high": 20.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 11.8,
+   "h": 3,
+   "forecast": 11.7,
    "low": 1.7,
-   "high": 25.8
+   "high": 25.7
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 19.9,
-   "low": 9.8,
-   "high": 33.8
+   "h": 4,
+   "forecast": 19.6,
+   "low": 9.5,
+   "high": 33.6
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 7.5,
    "low": 0.0,
    "high": 21.5
@@ -2090,25 +2081,25 @@
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 8.3,
+   "h": 6,
+   "forecast": 8.4,
    "low": 0.0,
-   "high": 22.3
+   "high": 22.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 16.0,
-   "low": 6.0,
-   "high": 30.1
+   "h": 7,
+   "forecast": 15.7,
+   "low": 5.7,
+   "high": 29.7
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 14.2,
    "low": 4.1,
    "high": 28.3
@@ -2117,71 +2108,71 @@
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 6.3,
+   "h": 9,
+   "forecast": 6.4,
    "low": 0.0,
-   "high": 20.4
+   "high": 20.6
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 11.9,
-   "low": 1.9,
-   "high": 26.0
+   "h": 10,
+   "forecast": 11.8,
+   "low": 1.8,
+   "high": 25.9
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 20.1,
-   "low": 10.0,
-   "high": 34.2
+   "h": 11,
+   "forecast": 19.9,
+   "low": 9.8,
+   "high": 34.0
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 7.6,
+   "h": 12,
+   "forecast": 7.9,
    "low": 0.0,
-   "high": 21.7
+   "high": 22.0
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 8.0,
    "low": 0.0,
-   "high": 22.1
+   "high": 22.2
+  },
+  {
+   "state": "Negeri Sembilan",
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 14.4,
+   "low": 4.3,
+   "high": 28.5
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "AB",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "h": 1,
-   "forecast": 3.4,
+   "forecast": 3.3,
    "low": 0.4,
    "high": 7.5
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "AB",
-   "date": "2026-12-10",
-   "h": 2,
-   "forecast": 3.3,
-   "low": 0.3,
-   "high": 7.4
-  },
-  {
-   "state": "Negeri Sembilan",
-   "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 1.5,
+   "h": 2,
+   "forecast": 1.4,
    "low": 0.0,
    "high": 5.6
   },
@@ -2189,16 +2180,16 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 2.5,
+   "h": 3,
+   "forecast": 2.6,
    "low": 0.0,
-   "high": 6.6
+   "high": 6.7
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 3.5,
    "low": 0.5,
    "high": 7.6
@@ -2207,25 +2198,25 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 1.6,
-   "low": 0.0,
-   "high": 5.7
-  },
-  {
-   "state": "Negeri Sembilan",
-   "blood_type": "AB",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 1.7,
    "low": 0.0,
    "high": 5.8
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "AB",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 1.8,
+   "low": 0.0,
+   "high": 5.9
+  },
+  {
+   "state": "Negeri Sembilan",
+   "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 3.5,
    "low": 0.5,
    "high": 7.6
@@ -2234,8 +2225,8 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 3.3,
+   "h": 8,
+   "forecast": 3.4,
    "low": 0.4,
    "high": 7.5
   },
@@ -2243,7 +2234,7 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 1.5,
    "low": 0.0,
    "high": 5.6
@@ -2252,7 +2243,7 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 2.6,
    "low": 0.0,
    "high": 6.7
@@ -2261,7 +2252,7 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 3.5,
    "low": 0.5,
    "high": 7.6
@@ -2270,7 +2261,7 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 1.7,
    "low": 0.0,
    "high": 5.8
@@ -2279,71 +2270,71 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 1.7,
    "low": 0.0,
-   "high": 5.8
+   "high": 5.9
   },
   {
    "state": "Negeri Sembilan",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 18.5,
-   "low": 8.8,
-   "high": 31.6
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 3.3,
+   "low": 0.4,
+   "high": 7.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 15.5,
-   "low": 5.8,
-   "high": 28.6
+   "h": 1,
+   "forecast": 15.3,
+   "low": 5.5,
+   "high": 28.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 7.8,
+   "h": 2,
+   "forecast": 8.0,
    "low": 0.0,
-   "high": 20.9
+   "high": 21.1
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 13.7,
-   "low": 3.9,
-   "high": 26.7
+   "h": 3,
+   "forecast": 13.8,
+   "low": 4.1,
+   "high": 26.9
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 20.6,
-   "low": 10.8,
-   "high": 33.6
+   "h": 4,
+   "forecast": 20.1,
+   "low": 10.3,
+   "high": 33.1
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 8.8,
+   "h": 5,
+   "forecast": 8.7,
    "low": 0.0,
-   "high": 21.9
+   "high": 21.8
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 9.9,
+   "h": 6,
+   "forecast": 10.0,
    "low": 0.2,
    "high": 23.0
   },
@@ -2351,178 +2342,178 @@
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 18.9,
-   "low": 9.0,
-   "high": 32.0
+   "h": 7,
+   "forecast": 19.2,
+   "low": 9.5,
+   "high": 32.3
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 15.6,
-   "low": 5.8,
-   "high": 28.8
+   "h": 8,
+   "forecast": 15.5,
+   "low": 5.6,
+   "high": 28.6
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 7.9,
+   "h": 9,
+   "forecast": 8.1,
    "low": 0.0,
-   "high": 21.1
+   "high": 21.2
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 13.8,
-   "low": 3.9,
-   "high": 26.9
+   "h": 10,
+   "forecast": 13.9,
+   "low": 4.0,
+   "high": 27.0
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 20.5,
-   "low": 10.7,
-   "high": 33.7
+   "h": 11,
+   "forecast": 20.3,
+   "low": 10.4,
+   "high": 33.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 9.1,
+   "h": 12,
+   "forecast": 9.2,
    "low": 0.0,
-   "high": 22.3
+   "high": 22.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 9.6,
+   "h": 13,
+   "forecast": 9.5,
    "low": 0.0,
    "high": 22.7
   },
   {
    "state": "Negeri Sembilan",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 28.6,
-   "low": 12.8,
-   "high": 51.0
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 17.5,
+   "low": 7.7,
+   "high": 30.7
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 26.4,
-   "low": 10.5,
-   "high": 48.7
+   "h": 1,
+   "forecast": 26.2,
+   "low": 10.3,
+   "high": 48.5
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 11.7,
    "low": 0.0,
-   "high": 34.0
+   "high": 34.1
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 21.2,
-   "low": 5.4,
-   "high": 43.6
+   "h": 3,
+   "forecast": 21.1,
+   "low": 5.3,
+   "high": 43.4
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 37.6,
-   "low": 21.7,
-   "high": 59.9
+   "h": 4,
+   "forecast": 37.2,
+   "low": 21.4,
+   "high": 59.5
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 12.8,
+   "h": 5,
+   "forecast": 12.6,
    "low": 0.0,
-   "high": 35.1
+   "high": 34.9
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 14.5,
+   "h": 6,
+   "forecast": 14.6,
    "low": 0.0,
-   "high": 36.8
+   "high": 36.9
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 29.2,
-   "low": 13.4,
-   "high": 51.4
+   "h": 7,
+   "forecast": 29.4,
+   "low": 13.6,
+   "high": 51.8
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 26.7,
-   "low": 10.9,
-   "high": 48.9
+   "h": 8,
+   "forecast": 26.8,
+   "low": 11.0,
+   "high": 49.0
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 11.8,
+   "h": 9,
+   "forecast": 11.9,
    "low": 0.0,
-   "high": 34.0
+   "high": 34.2
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 20.9,
-   "low": 5.1,
-   "high": 43.1
+   "h": 10,
+   "forecast": 21.0,
+   "low": 5.3,
+   "high": 43.3
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 37.4,
-   "low": 21.6,
-   "high": 59.6
+   "h": 11,
+   "forecast": 37.5,
+   "low": 21.8,
+   "high": 59.8
   },
   {
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 13.2,
    "low": 0.0,
    "high": 35.4
@@ -2531,124 +2522,124 @@
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 13.8,
    "low": 0.0,
-   "high": 36.1
+   "high": 36.0
   },
   {
-   "state": "Pahang",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 17.7,
-   "low": 5.0,
-   "high": 30.2
+   "state": "Negeri Sembilan",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 26.5,
+   "low": 10.7,
+   "high": 48.7
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 20.3,
-   "low": 7.5,
-   "high": 32.8
+   "h": 1,
+   "forecast": 19.8,
+   "low": 7.0,
+   "high": 32.3
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 6.4,
+   "h": 2,
+   "forecast": 6.5,
    "low": 0.0,
-   "high": 18.9
+   "high": 19.0
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 18.9,
-   "low": 6.2,
-   "high": 31.4
+   "h": 3,
+   "forecast": 18.7,
+   "low": 5.9,
+   "high": 31.2
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 32.3,
-   "low": 19.5,
-   "high": 44.8
+   "h": 4,
+   "forecast": 31.7,
+   "low": 19.0,
+   "high": 44.2
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 5.4,
+   "h": 5,
+   "forecast": 5.6,
    "low": 0.0,
-   "high": 17.9
+   "high": 18.1
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 18.6,
-   "low": 5.8,
-   "high": 31.1
+   "h": 6,
+   "forecast": 18.4,
+   "low": 5.6,
+   "high": 30.9
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 17.6,
-   "low": 4.6,
-   "high": 30.4
+   "h": 7,
+   "forecast": 17.2,
+   "low": 4.4,
+   "high": 29.7
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 20.2,
-   "low": 7.1,
-   "high": 32.9
+   "h": 8,
+   "forecast": 19.8,
+   "low": 6.8,
+   "high": 32.6
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 6.4,
    "low": 0.0,
-   "high": 19.1
+   "high": 19.2
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 18.9,
-   "low": 5.9,
-   "high": 31.7
+   "h": 10,
+   "forecast": 18.8,
+   "low": 5.7,
+   "high": 31.5
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 31.7,
-   "low": 18.7,
-   "high": 44.5
+   "h": 11,
+   "forecast": 31.4,
+   "low": 18.4,
+   "high": 44.2
   },
   {
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 5.7,
    "low": 0.0,
    "high": 18.5
@@ -2657,34 +2648,34 @@
    "state": "Pahang",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 18.1,
+   "h": 13,
+   "forecast": 18.0,
    "low": 5.0,
    "high": 30.8
   },
   {
    "state": "Pahang",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 4.3,
-   "low": 0.9,
-   "high": 8.3
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 16.1,
+   "low": 3.1,
+   "high": 28.9
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 4.5,
-   "low": 1.1,
+   "low": 1.0,
    "high": 8.5
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 1.7,
    "low": 0.0,
    "high": 5.7
@@ -2693,16 +2684,16 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 5.0,
-   "low": 1.6,
-   "high": 9.1
+   "low": 1.5,
+   "high": 9.0
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 7.5,
    "low": 4.1,
    "high": 11.6
@@ -2711,7 +2702,7 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 1.4,
    "low": 0.0,
    "high": 5.4
@@ -2720,8 +2711,8 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 4.6,
+   "h": 6,
+   "forecast": 4.7,
    "low": 1.2,
    "high": 8.7
   },
@@ -2729,16 +2720,16 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 4.3,
+   "h": 7,
+   "forecast": 4.4,
    "low": 0.9,
-   "high": 8.3
+   "high": 8.4
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 4.5,
    "low": 1.1,
    "high": 8.5
@@ -2747,34 +2738,34 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 1.7,
    "low": 0.0,
-   "high": 5.7
+   "high": 5.8
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 5.0,
-   "low": 1.6,
+   "low": 1.5,
    "high": 9.0
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 7.4,
-   "low": 4.0,
-   "high": 11.5
+   "h": 11,
+   "forecast": 7.5,
+   "low": 4.1,
+   "high": 11.6
   },
   {
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 1.4,
    "low": 0.0,
    "high": 5.5
@@ -2783,34 +2774,61 @@
    "state": "Pahang",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 4.6,
    "low": 1.2,
-   "high": 8.6
+   "high": 8.7
   },
   {
    "state": "Pahang",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 19.4,
-   "low": 5.8,
-   "high": 33.6
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 4.2,
+   "low": 0.8,
+   "high": 8.2
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 22.4,
-   "low": 8.8,
-   "high": 36.6
+   "h": 1,
+   "forecast": 22.3,
+   "low": 8.7,
+   "high": 36.5
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-11",
+   "h": 2,
+   "forecast": 6.8,
+   "low": 0.0,
+   "high": 21.0
+  },
+  {
+   "state": "Pahang",
+   "blood_type": "B",
+   "date": "2026-12-12",
    "h": 3,
+   "forecast": 19.5,
+   "low": 5.9,
+   "high": 33.7
+  },
+  {
+   "state": "Pahang",
+   "blood_type": "B",
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 34.8,
+   "low": 21.3,
+   "high": 49.1
+  },
+  {
+   "state": "Pahang",
+   "blood_type": "B",
+   "date": "2026-12-14",
+   "h": 5,
    "forecast": 6.7,
    "low": 0.0,
    "high": 20.9
@@ -2818,242 +2836,215 @@
   {
    "state": "Pahang",
    "blood_type": "B",
-   "date": "2026-12-12",
-   "h": 4,
-   "forecast": 19.6,
-   "low": 6.0,
-   "high": 33.9
-  },
-  {
-   "state": "Pahang",
-   "blood_type": "B",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 34.6,
-   "low": 21.0,
-   "high": 48.8
-  },
-  {
-   "state": "Pahang",
-   "blood_type": "B",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 6.6,
-   "low": 0.0,
-   "high": 20.8
-  },
-  {
-   "state": "Pahang",
-   "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 20.6,
-   "low": 7.0,
-   "high": 34.8
+   "h": 6,
+   "forecast": 20.4,
+   "low": 6.8,
+   "high": 34.7
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 19.3,
-   "low": 5.6,
-   "high": 33.7
+   "h": 7,
+   "forecast": 19.0,
+   "low": 5.4,
+   "high": 33.3
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 22.2,
-   "low": 8.6,
+   "low": 8.5,
    "high": 36.6
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 6.7,
+   "h": 9,
+   "forecast": 6.8,
    "low": 0.0,
-   "high": 21.1
+   "high": 21.2
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 19.6,
-   "low": 5.9,
-   "high": 34.0
+   "h": 10,
+   "forecast": 19.4,
+   "low": 5.8,
+   "high": 33.8
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 34.0,
-   "low": 20.3,
-   "high": 48.4
+   "h": 11,
+   "forecast": 34.3,
+   "low": 20.7,
+   "high": 48.7
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 6.9,
    "low": 0.0,
-   "high": 21.4
+   "high": 21.3
   },
   {
    "state": "Pahang",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 20.3,
-   "low": 6.7,
-   "high": 34.7
+   "h": 13,
+   "forecast": 20.0,
+   "low": 6.4,
+   "high": 34.4
   },
   {
    "state": "Pahang",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 28.3,
-   "low": 7.6,
-   "high": 49.3
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 17.8,
+   "low": 4.2,
+   "high": 32.3
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 33.9,
-   "low": 13.2,
-   "high": 54.9
+   "h": 1,
+   "forecast": 34.0,
+   "low": 13.3,
+   "high": 55.1
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 9.6,
+   "h": 2,
+   "forecast": 9.8,
    "low": 0.0,
-   "high": 30.7
+   "high": 30.9
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 29.8,
-   "low": 9.1,
-   "high": 50.9
+   "h": 3,
+   "forecast": 29.9,
+   "low": 9.2,
+   "high": 51.0
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 55.5,
-   "low": 34.8,
-   "high": 76.6
+   "h": 4,
+   "forecast": 54.6,
+   "low": 33.9,
+   "high": 75.7
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 9.0,
+   "h": 5,
+   "forecast": 9.4,
    "low": 0.0,
-   "high": 30.0
+   "high": 30.4
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 29.8,
    "low": 9.1,
-   "high": 50.9
+   "high": 50.8
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 28.2,
-   "low": 8.1,
-   "high": 49.3
+   "h": 7,
+   "forecast": 27.7,
+   "low": 7.0,
+   "high": 48.7
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 33.8,
-   "low": 13.7,
-   "high": 54.9
+   "h": 8,
+   "forecast": 33.6,
+   "low": 13.5,
+   "high": 54.8
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 9.5,
+   "h": 9,
+   "forecast": 9.8,
    "low": 0.0,
-   "high": 30.7
+   "high": 31.0
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 29.5,
-   "low": 9.4,
+   "h": 10,
+   "forecast": 29.6,
+   "low": 9.5,
    "high": 50.7
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 54.6,
-   "low": 34.6,
-   "high": 75.8
+   "h": 11,
+   "forecast": 54.0,
+   "low": 33.9,
+   "high": 75.1
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 9.5,
+   "h": 12,
+   "forecast": 9.7,
    "low": 0.0,
-   "high": 30.6
+   "high": 30.8
   },
   {
    "state": "Pahang",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 28.5,
    "low": 8.4,
    "high": 49.7
   },
   {
-   "state": "Perak",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 32.1,
-   "low": 15.2,
-   "high": 47.6
+   "state": "Pahang",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 25.5,
+   "low": 5.4,
+   "high": 46.7
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 28.7,
    "low": 11.8,
    "high": 44.2
@@ -3062,43 +3053,43 @@
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 18.7,
-   "low": 1.7,
-   "high": 34.1
+   "h": 2,
+   "forecast": 18.4,
+   "low": 1.4,
+   "high": 33.8
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 34.9,
+   "h": 3,
+   "forecast": 34.8,
    "low": 17.9,
-   "high": 50.4
+   "high": 50.3
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 60.5,
+   "h": 4,
+   "forecast": 60.4,
    "low": 43.5,
-   "high": 76.0
+   "high": 75.9
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 17.6,
-   "low": 0.7,
-   "high": 33.1
+   "h": 5,
+   "forecast": 17.4,
+   "low": 0.4,
+   "high": 32.9
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 29.3,
    "low": 12.3,
    "high": 44.7
@@ -3107,25 +3098,25 @@
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 33.2,
-   "low": 16.3,
-   "high": 48.7
+   "h": 7,
+   "forecast": 32.1,
+   "low": 15.2,
+   "high": 47.6
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 29.5,
-   "low": 12.6,
-   "high": 45.0
+   "h": 8,
+   "forecast": 29.2,
+   "low": 12.3,
+   "high": 44.7
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 19.2,
    "low": 2.3,
    "high": 34.7
@@ -3134,61 +3125,61 @@
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 33.9,
-   "low": 17.0,
-   "high": 49.4
+   "h": 10,
+   "forecast": 33.8,
+   "low": 16.9,
+   "high": 49.3
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 59.0,
-   "low": 42.1,
-   "high": 74.5
+   "h": 11,
+   "forecast": 59.4,
+   "low": 42.5,
+   "high": 74.9
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 17.6,
-   "low": 0.7,
-   "high": 33.1
+   "h": 12,
+   "forecast": 17.5,
+   "low": 0.6,
+   "high": 33.0
   },
   {
    "state": "Perak",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 27.5,
-   "low": 10.6,
-   "high": 43.0
+   "h": 13,
+   "forecast": 27.7,
+   "low": 10.8,
+   "high": 43.2
   },
   {
    "state": "Perak",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 7.7,
-   "low": 2.2,
-   "high": 13.6
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 28.5,
+   "low": 11.6,
+   "high": 44.0
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 7.1,
-   "low": 1.5,
-   "high": 13.0
+   "h": 1,
+   "forecast": 7.2,
+   "low": 1.6,
+   "high": 13.1
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 5.1,
    "low": 0.0,
    "high": 11.0
@@ -3197,25 +3188,25 @@
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 9.1,
+   "h": 3,
+   "forecast": 9.0,
    "low": 3.5,
-   "high": 15.0
+   "high": 14.9
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 13.3,
-   "low": 7.7,
-   "high": 19.2
+   "h": 4,
+   "forecast": 13.2,
+   "low": 7.6,
+   "high": 19.1
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 4.8,
    "low": 0.0,
    "high": 10.7
@@ -3224,7 +3215,7 @@
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 7.8,
    "low": 2.2,
    "high": 13.7
@@ -3233,16 +3224,16 @@
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 7.8,
+   "h": 7,
+   "forecast": 7.6,
    "low": 2.0,
-   "high": 13.8
+   "high": 13.5
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 7.0,
    "low": 1.3,
    "high": 13.1
@@ -3251,7 +3242,7 @@
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 5.1,
    "low": 0.0,
    "high": 11.2
@@ -3260,178 +3251,178 @@
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 8.9,
-   "low": 3.2,
-   "high": 15.0
+   "h": 10,
+   "forecast": 8.7,
+   "low": 3.0,
+   "high": 14.8
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 13.0,
-   "low": 7.3,
-   "high": 19.1
+   "h": 11,
+   "forecast": 12.9,
+   "low": 7.2,
+   "high": 19.0
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 4.9,
+   "h": 12,
+   "forecast": 4.8,
    "low": 0.0,
-   "high": 11.0
+   "high": 10.9
   },
   {
    "state": "Perak",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 7.5,
+   "h": 13,
+   "forecast": 7.6,
    "low": 1.8,
    "high": 13.6
   },
   {
    "state": "Perak",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 36.7,
-   "low": 17.9,
-   "high": 58.0
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 7.2,
+   "low": 1.5,
+   "high": 13.3
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 31.3,
-   "low": 12.5,
+   "low": 12.4,
    "high": 52.6
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 19.7,
-   "low": 0.8,
-   "high": 40.9
+   "h": 2,
+   "forecast": 19.4,
+   "low": 0.5,
+   "high": 40.7
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 39.1,
-   "low": 20.3,
-   "high": 60.4
+   "h": 3,
+   "forecast": 38.7,
+   "low": 19.8,
+   "high": 59.9
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 62.0,
-   "low": 43.2,
-   "high": 83.3
+   "h": 4,
+   "forecast": 62.3,
+   "low": 43.5,
+   "high": 83.6
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 19.9,
-   "low": 1.1,
-   "high": 41.2
+   "h": 5,
+   "forecast": 19.6,
+   "low": 0.7,
+   "high": 40.9
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 35.1,
-   "low": 16.3,
-   "high": 56.4
+   "h": 6,
+   "forecast": 34.8,
+   "low": 16.0,
+   "high": 56.1
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 38.3,
-   "low": 19.6,
-   "high": 58.9
+   "h": 7,
+   "forecast": 38.1,
+   "low": 19.3,
+   "high": 59.4
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 32.6,
-   "low": 14.0,
-   "high": 53.3
+   "h": 8,
+   "forecast": 32.5,
+   "low": 13.8,
+   "high": 53.1
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 20.5,
-   "low": 1.9,
+   "h": 9,
+   "forecast": 20.4,
+   "low": 1.8,
    "high": 41.1
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 38.9,
-   "low": 20.2,
-   "high": 59.5
+   "h": 10,
+   "forecast": 38.5,
+   "low": 19.9,
+   "high": 59.1
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 61.6,
-   "low": 42.9,
-   "high": 82.2
+   "h": 11,
+   "forecast": 61.7,
+   "low": 43.1,
+   "high": 82.4
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 19.9,
-   "low": 1.3,
-   "high": 40.5
+   "h": 12,
+   "forecast": 19.5,
+   "low": 0.9,
+   "high": 40.2
   },
   {
    "state": "Perak",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 32.8,
-   "low": 14.2,
-   "high": 53.4
+   "h": 13,
+   "forecast": 32.4,
+   "low": 13.8,
+   "high": 53.0
   },
   {
    "state": "Perak",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 55.5,
-   "low": 27.5,
-   "high": 83.3
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 33.2,
+   "low": 14.6,
+   "high": 53.8
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 51.3,
    "low": 23.4,
    "high": 79.2
@@ -3440,188 +3431,188 @@
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 33.6,
-   "low": 5.6,
-   "high": 61.4
+   "h": 2,
+   "forecast": 32.7,
+   "low": 4.8,
+   "high": 60.6
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 62.2,
-   "low": 34.2,
-   "high": 90.0
+   "h": 3,
+   "forecast": 61.8,
+   "low": 33.8,
+   "high": 89.6
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 101.1,
-   "low": 73.1,
-   "high": 128.9
+   "h": 4,
+   "forecast": 101.8,
+   "low": 73.9,
+   "high": 129.7
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 33.4,
-   "low": 5.4,
-   "high": 61.2
+   "h": 5,
+   "forecast": 33.1,
+   "low": 5.2,
+   "high": 61.0
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 53.9,
-   "low": 26.0,
-   "high": 81.8
+   "h": 6,
+   "forecast": 54.0,
+   "low": 26.1,
+   "high": 81.9
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 58.2,
-   "low": 30.3,
-   "high": 84.4
+   "h": 7,
+   "forecast": 57.0,
+   "low": 29.0,
+   "high": 84.8
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 52.0,
-   "low": 24.1,
-   "high": 78.2
+   "h": 8,
+   "forecast": 51.5,
+   "low": 23.6,
+   "high": 77.7
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 34.4,
-   "low": 6.5,
-   "high": 60.7
+   "h": 9,
+   "forecast": 33.9,
+   "low": 6.0,
+   "high": 60.1
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 60.2,
-   "low": 32.3,
-   "high": 86.4
+   "h": 10,
+   "forecast": 59.6,
+   "low": 31.7,
+   "high": 85.8
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 99.4,
-   "low": 71.5,
-   "high": 125.6
+   "h": 11,
+   "forecast": 99.2,
+   "low": 71.3,
+   "high": 125.5
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 32.1,
-   "low": 4.2,
-   "high": 58.3
+   "h": 12,
+   "forecast": 31.6,
+   "low": 3.7,
+   "high": 57.9
   },
   {
    "state": "Perak",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 47.9,
-   "low": 20.0,
-   "high": 74.1
+   "h": 13,
+   "forecast": 48.1,
+   "low": 20.2,
+   "high": 74.3
   },
   {
-   "state": "Pulau Pinang",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 32.1,
-   "low": 19.1,
-   "high": 47.8
+   "state": "Perak",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 47.1,
+   "low": 19.2,
+   "high": 73.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 34.1,
-   "low": 21.1,
-   "high": 49.7
+   "h": 1,
+   "forecast": 33.9,
+   "low": 20.9,
+   "high": 49.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 13.0,
    "low": 0.0,
-   "high": 28.6
+   "high": 28.7
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 31.7,
-   "low": 18.6,
-   "high": 47.3
+   "h": 3,
+   "forecast": 31.9,
+   "low": 18.8,
+   "high": 47.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 59.3,
-   "low": 46.3,
-   "high": 74.9
+   "h": 4,
+   "forecast": 59.7,
+   "low": 46.6,
+   "high": 75.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 17.9,
-   "low": 4.9,
-   "high": 33.5
+   "h": 5,
+   "forecast": 17.6,
+   "low": 4.5,
+   "high": 33.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 29.6,
-   "low": 16.6,
-   "high": 45.2
+   "h": 6,
+   "forecast": 30.0,
+   "low": 16.9,
+   "high": 45.6
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 32.0,
-   "low": 19.2,
-   "high": 46.9
+   "h": 7,
+   "forecast": 32.8,
+   "low": 19.8,
+   "high": 48.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 33.7,
+   "h": 8,
+   "forecast": 33.6,
    "low": 20.9,
    "high": 48.6
   },
@@ -3629,61 +3620,61 @@
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 12.8,
-   "low": 0.1,
-   "high": 27.8
+   "h": 9,
+   "forecast": 12.9,
+   "low": 0.2,
+   "high": 27.9
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 30.9,
-   "low": 18.1,
-   "high": 45.8
+   "h": 10,
+   "forecast": 31.1,
+   "low": 18.3,
+   "high": 46.0
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 57.8,
-   "low": 45.0,
-   "high": 72.7
+   "h": 11,
+   "forecast": 58.3,
+   "low": 45.5,
+   "high": 73.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 17.2,
-   "low": 4.4,
-   "high": 32.1
+   "h": 12,
+   "forecast": 17.3,
+   "low": 4.5,
+   "high": 32.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 28.3,
-   "low": 15.5,
-   "high": 43.2
+   "h": 13,
+   "forecast": 28.4,
+   "low": 15.7,
+   "high": 43.4
   },
   {
    "state": "Pulau Pinang",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 9.3,
-   "low": 4.6,
-   "high": 14.1
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 29.0,
+   "low": 16.2,
+   "high": 43.9
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 8.9,
    "low": 4.3,
    "high": 13.7
@@ -3692,7 +3683,7 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 3.3,
    "low": 0.0,
    "high": 8.1
@@ -3701,7 +3692,7 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
+   "h": 3,
    "forecast": 7.6,
    "low": 2.9,
    "high": 12.4
@@ -3710,25 +3701,25 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 13.0,
-   "low": 8.3,
-   "high": 17.8
+   "h": 4,
+   "forecast": 13.2,
+   "low": 8.6,
+   "high": 18.0
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 4.6,
+   "h": 5,
+   "forecast": 4.7,
    "low": 0.0,
-   "high": 9.4
+   "high": 9.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 8.4,
    "low": 3.7,
    "high": 13.2
@@ -3737,16 +3728,16 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 9.2,
-   "low": 4.7,
-   "high": 13.9
+   "h": 7,
+   "forecast": 9.6,
+   "low": 5.0,
+   "high": 14.4
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 8.8,
    "low": 4.3,
    "high": 13.5
@@ -3755,7 +3746,7 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 3.3,
    "low": 0.0,
    "high": 8.0
@@ -3764,98 +3755,98 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 7.4,
-   "low": 2.9,
-   "high": 12.1
+   "h": 10,
+   "forecast": 7.3,
+   "low": 2.8,
+   "high": 12.0
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 12.7,
-   "low": 8.2,
-   "high": 17.4
+   "h": 11,
+   "forecast": 12.9,
+   "low": 8.4,
+   "high": 17.6
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 4.5,
-   "low": 0.0,
-   "high": 9.2
+   "h": 12,
+   "forecast": 4.6,
+   "low": 0.1,
+   "high": 9.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 8.1,
    "low": 3.6,
    "high": 12.8
   },
   {
    "state": "Pulau Pinang",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 37.7,
-   "low": 22.7,
-   "high": 51.1
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 9.1,
+   "low": 4.5,
+   "high": 13.8
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 38.9,
-   "low": 23.8,
-   "high": 52.2
+   "low": 23.9,
+   "high": 52.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 13.3,
    "low": 0.0,
-   "high": 26.6
+   "high": 26.7
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 32.2,
-   "low": 17.1,
+   "h": 3,
+   "forecast": 32.3,
+   "low": 17.2,
    "high": 45.6
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 64.1,
-   "low": 49.0,
-   "high": 77.4
+   "h": 4,
+   "forecast": 64.5,
+   "low": 49.4,
+   "high": 77.9
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 18.5,
-   "low": 3.5,
-   "high": 31.9
+   "h": 5,
+   "forecast": 18.3,
+   "low": 3.2,
+   "high": 31.7
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 31.2,
+   "h": 6,
+   "forecast": 31.3,
    "low": 16.2,
    "high": 44.6
   },
@@ -3863,124 +3854,124 @@
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 37.4,
-   "low": 22.7,
+   "h": 7,
+   "forecast": 37.7,
+   "low": 22.6,
    "high": 51.0
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 38.5,
-   "low": 23.7,
-   "high": 52.1
+   "h": 8,
+   "forecast": 38.8,
+   "low": 24.0,
+   "high": 52.4
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 13.2,
+   "h": 9,
+   "forecast": 13.3,
    "low": 0.0,
-   "high": 26.8
+   "high": 26.9
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 31.4,
-   "low": 16.6,
-   "high": 45.0
+   "h": 10,
+   "forecast": 31.6,
+   "low": 16.9,
+   "high": 45.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 62.2,
-   "low": 47.5,
-   "high": 75.9
+   "h": 11,
+   "forecast": 62.8,
+   "low": 48.1,
+   "high": 76.4
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 18.0,
-   "low": 3.3,
-   "high": 31.7
+   "h": 12,
+   "forecast": 17.9,
+   "low": 3.1,
+   "high": 31.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 29.6,
+   "h": 13,
+   "forecast": 29.5,
    "low": 14.8,
    "high": 43.2
   },
   {
    "state": "Pulau Pinang",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 56.1,
-   "low": 36.0,
-   "high": 78.8
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 33.1,
+   "low": 18.4,
+   "high": 46.8
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 60.2,
-   "low": 40.1,
-   "high": 82.9
+   "h": 1,
+   "forecast": 60.1,
+   "low": 40.0,
+   "high": 82.7
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 20.7,
+   "h": 2,
+   "forecast": 20.6,
    "low": 0.5,
-   "high": 43.3
+   "high": 43.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 54.2,
-   "low": 34.1,
+   "h": 3,
+   "forecast": 54.3,
+   "low": 34.2,
    "high": 76.9
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 98.9,
-   "low": 78.8,
-   "high": 121.5
+   "h": 4,
+   "forecast": 99.7,
+   "low": 79.6,
+   "high": 122.4
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 30.9,
-   "low": 10.8,
-   "high": 53.6
+   "h": 5,
+   "forecast": 30.7,
+   "low": 10.6,
+   "high": 53.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 48.7,
    "low": 28.6,
    "high": 71.3
@@ -3989,205 +3980,205 @@
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 54.7,
-   "low": 34.5,
-   "high": 77.7
+   "h": 7,
+   "forecast": 54.8,
+   "low": 34.7,
+   "high": 77.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 58.0,
-   "low": 37.7,
-   "high": 81.0
+   "h": 8,
+   "forecast": 58.2,
+   "low": 38.0,
+   "high": 81.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 20.5,
-   "low": 0.2,
+   "low": 0.3,
    "high": 43.5
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 51.1,
-   "low": 30.8,
-   "high": 74.1
+   "low": 30.9,
+   "high": 74.2
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 94.0,
-   "low": 73.7,
-   "high": 117.0
+   "h": 11,
+   "forecast": 95.4,
+   "low": 75.2,
+   "high": 118.4
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 29.5,
-   "low": 9.2,
-   "high": 52.5
+   "h": 12,
+   "forecast": 29.3,
+   "low": 9.0,
+   "high": 52.3
   },
   {
    "state": "Pulau Pinang",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 44.8,
-   "low": 24.5,
-   "high": 67.8
+   "h": 13,
+   "forecast": 44.5,
+   "low": 24.3,
+   "high": 67.5
   },
   {
-   "state": "Sabah",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 20.4,
-   "low": 5.7,
-   "high": 34.7
+   "state": "Pulau Pinang",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 47.3,
+   "low": 27.0,
+   "high": 70.3
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 18.4,
-   "low": 3.7,
-   "high": 32.7
+   "h": 1,
+   "forecast": 18.2,
+   "low": 3.5,
+   "high": 32.5
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 13.9,
+   "h": 2,
+   "forecast": 13.7,
    "low": 0.0,
-   "high": 28.2
+   "high": 28.0
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 42.2,
-   "low": 27.5,
-   "high": 56.5
+   "h": 3,
+   "forecast": 41.1,
+   "low": 26.4,
+   "high": 55.4
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 58.1,
-   "low": 43.4,
-   "high": 72.4
+   "h": 4,
+   "forecast": 57.5,
+   "low": 42.8,
+   "high": 71.8
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 10.8,
+   "h": 5,
+   "forecast": 10.3,
    "low": 0.0,
-   "high": 25.0
+   "high": 24.5
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 16.5,
-   "low": 1.8,
-   "high": 30.7
+   "h": 6,
+   "forecast": 16.1,
+   "low": 1.4,
+   "high": 30.4
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 20.8,
-   "low": 6.0,
-   "high": 35.4
+   "h": 7,
+   "forecast": 20.3,
+   "low": 5.6,
+   "high": 34.6
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 18.8,
-   "low": 3.9,
-   "high": 33.3
+   "h": 8,
+   "forecast": 18.4,
+   "low": 3.6,
+   "high": 33.0
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 14.1,
+   "h": 9,
+   "forecast": 13.9,
    "low": 0.0,
-   "high": 28.6
+   "high": 28.5
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 41.6,
-   "low": 26.8,
-   "high": 56.2
+   "h": 10,
+   "forecast": 41.0,
+   "low": 26.1,
+   "high": 55.6
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 53.7,
-   "low": 38.9,
-   "high": 68.3
+   "h": 11,
+   "forecast": 54.0,
+   "low": 39.1,
+   "high": 68.5
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 10.4,
+   "h": 12,
+   "forecast": 10.3,
    "low": 0.0,
-   "high": 25.0
+   "high": 24.8
   },
   {
    "state": "Sabah",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 15.1,
-   "low": 0.2,
-   "high": 29.7
+   "h": 13,
+   "forecast": 14.8,
+   "low": 0.0,
+   "high": 29.4
   },
   {
    "state": "Sabah",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 3.8,
-   "low": 0.0,
-   "high": 8.6
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 17.9,
+   "low": 3.1,
+   "high": 32.5
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 3.5,
    "low": 0.0,
    "high": 8.3
@@ -4196,7 +4187,7 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 3.3,
    "low": 0.0,
    "high": 8.1
@@ -4205,25 +4196,25 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 8.3,
-   "low": 4.1,
-   "high": 13.1
+   "h": 3,
+   "forecast": 8.1,
+   "low": 4.0,
+   "high": 12.9
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 10.9,
-   "low": 6.7,
-   "high": 15.6
+   "h": 4,
+   "forecast": 11.0,
+   "low": 6.8,
+   "high": 15.8
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 2.5,
    "low": 0.0,
    "high": 7.3
@@ -4232,7 +4223,7 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 3.4,
    "low": 0.0,
    "high": 8.2
@@ -4241,16 +4232,16 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 3.8,
    "low": 0.0,
-   "high": 8.7
+   "high": 8.6
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 3.5,
    "low": 0.0,
    "high": 8.4
@@ -4259,7 +4250,7 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 3.3,
    "low": 0.0,
    "high": 8.2
@@ -4268,25 +4259,25 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 8.1,
-   "low": 3.8,
-   "high": 13.0
+   "h": 10,
+   "forecast": 8.0,
+   "low": 3.7,
+   "high": 12.9
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 10.3,
-   "low": 6.0,
-   "high": 15.2
+   "h": 11,
+   "forecast": 10.5,
+   "low": 6.1,
+   "high": 15.3
   },
   {
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 2.5,
    "low": 0.0,
    "high": 7.3
@@ -4295,52 +4286,52 @@
    "state": "Sabah",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 3.2,
    "low": 0.0,
    "high": 8.1
   },
   {
    "state": "Sabah",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 21.2,
-   "low": 5.2,
-   "high": 36.6
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 3.5,
+   "low": 0.0,
+   "high": 8.4
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 19.3,
-   "low": 3.3,
-   "high": 34.7
+   "h": 1,
+   "forecast": 18.9,
+   "low": 2.9,
+   "high": 34.3
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 16.8,
-   "low": 0.8,
-   "high": 32.2
+   "h": 2,
+   "forecast": 16.5,
+   "low": 0.5,
+   "high": 31.9
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 43.9,
-   "low": 27.9,
-   "high": 59.3
+   "h": 3,
+   "forecast": 43.1,
+   "low": 27.1,
+   "high": 58.5
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 58.7,
    "low": 42.7,
    "high": 74.1
@@ -4349,232 +4340,232 @@
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 13.1,
+   "h": 5,
+   "forecast": 12.7,
    "low": 0.0,
-   "high": 28.5
+   "high": 28.1
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 19.0,
-   "low": 3.0,
-   "high": 34.4
+   "h": 6,
+   "forecast": 18.8,
+   "low": 2.8,
+   "high": 34.2
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 21.9,
-   "low": 6.2,
-   "high": 37.6
+   "h": 7,
+   "forecast": 21.8,
+   "low": 5.8,
+   "high": 37.3
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 19.7,
-   "low": 4.0,
-   "high": 35.4
+   "h": 8,
+   "forecast": 19.5,
+   "low": 3.8,
+   "high": 35.1
   },
   {
    "state": "Sabah",
    "blood_type": "B",
    "date": "2026-12-18",
+   "h": 9,
+   "forecast": 16.8,
+   "low": 1.0,
+   "high": 32.4
+  },
+  {
+   "state": "Sabah",
+   "blood_type": "B",
+   "date": "2026-12-19",
    "h": 10,
-   "forecast": 17.0,
-   "low": 1.3,
+   "forecast": 43.3,
+   "low": 27.6,
+   "high": 59.0
+  },
+  {
+   "state": "Sabah",
+   "blood_type": "B",
+   "date": "2026-12-20",
+   "h": 11,
+   "forecast": 53.8,
+   "low": 38.1,
+   "high": 69.5
+  },
+  {
+   "state": "Sabah",
+   "blood_type": "B",
+   "date": "2026-12-21",
+   "h": 12,
+   "forecast": 12.6,
+   "low": 0.0,
+   "high": 28.2
+  },
+  {
+   "state": "Sabah",
+   "blood_type": "B",
+   "date": "2026-12-22",
+   "h": 13,
+   "forecast": 17.1,
+   "low": 1.4,
    "high": 32.7
   },
   {
    "state": "Sabah",
    "blood_type": "B",
-   "date": "2026-12-19",
-   "h": 11,
-   "forecast": 43.9,
-   "low": 28.2,
-   "high": 59.6
-  },
-  {
-   "state": "Sabah",
-   "blood_type": "B",
-   "date": "2026-12-20",
-   "h": 12,
-   "forecast": 53.5,
-   "low": 37.8,
-   "high": 69.2
-  },
-  {
-   "state": "Sabah",
-   "blood_type": "B",
-   "date": "2026-12-21",
-   "h": 13,
-   "forecast": 12.8,
-   "low": 0.0,
-   "high": 28.4
-  },
-  {
-   "state": "Sabah",
-   "blood_type": "B",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "h": 14,
-   "forecast": 17.4,
-   "low": 1.6,
-   "high": 33.0
-  },
-  {
-   "state": "Sabah",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 45.8,
-   "low": 19.6,
-   "high": 70.2
+   "forecast": 18.9,
+   "low": 3.2,
+   "high": 34.6
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 39.9,
-   "low": 13.6,
-   "high": 64.3
+   "h": 1,
+   "forecast": 40.1,
+   "low": 13.8,
+   "high": 64.5
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 34.0,
-   "low": 7.7,
-   "high": 58.4
+   "h": 2,
+   "forecast": 33.5,
+   "low": 7.2,
+   "high": 57.9
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 93.5,
-   "low": 67.2,
-   "high": 117.9
+   "h": 3,
+   "forecast": 94.0,
+   "low": 67.7,
+   "high": 118.4
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 125.3,
-   "low": 99.0,
-   "high": 149.7
+   "h": 4,
+   "forecast": 128.1,
+   "low": 101.8,
+   "high": 152.5
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 28.3,
-   "low": 2.0,
-   "high": 52.7
+   "h": 5,
+   "forecast": 27.2,
+   "low": 0.9,
+   "high": 51.6
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 37.8,
-   "low": 11.5,
-   "high": 62.2
+   "h": 6,
+   "forecast": 37.6,
+   "low": 11.3,
+   "high": 62.0
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 47.8,
-   "low": 21.2,
-   "high": 73.3
+   "h": 7,
+   "forecast": 45.9,
+   "low": 19.6,
+   "high": 70.3
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 40.2,
-   "low": 13.5,
-   "high": 65.6
+   "low": 13.6,
+   "high": 65.7
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 33.8,
-   "low": 7.1,
-   "high": 59.2
+   "h": 9,
+   "forecast": 33.3,
+   "low": 6.6,
+   "high": 58.7
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 90.0,
-   "low": 63.3,
-   "high": 115.4
+   "h": 10,
+   "forecast": 89.5,
+   "low": 62.8,
+   "high": 114.9
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 99.8,
-   "low": 73.1,
-   "high": 125.3
+   "h": 11,
+   "forecast": 104.2,
+   "low": 77.6,
+   "high": 129.7
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 26.8,
-   "low": 0.1,
-   "high": 52.2
+   "h": 12,
+   "forecast": 26.0,
+   "low": 0.0,
+   "high": 51.4
   },
   {
    "state": "Sabah",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 33.6,
+   "h": 13,
+   "forecast": 33.5,
    "low": 6.9,
    "high": 59.0
   },
   {
-   "state": "Sarawak",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 22.5,
-   "low": 12.1,
-   "high": 34.8
+   "state": "Sabah",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 42.2,
+   "low": 15.5,
+   "high": 67.6
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 21.7,
-   "low": 11.3,
-   "high": 33.9
+   "h": 1,
+   "forecast": 21.4,
+   "low": 11.0,
+   "high": 33.7
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 13.1,
    "low": 2.7,
    "high": 25.4
@@ -4583,16 +4574,16 @@
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 44.8,
-   "low": 34.4,
-   "high": 57.1
+   "h": 3,
+   "forecast": 45.3,
+   "low": 34.8,
+   "high": 57.5
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 65.9,
    "low": 55.4,
    "high": 78.1
@@ -4601,98 +4592,98 @@
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 11.1,
    "low": 0.7,
-   "high": 23.4
+   "high": 23.3
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 18.6,
-   "low": 8.1,
-   "high": 30.8
+   "h": 6,
+   "forecast": 18.2,
+   "low": 7.8,
+   "high": 30.5
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 22.8,
-   "low": 12.7,
-   "high": 35.1
+   "h": 7,
+   "forecast": 22.3,
+   "low": 11.9,
+   "high": 34.5
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 22.0,
-   "low": 11.9,
-   "high": 34.3
+   "h": 8,
+   "forecast": 21.5,
+   "low": 11.5,
+   "high": 33.8
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 13.3,
-   "low": 3.2,
+   "h": 9,
+   "forecast": 13.2,
+   "low": 3.1,
    "high": 25.5
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 44.8,
-   "low": 34.7,
-   "high": 57.1
+   "h": 10,
+   "forecast": 44.9,
+   "low": 34.8,
+   "high": 57.2
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 65.1,
-   "low": 55.0,
-   "high": 77.4
+   "h": 11,
+   "forecast": 65.2,
+   "low": 55.2,
+   "high": 77.5
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 11.3,
-   "low": 1.2,
-   "high": 23.6
+   "h": 12,
+   "forecast": 11.0,
+   "low": 0.9,
+   "high": 23.3
   },
   {
    "state": "Sarawak",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 17.6,
-   "low": 7.5,
-   "high": 29.9
+   "h": 13,
+   "forecast": 17.4,
+   "low": 7.3,
+   "high": 29.7
   },
   {
    "state": "Sarawak",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 7.4,
-   "low": 3.6,
-   "high": 12.1
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 20.5,
+   "low": 10.4,
+   "high": 32.8
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 5.8,
+   "h": 1,
+   "forecast": 5.9,
    "low": 2.1,
    "high": 10.6
   },
@@ -4700,8 +4691,8 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 3.7,
+   "h": 2,
+   "forecast": 3.6,
    "low": 0.0,
    "high": 8.4
   },
@@ -4709,26 +4700,26 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 12.0,
-   "low": 8.3,
-   "high": 16.8
+   "h": 3,
+   "forecast": 11.9,
+   "low": 8.2,
+   "high": 16.7
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 15.1,
    "low": 11.3,
-   "high": 19.9
+   "high": 19.8
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 3.4,
+   "h": 5,
+   "forecast": 3.5,
    "low": 0.0,
    "high": 8.2
   },
@@ -4736,16 +4727,16 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 5.3,
    "low": 1.5,
-   "high": 10.0
+   "high": 10.1
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 7.4,
    "low": 3.7,
    "high": 12.2
@@ -4754,17 +4745,17 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 5.8,
-   "low": 2.1,
-   "high": 10.6
+   "h": 8,
+   "forecast": 5.9,
+   "low": 2.2,
+   "high": 10.7
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 3.6,
+   "h": 9,
+   "forecast": 3.7,
    "low": 0.0,
    "high": 8.4
   },
@@ -4772,25 +4763,25 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 11.8,
-   "low": 8.2,
-   "high": 16.6
+   "h": 10,
+   "forecast": 11.7,
+   "low": 8.0,
+   "high": 16.5
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 14.9,
    "low": 11.2,
-   "high": 19.6
+   "high": 19.7
   },
   {
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 3.4,
    "low": 0.0,
    "high": 8.2
@@ -4799,16 +4790,79 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 5.2,
+   "h": 13,
+   "forecast": 5.3,
    "low": 1.6,
-   "high": 10.0
+   "high": 10.1
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 7.2,
+   "low": 3.6,
+   "high": 12.0
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "h": 1,
+   "forecast": 24.9,
+   "low": 11.6,
+   "high": 36.9
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-11",
+   "h": 2,
+   "forecast": 16.7,
+   "low": 3.4,
+   "high": 28.7
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-12",
+   "h": 3,
+   "forecast": 54.9,
+   "low": 41.6,
+   "high": 67.0
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 72.4,
+   "low": 59.1,
+   "high": 84.4
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-14",
+   "h": 5,
+   "forecast": 15.0,
+   "low": 1.7,
+   "high": 27.1
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 24.8,
+   "low": 11.4,
+   "high": 36.8
+  },
+  {
+   "state": "Sarawak",
+   "blood_type": "B",
+   "date": "2026-12-16",
+   "h": 7,
    "forecast": 29.1,
    "low": 15.8,
    "high": 41.1
@@ -4816,206 +4870,143 @@
   {
    "state": "Sarawak",
    "blood_type": "B",
-   "date": "2026-12-10",
-   "h": 2,
-   "forecast": 25.1,
-   "low": 11.8,
-   "high": 37.1
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-11",
-   "h": 3,
-   "forecast": 16.8,
-   "low": 3.5,
-   "high": 28.8
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-12",
-   "h": 4,
-   "forecast": 54.6,
-   "low": 41.2,
-   "high": 66.6
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 71.9,
-   "low": 58.6,
-   "high": 83.9
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 15.0,
-   "low": 1.6,
-   "high": 27.0
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 24.8,
-   "low": 11.5,
-   "high": 36.9
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
-   "date": "2026-12-16",
-   "h": 8,
-   "forecast": 29.2,
-   "low": 15.8,
-   "high": 41.2
-  },
-  {
-   "state": "Sarawak",
-   "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 25.2,
-   "low": 11.8,
-   "high": 37.1
+   "h": 8,
+   "forecast": 25.0,
+   "low": 11.7,
+   "high": 37.0
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 16.9,
    "low": 3.5,
-   "high": 28.8
+   "high": 28.9
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 54.0,
-   "low": 40.6,
-   "high": 66.0
+   "h": 10,
+   "forecast": 54.1,
+   "low": 40.7,
+   "high": 66.1
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 70.6,
-   "low": 57.3,
-   "high": 82.6
+   "h": 11,
+   "forecast": 71.3,
+   "low": 57.9,
+   "high": 83.3
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 14.8,
-   "low": 1.5,
-   "high": 26.8
+   "h": 12,
+   "forecast": 14.6,
+   "low": 1.3,
+   "high": 26.6
   },
   {
    "state": "Sarawak",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 23.3,
    "low": 9.9,
-   "high": 35.2
+   "high": 35.3
   },
   {
    "state": "Sarawak",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 38.7,
-   "low": 18.3,
-   "high": 56.1
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 26.3,
+   "low": 12.9,
+   "high": 38.2
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 34.8,
-   "low": 14.4,
-   "high": 52.2
+   "h": 1,
+   "forecast": 34.5,
+   "low": 14.1,
+   "high": 51.9
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 23.4,
-   "low": 3.0,
-   "high": 40.8
+   "h": 2,
+   "forecast": 23.3,
+   "low": 2.9,
+   "high": 40.7
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 78.1,
-   "low": 57.7,
-   "high": 95.6
+   "h": 3,
+   "forecast": 78.4,
+   "low": 58.0,
+   "high": 95.9
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 105.1,
-   "low": 84.7,
-   "high": 122.5
+   "h": 4,
+   "forecast": 106.1,
+   "low": 85.7,
+   "high": 123.6
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 20.1,
+   "h": 5,
+   "forecast": 20.3,
    "low": 0.0,
-   "high": 37.6
+   "high": 37.7
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 34.3,
-   "low": 13.9,
+   "low": 13.8,
    "high": 51.7
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 39.1,
-   "low": 18.5,
-   "high": 56.3
+   "h": 7,
+   "forecast": 39.0,
+   "low": 18.6,
+   "high": 56.5
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 35.2,
-   "low": 14.6,
-   "high": 52.4
+   "h": 8,
+   "forecast": 34.9,
+   "low": 14.3,
+   "high": 52.1
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 23.6,
    "low": 2.9,
    "high": 40.7
@@ -5024,89 +5015,89 @@
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 77.0,
-   "low": 56.3,
-   "high": 94.1
+   "h": 10,
+   "forecast": 76.9,
+   "low": 56.2,
+   "high": 94.0
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 102.2,
-   "low": 81.6,
-   "high": 119.4
+   "h": 11,
+   "forecast": 102.7,
+   "low": 82.1,
+   "high": 119.9
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 19.9,
+   "h": 12,
+   "forecast": 19.7,
    "low": 0.0,
-   "high": 37.0
+   "high": 36.9
   },
   {
    "state": "Sarawak",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 32.3,
-   "low": 11.7,
-   "high": 49.5
+   "h": 13,
+   "forecast": 31.9,
+   "low": 11.3,
+   "high": 49.1
   },
   {
-   "state": "Selangor",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 19.2,
-   "low": 4.4,
-   "high": 34.1
+   "state": "Sarawak",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 34.4,
+   "low": 13.8,
+   "high": 51.6
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 19.0,
-   "low": 4.2,
-   "high": 34.0
+   "h": 1,
+   "forecast": 18.8,
+   "low": 4.0,
+   "high": 33.7
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 13.7,
+   "h": 2,
+   "forecast": 13.0,
    "low": 0.0,
-   "high": 28.7
+   "high": 27.9
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 17.1,
-   "low": 2.3,
-   "high": 32.0
+   "h": 3,
+   "forecast": 16.7,
+   "low": 1.9,
+   "high": 31.7
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 46.3,
-   "low": 31.4,
+   "low": 31.5,
    "high": 61.2
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 3.1,
+   "h": 5,
+   "forecast": 3.2,
    "low": 0.0,
    "high": 18.1
   },
@@ -5114,7 +5105,7 @@
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 18.8,
    "low": 4.0,
    "high": 33.8
@@ -5123,79 +5114,79 @@
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 19.9,
-   "low": 5.1,
-   "high": 34.6
+   "h": 7,
+   "forecast": 20.1,
+   "low": 5.2,
+   "high": 35.0
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 21.6,
-   "low": 6.8,
-   "high": 36.3
+   "h": 8,
+   "forecast": 21.4,
+   "low": 6.6,
+   "high": 36.0
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 11.3,
+   "h": 9,
+   "forecast": 11.5,
    "low": 0.0,
-   "high": 26.0
+   "high": 26.1
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 21.2,
-   "low": 6.5,
-   "high": 35.9
+   "h": 10,
+   "forecast": 21.4,
+   "low": 6.7,
+   "high": 36.1
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 51.5,
-   "low": 36.8,
-   "high": 66.2
+   "h": 11,
+   "forecast": 51.7,
+   "low": 36.9,
+   "high": 66.3
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 3.4,
+   "h": 12,
+   "forecast": 3.6,
    "low": 0.0,
-   "high": 18.1
+   "high": 18.2
   },
   {
    "state": "Selangor",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 19.3,
+   "h": 13,
+   "forecast": 19.2,
    "low": 4.5,
-   "high": 34.0
+   "high": 33.9
   },
   {
    "state": "Selangor",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 4.7,
-   "low": 0.0,
-   "high": 9.5
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 19.0,
+   "low": 4.3,
+   "high": 33.7
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 5.1,
    "low": 0.1,
    "high": 9.9
@@ -5204,25 +5195,25 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 3.6,
+   "h": 2,
+   "forecast": 3.5,
    "low": 0.0,
-   "high": 8.4
+   "high": 8.3
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 4.5,
+   "h": 3,
+   "forecast": 4.4,
    "low": 0.0,
-   "high": 9.4
+   "high": 9.2
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 9.0,
    "low": 4.1,
    "high": 13.9
@@ -5231,16 +5222,16 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 1.3,
    "low": 0.0,
-   "high": 6.2
+   "high": 6.1
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 4.5,
    "low": 0.0,
    "high": 9.3
@@ -5249,7 +5240,7 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-16",
-   "h": 8,
+   "h": 7,
    "forecast": 4.7,
    "low": 0.0,
    "high": 9.6
@@ -5258,7 +5249,7 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 5.4,
    "low": 0.5,
    "high": 10.3
@@ -5267,7 +5258,7 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 2.9,
    "low": 0.0,
    "high": 7.8
@@ -5276,80 +5267,80 @@
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 5.0,
-   "low": 0.2,
+   "low": 0.1,
    "high": 9.9
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 9.8,
-   "low": 5.0,
-   "high": 14.7
+   "h": 11,
+   "forecast": 9.9,
+   "low": 5.1,
+   "high": 14.8
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 1.3,
+   "h": 12,
+   "forecast": 1.4,
    "low": 0.0,
-   "high": 6.2
+   "high": 6.3
   },
   {
    "state": "Selangor",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
+   "h": 13,
    "forecast": 4.6,
    "low": 0.0,
    "high": 9.5
   },
   {
    "state": "Selangor",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 21.0,
-   "low": 2.6,
-   "high": 37.2
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 4.7,
+   "low": 0.0,
+   "high": 9.6
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 22.6,
-   "low": 4.3,
-   "high": 38.8
+   "h": 1,
+   "forecast": 22.4,
+   "low": 4.0,
+   "high": 38.5
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 14.8,
+   "h": 2,
+   "forecast": 15.7,
    "low": 0.0,
-   "high": 30.9
+   "high": 31.9
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 18.8,
-   "low": 0.4,
-   "high": 34.9
+   "h": 3,
+   "forecast": 18.3,
+   "low": 0.0,
+   "high": 34.5
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 46.5,
+   "h": 4,
+   "forecast": 46.4,
    "low": 28.1,
    "high": 62.6
   },
@@ -5357,34 +5348,34 @@
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 4.1,
    "low": 0.0,
-   "high": 20.3
+   "high": 20.2
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 23.2,
-   "low": 4.9,
-   "high": 39.4
+   "h": 6,
+   "forecast": 23.0,
+   "low": 4.7,
+   "high": 39.2
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 22.0,
+   "h": 7,
+   "forecast": 21.9,
    "low": 3.5,
-   "high": 38.6
+   "high": 38.0
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
+   "h": 8,
    "forecast": 25.7,
    "low": 7.2,
    "high": 42.3
@@ -5393,7 +5384,7 @@
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 13.5,
    "low": 0.0,
    "high": 30.1
@@ -5402,178 +5393,178 @@
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 24.3,
-   "low": 5.8,
-   "high": 40.9
+   "h": 10,
+   "forecast": 24.4,
+   "low": 5.9,
+   "high": 41.0
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 51.8,
-   "low": 33.4,
-   "high": 68.5
+   "h": 11,
+   "forecast": 52.0,
+   "low": 33.5,
+   "high": 68.6
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 4.3,
+   "h": 12,
+   "forecast": 4.5,
    "low": 0.0,
-   "high": 20.9
+   "high": 21.1
   },
   {
    "state": "Selangor",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 23.1,
-   "low": 4.6,
-   "high": 39.7
+   "h": 13,
+   "forecast": 22.9,
+   "low": 4.5,
+   "high": 39.6
   },
   {
    "state": "Selangor",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 30.8,
-   "low": 8.7,
-   "high": 55.1
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 20.4,
+   "low": 1.9,
+   "high": 37.0
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 34.8,
-   "low": 12.7,
-   "high": 59.1
+   "h": 1,
+   "forecast": 34.4,
+   "low": 12.3,
+   "high": 58.7
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 22.5,
-   "low": 0.4,
-   "high": 46.8
+   "h": 2,
+   "forecast": 22.4,
+   "low": 0.3,
+   "high": 46.7
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 31.0,
-   "low": 8.9,
-   "high": 55.3
-  },
-  {
-   "state": "Selangor",
-   "blood_type": "O",
-   "date": "2026-12-13",
-   "h": 5,
-   "forecast": 77.2,
-   "low": 55.1,
-   "high": 101.5
-  },
-  {
-   "state": "Selangor",
-   "blood_type": "O",
-   "date": "2026-12-14",
-   "h": 6,
-   "forecast": 6.6,
-   "low": 0.0,
-   "high": 30.9
-  },
-  {
-   "state": "Selangor",
-   "blood_type": "O",
-   "date": "2026-12-15",
-   "h": 7,
-   "forecast": 31.9,
-   "low": 9.8,
-   "high": 56.1
-  },
-  {
-   "state": "Selangor",
-   "blood_type": "O",
-   "date": "2026-12-16",
-   "h": 8,
-   "forecast": 32.5,
+   "h": 3,
+   "forecast": 31.5,
    "low": 9.4,
    "high": 55.8
   },
   {
    "state": "Selangor",
    "blood_type": "O",
+   "date": "2026-12-13",
+   "h": 4,
+   "forecast": 77.3,
+   "low": 55.2,
+   "high": 101.6
+  },
+  {
+   "state": "Selangor",
+   "blood_type": "O",
+   "date": "2026-12-14",
+   "h": 5,
+   "forecast": 6.8,
+   "low": 0.0,
+   "high": 31.1
+  },
+  {
+   "state": "Selangor",
+   "blood_type": "O",
+   "date": "2026-12-15",
+   "h": 6,
+   "forecast": 31.8,
+   "low": 9.7,
+   "high": 56.1
+  },
+  {
+   "state": "Selangor",
+   "blood_type": "O",
+   "date": "2026-12-16",
+   "h": 7,
+   "forecast": 32.5,
+   "low": 10.3,
+   "high": 56.7
+  },
+  {
+   "state": "Selangor",
+   "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 38.1,
-   "low": 15.0,
-   "high": 61.4
+   "h": 8,
+   "forecast": 38.3,
+   "low": 15.2,
+   "high": 61.6
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 19.8,
+   "h": 9,
+   "forecast": 19.7,
    "low": 0.0,
-   "high": 43.1
+   "high": 43.0
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 37.5,
-   "low": 14.4,
-   "high": 60.8
+   "h": 10,
+   "forecast": 37.9,
+   "low": 14.8,
+   "high": 61.2
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 81.1,
-   "low": 58.0,
-   "high": 104.4
+   "h": 11,
+   "forecast": 83.6,
+   "low": 60.5,
+   "high": 106.9
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 6.8,
+   "h": 12,
+   "forecast": 7.5,
    "low": 0.0,
-   "high": 30.1
+   "high": 30.7
   },
   {
    "state": "Selangor",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 32.2,
-   "low": 9.1,
-   "high": 55.5
+   "h": 13,
+   "forecast": 32.3,
+   "low": 9.2,
+   "high": 55.6
   },
   {
-   "state": "Terengganu",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 15.5,
-   "low": 5.6,
-   "high": 26.0
+   "state": "Selangor",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 30.1,
+   "low": 7.0,
+   "high": 53.4
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 14.4,
    "low": 4.6,
    "high": 25.0
@@ -5582,79 +5573,79 @@
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 13.8,
-   "low": 3.9,
-   "high": 24.3
+   "low": 4.0,
+   "high": 24.4
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 16.2,
-   "low": 6.4,
-   "high": 26.8
+   "h": 3,
+   "forecast": 16.4,
+   "low": 6.6,
+   "high": 27.0
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 12.9,
-   "low": 3.0,
-   "high": 23.4
+   "h": 4,
+   "forecast": 12.7,
+   "low": 2.9,
+   "high": 23.3
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 13.5,
-   "low": 3.6,
-   "high": 24.0
+   "h": 5,
+   "forecast": 13.3,
+   "low": 3.5,
+   "high": 23.9
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 16.3,
-   "low": 6.5,
-   "high": 26.9
+   "h": 6,
+   "forecast": 16.1,
+   "low": 6.3,
+   "high": 26.7
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 15.7,
-   "low": 5.7,
-   "high": 26.4
+   "h": 7,
+   "forecast": 15.5,
+   "low": 5.6,
+   "high": 26.0
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 14.6,
-   "low": 4.6,
-   "high": 25.3
+   "h": 8,
+   "forecast": 14.5,
+   "low": 4.5,
+   "high": 25.2
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 14.0,
-   "low": 4.0,
-   "high": 24.7
+   "h": 9,
+   "forecast": 13.9,
+   "low": 3.9,
+   "high": 24.6
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 16.5,
    "low": 6.5,
    "high": 27.2
@@ -5663,16 +5654,16 @@
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 13.0,
-   "low": 3.0,
-   "high": 23.7
+   "h": 11,
+   "forecast": 12.9,
+   "low": 2.9,
+   "high": 23.6
   },
   {
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
+   "h": 12,
    "forecast": 13.8,
    "low": 3.8,
    "high": 24.5
@@ -5681,34 +5672,34 @@
    "state": "Terengganu",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 15.6,
-   "low": 5.6,
-   "high": 26.3
+   "h": 13,
+   "forecast": 15.7,
+   "low": 5.7,
+   "high": 26.4
   },
   {
    "state": "Terengganu",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 4.4,
-   "low": 0.7,
-   "high": 8.5
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 14.7,
+   "low": 4.6,
+   "high": 25.3
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 4.4,
-   "low": 0.7,
-   "high": 8.5
+   "h": 1,
+   "forecast": 4.5,
+   "low": 0.8,
+   "high": 8.6
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 3.7,
    "low": 0.0,
    "high": 7.8
@@ -5717,16 +5708,16 @@
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 4.4,
-   "low": 0.7,
-   "high": 8.5
+   "h": 3,
+   "forecast": 4.5,
+   "low": 0.8,
+   "high": 8.6
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 3.7,
    "low": 0.0,
    "high": 7.8
@@ -5735,24 +5726,33 @@
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 4.5,
-   "low": 0.8,
-   "high": 8.6
+   "h": 5,
+   "forecast": 4.6,
+   "low": 0.9,
+   "high": 8.7
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 4.8,
-   "low": 1.1,
+   "h": 6,
+   "forecast": 4.9,
+   "low": 1.2,
    "high": 8.9
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-16",
+   "h": 7,
+   "forecast": 4.6,
+   "low": 0.9,
+   "high": 8.6
+  },
+  {
+   "state": "Terengganu",
+   "blood_type": "AB",
+   "date": "2026-12-17",
    "h": 8,
    "forecast": 4.5,
    "low": 0.9,
@@ -5761,17 +5761,8 @@
   {
    "state": "Terengganu",
    "blood_type": "AB",
-   "date": "2026-12-17",
-   "h": 9,
-   "forecast": 4.4,
-   "low": 0.8,
-   "high": 8.5
-  },
-  {
-   "state": "Terengganu",
-   "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 3.8,
    "low": 0.1,
    "high": 7.9
@@ -5780,16 +5771,16 @@
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
+   "h": 10,
    "forecast": 4.5,
-   "low": 0.8,
+   "low": 0.9,
    "high": 8.6
   },
   {
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
+   "h": 11,
    "forecast": 3.7,
    "low": 0.1,
    "high": 7.8
@@ -5798,44 +5789,44 @@
    "state": "Terengganu",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 4.7,
-   "low": 1.0,
-   "high": 8.7
-  },
-  {
-   "state": "Terengganu",
-   "blood_type": "AB",
-   "date": "2026-12-22",
-   "h": 14,
+   "h": 12,
    "forecast": 4.7,
    "low": 1.1,
    "high": 8.8
   },
   {
    "state": "Terengganu",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 17.4,
-   "low": 5.7,
-   "high": 29.9
+   "blood_type": "AB",
+   "date": "2026-12-22",
+   "h": 13,
+   "forecast": 4.7,
+   "low": 1.1,
+   "high": 8.8
+  },
+  {
+   "state": "Terengganu",
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 4.3,
+   "low": 0.7,
+   "high": 8.4
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 17.6,
-   "low": 5.9,
-   "high": 30.1
+   "h": 1,
+   "forecast": 17.5,
+   "low": 5.8,
+   "high": 30.0
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 16.0,
+   "h": 2,
+   "forecast": 16.1,
    "low": 4.4,
    "high": 28.6
   },
@@ -5843,16 +5834,16 @@
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 18.1,
-   "low": 6.4,
-   "high": 30.6
+   "h": 3,
+   "forecast": 18.3,
+   "low": 6.6,
+   "high": 30.8
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
+   "h": 4,
    "forecast": 14.2,
    "low": 2.5,
    "high": 26.7
@@ -5861,7 +5852,7 @@
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
+   "h": 5,
    "forecast": 16.7,
    "low": 5.0,
    "high": 29.2
@@ -5870,44 +5861,44 @@
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
+   "h": 6,
    "forecast": 18.2,
    "low": 6.5,
-   "high": 30.7
+   "high": 30.8
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 17.4,
-   "low": 5.7,
-   "high": 29.8
+   "h": 7,
+   "forecast": 17.0,
+   "low": 5.3,
+   "high": 29.5
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 17.5,
-   "low": 5.7,
-   "high": 29.8
+   "h": 8,
+   "forecast": 17.4,
+   "low": 5.6,
+   "high": 29.7
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 16.3,
-   "low": 4.6,
-   "high": 28.7
+   "h": 9,
+   "forecast": 16.2,
+   "low": 4.5,
+   "high": 28.6
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 18.2,
+   "h": 10,
+   "forecast": 18.3,
    "low": 6.5,
    "high": 30.6
   },
@@ -5915,8 +5906,8 @@
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 14.3,
+   "h": 11,
+   "forecast": 14.2,
    "low": 2.5,
    "high": 26.6
   },
@@ -5924,62 +5915,62 @@
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 17.4,
-   "low": 5.7,
-   "high": 29.8
+   "h": 12,
+   "forecast": 17.3,
+   "low": 5.5,
+   "high": 29.6
   },
   {
    "state": "Terengganu",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 17.8,
-   "low": 6.0,
-   "high": 30.1
+   "h": 13,
+   "forecast": 18.0,
+   "low": 6.2,
+   "high": 30.3
   },
   {
    "state": "Terengganu",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 25.4,
-   "low": 9.8,
-   "high": 43.3
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 16.1,
+   "low": 4.4,
+   "high": 28.5
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 24.8,
-   "low": 9.2,
-   "high": 42.6
+   "h": 1,
+   "forecast": 24.7,
+   "low": 9.0,
+   "high": 42.5
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 21.9,
-   "low": 6.3,
-   "high": 39.8
+   "h": 2,
+   "forecast": 22.3,
+   "low": 6.7,
+   "high": 40.2
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 28.7,
-   "low": 13.0,
-   "high": 46.5
+   "h": 3,
+   "forecast": 29.0,
+   "low": 13.4,
+   "high": 46.8
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 21.4,
+   "h": 4,
+   "forecast": 21.5,
    "low": 5.8,
    "high": 39.3
   },
@@ -5987,43 +5978,43 @@
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 24.5,
-   "low": 8.9,
-   "high": 42.4
+   "h": 5,
+   "forecast": 24.6,
+   "low": 9.0,
+   "high": 42.5
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 26.9,
-   "low": 11.3,
-   "high": 44.8
+   "h": 6,
+   "forecast": 26.8,
+   "low": 11.2,
+   "high": 44.7
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 25.5,
+   "h": 7,
+   "forecast": 25.9,
    "low": 10.3,
-   "high": 43.4
+   "high": 43.8
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 24.8,
-   "low": 9.7,
-   "high": 42.7
+   "h": 8,
+   "forecast": 24.6,
+   "low": 9.4,
+   "high": 42.4
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
+   "h": 9,
    "forecast": 22.2,
    "low": 7.0,
    "high": 40.1
@@ -6032,178 +6023,178 @@
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 28.1,
-   "low": 13.0,
-   "high": 46.0
+   "h": 10,
+   "forecast": 28.5,
+   "low": 13.3,
+   "high": 46.3
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 21.1,
-   "low": 6.0,
-   "high": 39.0
+   "h": 11,
+   "forecast": 21.0,
+   "low": 5.9,
+   "high": 38.9
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 24.9,
-   "low": 9.7,
-   "high": 42.7
+   "h": 12,
+   "forecast": 25.3,
+   "low": 10.2,
+   "high": 43.2
   },
   {
    "state": "Terengganu",
    "blood_type": "O",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 25.4,
-   "low": 10.3,
-   "high": 43.3
+   "h": 13,
+   "forecast": 25.5,
+   "low": 10.4,
+   "high": 43.4
   },
   {
-   "state": "W.P. Kuala Lumpur",
-   "blood_type": "A",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 141.3,
-   "low": 101.3,
-   "high": 176.6
+   "state": "Terengganu",
+   "blood_type": "O",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 23.8,
+   "low": 8.7,
+   "high": 41.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 138.3,
-   "low": 98.4,
-   "high": 173.7
+   "h": 1,
+   "forecast": 137.2,
+   "low": 97.2,
+   "high": 172.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 100.2,
-   "low": 60.3,
-   "high": 135.6
+   "h": 2,
+   "forecast": 101.1,
+   "low": 61.1,
+   "high": 136.4
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 170.0,
-   "low": 130.1,
-   "high": 205.4
+   "h": 3,
+   "forecast": 169.5,
+   "low": 129.6,
+   "high": 204.9
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 216.7,
-   "low": 176.7,
-   "high": 252.1
+   "h": 4,
+   "forecast": 220.2,
+   "low": 180.3,
+   "high": 255.6
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 103.5,
-   "low": 63.6,
-   "high": 138.9
+   "h": 5,
+   "forecast": 101.4,
+   "low": 61.5,
+   "high": 136.8
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 144.4,
-   "low": 104.4,
-   "high": 179.7
+   "h": 6,
+   "forecast": 142.3,
+   "low": 102.3,
+   "high": 177.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 146.4,
-   "low": 106.0,
-   "high": 186.0
+   "h": 7,
+   "forecast": 143.3,
+   "low": 103.3,
+   "high": 178.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 142.4,
-   "low": 102.1,
-   "high": 182.1
+   "h": 8,
+   "forecast": 140.6,
+   "low": 100.2,
+   "high": 180.2
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 103.6,
-   "low": 63.2,
-   "high": 143.2
+   "h": 9,
+   "forecast": 104.1,
+   "low": 63.7,
+   "high": 143.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 169.4,
-   "low": 129.1,
-   "high": 209.1
+   "h": 10,
+   "forecast": 168.2,
+   "low": 127.8,
+   "high": 207.8
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 211.5,
-   "low": 171.1,
-   "high": 251.1
+   "h": 11,
+   "forecast": 213.2,
+   "low": 172.8,
+   "high": 252.8
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 104.3,
-   "low": 63.9,
-   "high": 143.9
+   "h": 12,
+   "forecast": 101.8,
+   "low": 61.5,
+   "high": 141.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 116.4,
-   "low": 76.1,
-   "high": 156.1
+   "h": 13,
+   "forecast": 118.7,
+   "low": 78.3,
+   "high": 158.3
   },
   {
    "state": "W.P. Kuala Lumpur",
-   "blood_type": "AB",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 29.1,
-   "low": 10.8,
-   "high": 43.8
+   "blood_type": "A",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 109.0,
+   "low": 68.6,
+   "high": 148.6
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 30.1,
    "low": 11.8,
    "high": 44.8
@@ -6212,7 +6203,7 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-11",
-   "h": 3,
+   "h": 2,
    "forecast": 22.5,
    "low": 4.2,
    "high": 37.2
@@ -6221,42 +6212,51 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 37.2,
-   "low": 18.9,
-   "high": 51.9
+   "h": 3,
+   "forecast": 37.0,
+   "low": 18.7,
+   "high": 51.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 45.6,
-   "low": 27.3,
-   "high": 60.3
+   "h": 4,
+   "forecast": 45.4,
+   "low": 27.2,
+   "high": 60.1
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 20.0,
-   "low": 1.8,
-   "high": 34.7
+   "h": 5,
+   "forecast": 19.8,
+   "low": 1.5,
+   "high": 34.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 28.5,
+   "h": 6,
+   "forecast": 28.6,
    "low": 10.3,
-   "high": 43.2
+   "high": 43.3
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-16",
+   "h": 7,
+   "forecast": 29.1,
+   "low": 10.8,
+   "high": 43.8
+  },
+  {
+   "state": "W.P. Kuala Lumpur",
+   "blood_type": "AB",
+   "date": "2026-12-17",
    "h": 8,
    "forecast": 28.8,
    "low": 9.9,
@@ -6265,197 +6265,188 @@
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
-   "date": "2026-12-17",
-   "h": 9,
-   "forecast": 28.4,
-   "low": 9.5,
-   "high": 43.8
-  },
-  {
-   "state": "W.P. Kuala Lumpur",
-   "blood_type": "AB",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 21.1,
-   "low": 2.2,
-   "high": 36.5
+   "h": 9,
+   "forecast": 21.7,
+   "low": 2.7,
+   "high": 37.1
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 35.5,
-   "low": 16.6,
-   "high": 50.9
+   "h": 10,
+   "forecast": 35.9,
+   "low": 17.0,
+   "high": 51.3
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 43.9,
-   "low": 25.0,
-   "high": 59.3
+   "h": 11,
+   "forecast": 44.6,
+   "low": 25.6,
+   "high": 59.9
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 20.7,
-   "low": 1.8,
-   "high": 36.1
+   "h": 12,
+   "forecast": 20.2,
+   "low": 1.3,
+   "high": 35.6
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 26.5,
-   "low": 7.6,
-   "high": 41.9
+   "h": 13,
+   "forecast": 27.0,
+   "low": 8.0,
+   "high": 42.3
   },
   {
    "state": "W.P. Kuala Lumpur",
-   "blood_type": "B",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 149.4,
-   "low": 103.0,
-   "high": 192.7
+   "blood_type": "AB",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 26.1,
+   "low": 7.2,
+   "high": 41.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-10",
-   "h": 2,
-   "forecast": 148.2,
-   "low": 101.8,
-   "high": 191.6
+   "h": 1,
+   "forecast": 148.8,
+   "low": 102.4,
+   "high": 192.2
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 113.5,
-   "low": 67.0,
-   "high": 156.8
+   "h": 2,
+   "forecast": 112.6,
+   "low": 66.1,
+   "high": 155.9
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 176.9,
-   "low": 130.4,
-   "high": 220.2
+   "h": 3,
+   "forecast": 172.3,
+   "low": 125.9,
+   "high": 215.6
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 223.1,
-   "low": 176.7,
-   "high": 266.4
+   "h": 4,
+   "forecast": 227.0,
+   "low": 180.6,
+   "high": 270.4
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 114.9,
-   "low": 68.5,
-   "high": 158.2
+   "h": 5,
+   "forecast": 111.7,
+   "low": 65.2,
+   "high": 155.0
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 151.9,
-   "low": 105.4,
-   "high": 195.2
+   "h": 6,
+   "forecast": 151.6,
+   "low": 105.1,
+   "high": 194.9
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 155.0,
-   "low": 111.1,
-   "high": 197.9
+   "h": 7,
+   "forecast": 157.0,
+   "low": 110.5,
+   "high": 200.3
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 153.2,
-   "low": 109.3,
-   "high": 196.1
+   "h": 8,
+   "forecast": 154.5,
+   "low": 110.6,
+   "high": 197.4
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 117.1,
-   "low": 73.2,
-   "high": 160.0
+   "h": 9,
+   "forecast": 115.6,
+   "low": 71.7,
+   "high": 158.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 178.4,
-   "low": 134.5,
-   "high": 221.3
+   "h": 10,
+   "forecast": 173.2,
+   "low": 129.3,
+   "high": 216.1
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 219.3,
-   "low": 175.4,
-   "high": 262.2
+   "h": 11,
+   "forecast": 222.0,
+   "low": 178.1,
+   "high": 264.9
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 116.0,
-   "low": 72.1,
-   "high": 158.9
+   "h": 12,
+   "forecast": 111.6,
+   "low": 67.7,
+   "high": 154.5
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "date": "2026-12-22",
-   "h": 14,
-   "forecast": 126.9,
-   "low": 83.0,
-   "high": 169.8
+   "h": 13,
+   "forecast": 128.5,
+   "low": 84.6,
+   "high": 171.4
   },
   {
    "state": "W.P. Kuala Lumpur",
-   "blood_type": "O",
-   "date": "2026-12-09",
-   "h": 1,
-   "forecast": 225.0,
-   "low": 159.7,
-   "high": 287.0
+   "blood_type": "B",
+   "date": "2026-12-23",
+   "h": 14,
+   "forecast": 120.5,
+   "low": 76.6,
+   "high": 163.4
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-10",
-   "h": 2,
+   "h": 1,
    "forecast": 223.0,
    "low": 157.7,
    "high": 285.0
@@ -6464,109 +6455,118 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-11",
-   "h": 3,
-   "forecast": 172.8,
-   "low": 107.5,
-   "high": 234.8
+   "h": 2,
+   "forecast": 173.7,
+   "low": 108.4,
+   "high": 235.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-12",
-   "h": 4,
-   "forecast": 281.9,
-   "low": 216.7,
-   "high": 344.0
+   "h": 3,
+   "forecast": 285.7,
+   "low": 220.4,
+   "high": 347.7
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-13",
-   "h": 5,
-   "forecast": 351.5,
-   "low": 286.3,
-   "high": 413.6
+   "h": 4,
+   "forecast": 355.2,
+   "low": 289.9,
+   "high": 417.2
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-14",
-   "h": 6,
-   "forecast": 169.6,
-   "low": 104.3,
-   "high": 231.6
+   "h": 5,
+   "forecast": 171.3,
+   "low": 106.0,
+   "high": 233.3
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-15",
-   "h": 7,
-   "forecast": 233.9,
-   "low": 168.6,
-   "high": 295.9
+   "h": 6,
+   "forecast": 231.1,
+   "low": 165.8,
+   "high": 293.1
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-16",
-   "h": 8,
-   "forecast": 232.8,
-   "low": 168.0,
-   "high": 301.8
+   "h": 7,
+   "forecast": 232.3,
+   "low": 167.0,
+   "high": 294.3
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-17",
-   "h": 9,
-   "forecast": 231.7,
-   "low": 166.9,
-   "high": 300.7
+   "h": 8,
+   "forecast": 230.4,
+   "low": 165.6,
+   "high": 299.4
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-18",
-   "h": 10,
-   "forecast": 179.0,
-   "low": 114.1,
-   "high": 247.9
+   "h": 9,
+   "forecast": 180.3,
+   "low": 115.5,
+   "high": 249.2
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-19",
-   "h": 11,
-   "forecast": 289.0,
-   "low": 224.1,
-   "high": 357.9
+   "h": 10,
+   "forecast": 291.6,
+   "low": 226.8,
+   "high": 360.6
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-20",
-   "h": 12,
-   "forecast": 356.0,
-   "low": 291.2,
-   "high": 425.0
+   "h": 11,
+   "forecast": 355.9,
+   "low": 291.0,
+   "high": 424.8
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-21",
-   "h": 13,
-   "forecast": 183.2,
-   "low": 118.3,
-   "high": 252.1
+   "h": 12,
+   "forecast": 179.1,
+   "low": 114.3,
+   "high": 248.1
   },
   {
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "date": "2026-12-22",
+   "h": 13,
+   "forecast": 218.0,
+   "low": 153.2,
+   "high": 286.9
+  },
+  {
+   "state": "W.P. Kuala Lumpur",
+   "blood_type": "O",
+   "date": "2026-12-23",
    "h": 14,
-   "forecast": 215.8,
-   "low": 150.9,
-   "high": 284.7
+   "forecast": 197.0,
+   "low": 132.2,
+   "high": 265.9
   }
  ],
  "weeks": [
@@ -6574,11 +6574,11 @@
    "state": "Johor",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 223.4,
-   "low": 183.1,
-   "high": 263.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 223.7,
+   "low": 183.4,
+   "high": 263.9,
    "low_line": 191.0,
    "warning": ""
   },
@@ -6586,11 +6586,11 @@
    "state": "Johor",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 221.6,
-   "low": 182.0,
-   "high": 263.5,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 218.0,
+   "low": 178.4,
+   "high": 259.9,
    "low_line": 191.0,
    "warning": ""
   },
@@ -6598,10 +6598,10 @@
    "state": "Johor",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 51.4,
-   "low": 37.2,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 51.3,
+   "low": 37.1,
    "high": 66.9,
    "low_line": 38.0,
    "warning": ""
@@ -6610,11 +6610,11 @@
    "state": "Johor",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 51.6,
-   "low": 37.5,
-   "high": 66.8,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 50.7,
+   "low": 36.7,
+   "high": 65.9,
    "low_line": 38.0,
    "warning": ""
   },
@@ -6622,11 +6622,11 @@
    "state": "Johor",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 248.9,
-   "low": 196.7,
-   "high": 305.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 249.5,
+   "low": 197.3,
+   "high": 306.1,
    "low_line": 211.0,
    "warning": ""
   },
@@ -6634,11 +6634,11 @@
    "state": "Johor",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 247.1,
-   "low": 197.1,
-   "high": 307.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 241.5,
+   "low": 191.6,
+   "high": 302.2,
    "low_line": 211.0,
    "warning": ""
   },
@@ -6646,11 +6646,11 @@
    "state": "Johor",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 404.5,
-   "low": 333.1,
-   "high": 468.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 403.9,
+   "low": 332.5,
+   "high": 468.1,
    "low_line": 351.0,
    "warning": ""
   },
@@ -6658,11 +6658,11 @@
    "state": "Johor",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 396.7,
-   "low": 325.0,
-   "high": 465.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 384.5,
+   "low": 312.9,
+   "high": 453.3,
    "low_line": 351.0,
    "warning": ""
   },
@@ -6670,107 +6670,107 @@
    "state": "Kedah",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 101.8,
+   "low": 75.7,
+   "high": 130.9,
+   "low_line": 87.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "A",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 102.2,
+   "low": 75.9,
+   "high": 131.4,
+   "low_line": 87.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "AB",
+   "week": 1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 26.9,
+   "low": 19.6,
+   "high": 37.1,
+   "low_line": 21.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "AB",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 26.8,
+   "low": 19.5,
+   "high": 37.0,
+   "low_line": 21.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "B",
+   "week": 1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 115.3,
+   "low": 85.5,
+   "high": 148.9,
+   "low_line": 98.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "B",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 115.1,
+   "low": 86.5,
+   "high": 147.3,
+   "low_line": 98.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "week": 1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 173.8,
+   "low": 127.8,
+   "high": 222.8,
+   "low_line": 140.0,
+   "warning": ""
+  },
+  {
+   "state": "Kedah",
+   "blood_type": "O",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 171.2,
+   "low": 127.0,
+   "high": 218.8,
+   "low_line": 140.0,
+   "warning": ""
+  },
+  {
+   "state": "Kelantan",
+   "blood_type": "A",
+   "week": 1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
    "forecast": 102.1,
-   "low": 76.0,
-   "high": 131.2,
-   "low_line": 87.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "A",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 103.5,
-   "low": 77.1,
-   "high": 132.7,
-   "low_line": 87.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "AB",
-   "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 27.0,
-   "low": 19.7,
-   "high": 37.2,
-   "low_line": 21.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "AB",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 27.0,
-   "low": 19.7,
-   "high": 37.2,
-   "low_line": 21.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "B",
-   "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 116.1,
-   "low": 86.3,
-   "high": 149.7,
-   "low_line": 98.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "B",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 117.4,
-   "low": 88.8,
-   "high": 149.6,
-   "low_line": 98.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 173.2,
-   "low": 127.3,
-   "high": 222.2,
-   "low_line": 140.0,
-   "warning": ""
-  },
-  {
-   "state": "Kedah",
-   "blood_type": "O",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 174.0,
-   "low": 129.9,
-   "high": 221.7,
-   "low_line": 140.0,
-   "warning": ""
-  },
-  {
-   "state": "Kelantan",
-   "blood_type": "A",
-   "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 101.9,
-   "low": 73.5,
-   "high": 146.7,
+   "low": 73.7,
+   "high": 146.9,
    "low_line": 76.0,
    "warning": ""
   },
@@ -6778,11 +6778,11 @@
    "state": "Kelantan",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 103.7,
-   "low": 73.8,
-   "high": 148.1,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 102.7,
+   "low": 72.7,
+   "high": 147.0,
    "low_line": 76.0,
    "warning": ""
   },
@@ -6790,10 +6790,10 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
+   "first": "2026-12-10",
+   "last": "2026-12-16",
    "forecast": 26.3,
-   "low": 17.0,
+   "low": 17.1,
    "high": 37.2,
    "low_line": 19.0,
    "warning": ""
@@ -6802,11 +6802,11 @@
    "state": "Kelantan",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 26.2,
-   "low": 16.8,
-   "high": 36.9,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 26.4,
+   "low": 17.0,
+   "high": 37.0,
    "low_line": 19.0,
    "warning": ""
   },
@@ -6814,23 +6814,23 @@
    "state": "Kelantan",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 99.4,
+   "low": 70.0,
+   "high": 138.3,
+   "low_line": 75.0,
+   "warning": ""
+  },
+  {
+   "state": "Kelantan",
+   "blood_type": "B",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
    "forecast": 99.2,
-   "low": 69.8,
-   "high": 138.2,
-   "low_line": 75.0,
-   "warning": ""
-  },
-  {
-   "state": "Kelantan",
-   "blood_type": "B",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 101.5,
-   "low": 72.4,
-   "high": 140.0,
+   "low": 70.2,
+   "high": 137.8,
    "low_line": 75.0,
    "warning": ""
   },
@@ -6838,11 +6838,11 @@
    "state": "Kelantan",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 148.9,
-   "low": 104.9,
-   "high": 205.9,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 149.0,
+   "low": 105.0,
+   "high": 206.1,
    "low_line": 118.0,
    "warning": ""
   },
@@ -6850,11 +6850,11 @@
    "state": "Kelantan",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 148.4,
-   "low": 102.1,
-   "high": 204.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 148.0,
+   "low": 101.7,
+   "high": 204.3,
    "low_line": 118.0,
    "warning": ""
   },
@@ -6862,11 +6862,11 @@
    "state": "Melaka",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 135.7,
-   "low": 97.5,
-   "high": 166.3,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 136.1,
+   "low": 97.9,
+   "high": 166.7,
    "low_line": 124.0,
    "warning": ""
   },
@@ -6874,11 +6874,11 @@
    "state": "Melaka",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 133.8,
-   "low": 97.0,
-   "high": 163.8,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 132.7,
+   "low": 95.8,
+   "high": 162.7,
    "low_line": 124.0,
    "warning": ""
   },
@@ -6886,23 +6886,23 @@
    "state": "Melaka",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 34.6,
-   "low": 23.0,
-   "high": 46.7,
-   "low_line": 29.0,
-   "warning": ""
-  },
-  {
-   "state": "Melaka",
-   "blood_type": "AB",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 34.5,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 34.8,
    "low": 23.3,
-   "high": 46.0,
+   "high": 46.9,
+   "low_line": 29.0,
+   "warning": ""
+  },
+  {
+   "state": "Melaka",
+   "blood_type": "AB",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 34.2,
+   "low": 22.9,
+   "high": 45.6,
    "low_line": 29.0,
    "warning": ""
   },
@@ -6910,11 +6910,11 @@
    "state": "Melaka",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 142.5,
-   "low": 100.4,
-   "high": 179.0,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 143.6,
+   "low": 101.5,
+   "high": 180.0,
    "low_line": 131.0,
    "warning": ""
   },
@@ -6922,11 +6922,11 @@
    "state": "Melaka",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 141.5,
-   "low": 99.5,
-   "high": 178.1,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 139.6,
+   "low": 97.6,
+   "high": 176.2,
    "low_line": 131.0,
    "warning": ""
   },
@@ -6934,11 +6934,11 @@
    "state": "Melaka",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 230.7,
-   "low": 162.7,
-   "high": 281.3,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 231.0,
+   "low": 163.0,
+   "high": 281.6,
    "low_line": 208.0,
    "warning": ""
   },
@@ -6946,11 +6946,11 @@
    "state": "Melaka",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 230.2,
-   "low": 164.4,
-   "high": 283.1,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 222.8,
+   "low": 157.0,
+   "high": 275.6,
    "low_line": 208.0,
    "warning": ""
   },
@@ -6958,11 +6958,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 83.4,
-   "low": 57.7,
-   "high": 117.7,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 83.3,
+   "low": 57.6,
+   "high": 117.6,
    "low_line": 67.0,
    "warning": ""
   },
@@ -6970,11 +6970,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 84.1,
-   "low": 58.0,
-   "high": 119.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 82.6,
+   "low": 56.5,
+   "high": 118.2,
    "low_line": 67.0,
    "warning": ""
   },
@@ -6982,11 +6982,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 17.5,
-   "low": 5.7,
-   "high": 28.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 17.7,
+   "low": 5.9,
+   "high": 29.1,
    "low_line": 11.0,
    "warning": ""
   },
@@ -6994,8 +6994,8 @@
    "state": "Negeri Sembilan",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
+   "first": "2026-12-17",
+   "last": "2026-12-23",
    "forecast": 17.7,
    "low": 4.8,
    "high": 29.5,
@@ -7006,11 +7006,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 94.8,
-   "low": 66.0,
-   "high": 128.0,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 95.1,
+   "low": 66.3,
+   "high": 128.3,
    "low_line": 71.0,
    "warning": ""
   },
@@ -7018,11 +7018,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 95.4,
-   "low": 65.3,
-   "high": 129.3,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 93.9,
+   "low": 63.9,
+   "high": 127.8,
    "low_line": 71.0,
    "warning": ""
   },
@@ -7030,10 +7030,10 @@
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
+   "first": "2026-12-10",
+   "last": "2026-12-16",
    "forecast": 152.8,
-   "low": 106.5,
+   "low": 106.6,
    "high": 210.7,
    "low_line": 120.0,
    "warning": ""
@@ -7042,11 +7042,11 @@
    "state": "Negeri Sembilan",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 153.0,
-   "low": 106.4,
-   "high": 212.3,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 150.8,
+   "low": 104.2,
+   "high": 210.1,
    "low_line": 120.0,
    "warning": ""
   },
@@ -7054,11 +7054,11 @@
    "state": "Pahang",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 119.6,
-   "low": 77.2,
-   "high": 155.7,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 117.9,
+   "low": 75.4,
+   "high": 154.0,
    "low_line": 100.0,
    "warning": ""
   },
@@ -7066,11 +7066,11 @@
    "state": "Pahang",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 118.6,
-   "low": 73.8,
-   "high": 155.5,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 116.3,
+   "low": 71.4,
+   "high": 153.1,
    "low_line": 100.0,
    "warning": ""
   },
@@ -7078,10 +7078,10 @@
    "state": "Pahang",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 29.0,
-   "low": 17.7,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 29.1,
+   "low": 17.8,
    "high": 40.7,
    "low_line": 22.0,
    "warning": ""
@@ -7090,8 +7090,8 @@
    "state": "Pahang",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
+   "first": "2026-12-17",
+   "last": "2026-12-23",
    "forecast": 28.8,
    "low": 17.3,
    "high": 40.2,
@@ -7102,11 +7102,11 @@
    "state": "Pahang",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 129.8,
-   "low": 90.3,
-   "high": 165.4,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 129.5,
+   "low": 90.0,
+   "high": 165.1,
    "low_line": 111.7,
    "warning": ""
   },
@@ -7114,11 +7114,11 @@
    "state": "Pahang",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 128.9,
-   "low": 87.4,
-   "high": 166.1,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 127.4,
+   "low": 85.9,
+   "high": 164.6,
    "low_line": 111.7,
    "warning": ""
   },
@@ -7126,11 +7126,11 @@
    "state": "Pahang",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 195.9,
-   "low": 136.9,
-   "high": 243.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 195.2,
+   "low": 136.2,
+   "high": 243.1,
    "low_line": 162.0,
    "warning": ""
   },
@@ -7138,11 +7138,11 @@
    "state": "Pahang",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 193.7,
-   "low": 132.3,
-   "high": 240.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 190.8,
+   "low": 129.4,
+   "high": 237.5,
    "low_line": 162.0,
    "warning": ""
   },
@@ -7150,11 +7150,11 @@
    "state": "Perak",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 221.8,
-   "low": 158.0,
-   "high": 275.9,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 221.2,
+   "low": 157.3,
+   "high": 275.3,
    "low_line": 195.7,
    "warning": ""
   },
@@ -7162,11 +7162,11 @@
    "state": "Perak",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 219.8,
-   "low": 156.7,
-   "high": 274.3,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 215.2,
+   "low": 152.1,
+   "high": 269.7,
    "low_line": 195.7,
    "warning": ""
   },
@@ -7174,35 +7174,35 @@
    "state": "Perak",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 54.9,
-   "low": 36.6,
-   "high": 72.2,
-   "low_line": 45.0,
-   "warning": ""
-  },
-  {
-   "state": "Perak",
-   "blood_type": "AB",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 54.3,
-   "low": 34.9,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 54.7,
+   "low": 36.4,
    "high": 71.9,
    "low_line": 45.0,
    "warning": ""
   },
   {
    "state": "Perak",
+   "blood_type": "AB",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 53.4,
+   "low": 34.0,
+   "high": 71.0,
+   "low_line": 45.0,
+   "warning": ""
+  },
+  {
+   "state": "Perak",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 243.9,
-   "low": 174.4,
-   "high": 305.3,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 244.2,
+   "low": 174.7,
+   "high": 305.7,
    "low_line": 216.0,
    "warning": ""
   },
@@ -7210,11 +7210,11 @@
    "state": "Perak",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 244.5,
-   "low": 176.7,
-   "high": 304.9,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 238.2,
+   "low": 170.4,
+   "high": 298.6,
    "low_line": 216.0,
    "warning": ""
   },
@@ -7222,11 +7222,11 @@
    "state": "Perak",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 390.9,
-   "low": 286.9,
-   "high": 481.5,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 391.9,
+   "low": 287.8,
+   "high": 482.4,
    "low_line": 336.0,
    "warning": ""
   },
@@ -7234,11 +7234,11 @@
    "state": "Perak",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 384.1,
-   "low": 278.9,
-   "high": 472.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 371.0,
+   "low": 265.8,
+   "high": 459.3,
    "low_line": 336.0,
    "warning": ""
   },
@@ -7246,11 +7246,11 @@
    "state": "Pulau Pinang",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 217.7,
-   "low": 178.1,
-   "high": 261.4,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 218.8,
+   "low": 179.2,
+   "high": 262.6,
    "low_line": 181.0,
    "warning": ""
   },
@@ -7258,11 +7258,11 @@
    "state": "Pulau Pinang",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 212.6,
-   "low": 173.0,
-   "high": 255.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 210.7,
+   "low": 171.1,
+   "high": 253.4,
    "low_line": 181.0,
    "warning": ""
   },
@@ -7270,11 +7270,11 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 55.0,
-   "low": 39.4,
-   "high": 68.1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 55.6,
+   "low": 40.1,
+   "high": 68.8,
    "low_line": 45.0,
    "warning": ""
   },
@@ -7282,11 +7282,11 @@
    "state": "Pulau Pinang",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 54.0,
-   "low": 39.0,
-   "high": 66.6,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 54.1,
+   "low": 39.1,
+   "high": 66.8,
    "low_line": 45.0,
    "warning": ""
   },
@@ -7294,11 +7294,11 @@
    "state": "Pulau Pinang",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 235.9,
-   "low": 183.5,
-   "high": 271.1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 236.2,
+   "low": 183.9,
+   "high": 271.5,
    "low_line": 196.0,
    "warning": ""
   },
@@ -7306,11 +7306,11 @@
    "state": "Pulau Pinang",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 230.1,
-   "low": 177.5,
-   "high": 265.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 226.9,
+   "low": 174.3,
+   "high": 262.5,
    "low_line": 196.0,
    "warning": ""
   },
@@ -7318,11 +7318,11 @@
    "state": "Pulau Pinang",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 369.7,
-   "low": 289.8,
-   "high": 444.5,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 368.8,
+   "low": 288.9,
+   "high": 443.6,
    "low_line": 305.7,
    "warning": ""
   },
@@ -7330,11 +7330,11 @@
    "state": "Pulau Pinang",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 352.5,
-   "low": 272.8,
-   "high": 429.9,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 346.3,
+   "low": 266.7,
+   "high": 423.8,
    "low_line": 305.7,
    "warning": ""
   },
@@ -7342,11 +7342,11 @@
    "state": "Sabah",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 180.3,
-   "low": 123.7,
-   "high": 230.1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 177.2,
+   "low": 120.6,
+   "high": 227.0,
    "low_line": 143.0,
    "warning": ""
   },
@@ -7354,11 +7354,11 @@
    "state": "Sabah",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 174.6,
-   "low": 118.9,
-   "high": 222.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 170.4,
+   "low": 114.6,
+   "high": 218.2,
    "low_line": 143.0,
    "warning": ""
   },
@@ -7366,11 +7366,11 @@
    "state": "Sabah",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 35.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 35.7,
    "low": 16.6,
-   "high": 56.3,
+   "high": 56.2,
    "low_line": 30.0,
    "warning": ""
   },
@@ -7378,11 +7378,11 @@
    "state": "Sabah",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 34.7,
-   "low": 14.7,
-   "high": 56.1,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 34.5,
+   "low": 14.5,
+   "high": 55.9,
    "low_line": 30.0,
    "warning": ""
   },
@@ -7390,11 +7390,11 @@
    "state": "Sabah",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 191.9,
-   "low": 127.8,
-   "high": 246.1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 190.5,
+   "low": 126.5,
+   "high": 244.8,
    "low_line": 153.0,
    "warning": ""
   },
@@ -7402,11 +7402,11 @@
    "state": "Sabah",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 186.2,
-   "low": 120.0,
-   "high": 242.0,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 182.0,
+   "low": 115.7,
+   "high": 237.7,
    "low_line": 153.0,
    "warning": ""
   },
@@ -7414,11 +7414,11 @@
    "state": "Sabah",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 404.5,
-   "low": 289.8,
-   "high": 499.4,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 406.3,
+   "low": 291.5,
+   "high": 501.2,
    "low_line": 309.0,
    "warning": ""
   },
@@ -7426,11 +7426,11 @@
    "state": "Sabah",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 372.0,
-   "low": 255.3,
-   "high": 471.5,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 368.8,
+   "low": 252.2,
+   "high": 468.4,
    "low_line": 309.0,
    "warning": ""
   },
@@ -7438,11 +7438,11 @@
    "state": "Sarawak",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 197.7,
-   "low": 155.5,
-   "high": 238.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 197.3,
+   "low": 155.0,
+   "high": 238.1,
    "low_line": 176.0,
    "warning": ""
   },
@@ -7450,11 +7450,11 @@
    "state": "Sarawak",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 196.8,
-   "low": 155.4,
-   "high": 239.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 193.8,
+   "low": 152.4,
+   "high": 236.4,
    "low_line": 176.0,
    "warning": ""
   },
@@ -7462,8 +7462,8 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
+   "first": "2026-12-10",
+   "last": "2026-12-16",
    "forecast": 52.7,
    "low": 40.3,
    "high": 71.3,
@@ -7474,11 +7474,11 @@
    "state": "Sarawak",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 52.2,
-   "low": 39.5,
-   "high": 71.0,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 52.1,
+   "low": 39.4,
+   "high": 70.9,
    "low_line": 43.0,
    "warning": ""
   },
@@ -7486,11 +7486,11 @@
    "state": "Sarawak",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 237.3,
-   "low": 185.2,
-   "high": 287.7,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 237.8,
+   "low": 185.8,
+   "high": 288.3,
    "low_line": 208.0,
    "warning": ""
   },
@@ -7498,11 +7498,11 @@
    "state": "Sarawak",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 234.0,
-   "low": 180.6,
-   "high": 284.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 231.5,
+   "low": 178.1,
+   "high": 282.0,
    "low_line": 208.0,
    "warning": ""
   },
@@ -7510,11 +7510,11 @@
    "state": "Sarawak",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 334.5,
-   "low": 258.1,
-   "high": 402.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 336.0,
+   "low": 259.6,
+   "high": 404.1,
    "low_line": 306.0,
    "warning": ""
   },
@@ -7522,11 +7522,11 @@
    "state": "Sarawak",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 329.2,
-   "low": 255.2,
-   "high": 397.0,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 324.1,
+   "low": 250.0,
+   "high": 391.9,
    "low_line": 306.0,
    "warning": ""
   },
@@ -7534,11 +7534,11 @@
    "state": "Selangor",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 137.4,
-   "low": 95.0,
-   "high": 177.3,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 136.9,
+   "low": 94.6,
+   "high": 176.8,
    "low_line": 129.0,
    "warning": ""
   },
@@ -7546,11 +7546,11 @@
    "state": "Selangor",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 148.3,
-   "low": 103.8,
-   "high": 186.9,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 147.7,
+   "low": 103.3,
+   "high": 186.4,
    "low_line": 129.0,
    "warning": ""
   },
@@ -7558,11 +7558,11 @@
    "state": "Selangor",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 32.6,
-   "low": 16.1,
-   "high": 47.2,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 32.5,
+   "low": 15.9,
+   "high": 47.0,
    "low_line": 26.0,
    "warning": ""
   },
@@ -7570,11 +7570,11 @@
    "state": "Selangor",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 33.7,
-   "low": 16.1,
-   "high": 49.0,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 33.9,
+   "low": 16.3,
+   "high": 49.2,
    "low_line": 26.0,
    "warning": ""
   },
@@ -7582,11 +7582,11 @@
    "state": "Selangor",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 151.0,
-   "low": 105.2,
-   "high": 189.4,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 151.9,
+   "low": 106.0,
+   "high": 190.3,
    "low_line": 146.7,
    "warning": ""
   },
@@ -7594,11 +7594,11 @@
    "state": "Selangor",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 164.7,
-   "low": 118.1,
-   "high": 203.9,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 163.4,
+   "low": 116.8,
+   "high": 202.6,
    "low_line": 146.7,
    "warning": ""
   },
@@ -7606,11 +7606,11 @@
    "state": "Selangor",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 234.7,
-   "low": 164.2,
-   "high": 300.9,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 236.7,
+   "low": 166.2,
+   "high": 302.9,
    "low_line": 230.0,
    "warning": ""
   },
@@ -7618,11 +7618,11 @@
    "state": "Selangor",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 248.0,
-   "low": 173.9,
-   "high": 313.8,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 249.3,
+   "low": 175.2,
+   "high": 315.1,
    "low_line": 230.0,
    "warning": ""
   },
@@ -7630,35 +7630,35 @@
    "state": "Terengganu",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 102.6,
-   "low": 78.2,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 102.3,
+   "low": 78.0,
+   "high": 137.2,
+   "low_line": 83.0,
+   "warning": ""
+  },
+  {
+   "state": "Terengganu",
+   "blood_type": "A",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 102.0,
+   "low": 77.4,
    "high": 137.4,
    "low_line": 83.0,
    "warning": ""
   },
   {
    "state": "Terengganu",
-   "blood_type": "A",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 103.2,
-   "low": 78.7,
-   "high": 138.6,
-   "low_line": 83.0,
-   "warning": ""
-  },
-  {
-   "state": "Terengganu",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 29.9,
-   "low": 21.3,
-   "high": 40.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 30.4,
+   "low": 21.8,
+   "high": 41.0,
    "low_line": 23.0,
    "warning": ""
   },
@@ -7666,8 +7666,8 @@
    "state": "Terengganu",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
+   "first": "2026-12-17",
+   "last": "2026-12-23",
    "forecast": 30.2,
    "low": 21.2,
    "high": 40.3,
@@ -7678,35 +7678,35 @@
    "state": "Terengganu",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 118.1,
-   "low": 88.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 117.9,
+   "low": 88.6,
+   "high": 152.7,
+   "low_line": 94.0,
+   "warning": ""
+  },
+  {
+   "state": "Terengganu",
+   "blood_type": "B",
+   "week": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 117.4,
+   "low": 87.9,
    "high": 152.9,
    "low_line": 94.0,
    "warning": ""
   },
   {
    "state": "Terengganu",
-   "blood_type": "B",
-   "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 118.9,
-   "low": 89.3,
-   "high": 154.3,
-   "low_line": 94.0,
-   "warning": ""
-  },
-  {
-   "state": "Terengganu",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 173.7,
-   "low": 135.4,
-   "high": 230.1,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 174.9,
+   "low": 136.5,
+   "high": 231.3,
    "low_line": 141.0,
    "warning": ""
   },
@@ -7714,11 +7714,11 @@
    "state": "Terengganu",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 172.0,
-   "low": 134.6,
-   "high": 230.4,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 170.9,
+   "low": 133.6,
+   "high": 229.4,
    "low_line": 141.0,
    "warning": ""
   },
@@ -7726,11 +7726,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 1014.3,
-   "low": 847.8,
-   "high": 1159.8,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 1015.0,
+   "low": 848.4,
+   "high": 1160.5,
    "low_line": 929.0,
    "warning": ""
   },
@@ -7738,11 +7738,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "A",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 994.0,
-   "low": 831.3,
-   "high": 1138.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 955.5,
+   "low": 792.8,
+   "high": 1100.2,
    "low_line": 929.0,
    "warning": ""
   },
@@ -7750,11 +7750,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 213.0,
-   "low": 118.0,
-   "high": 270.6,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 212.5,
+   "low": 117.4,
+   "high": 270.0,
    "low_line": 188.7,
    "warning": ""
   },
@@ -7762,11 +7762,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "AB",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 205.0,
-   "low": 97.5,
-   "high": 267.3,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 204.2,
+   "low": 96.7,
+   "high": 266.5,
    "low_line": 188.7,
    "warning": ""
   },
@@ -7774,11 +7774,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 1077.8,
-   "low": 913.4,
-   "high": 1243.0,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 1080.9,
+   "low": 916.5,
+   "high": 1246.1,
    "low_line": 998.0,
    "warning": ""
   },
@@ -7786,11 +7786,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "B",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 1065.9,
-   "low": 910.7,
-   "high": 1225.7,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 1026.0,
+   "low": 870.8,
+   "high": 1185.8,
    "low_line": 998.0,
    "warning": ""
   },
@@ -7798,11 +7798,11 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "week": 1,
-   "first": "2026-12-09",
-   "last": "2026-12-15",
-   "forecast": 1657.7,
-   "low": 1431.5,
-   "high": 1900.3,
+   "first": "2026-12-10",
+   "last": "2026-12-16",
+   "forecast": 1672.2,
+   "low": 1446.0,
+   "high": 1914.8,
    "low_line": 1577.7,
    "warning": ""
   },
@@ -7810,53 +7810,53 @@
    "state": "W.P. Kuala Lumpur",
    "blood_type": "O",
    "week": 2,
-   "first": "2026-12-16",
-   "last": "2026-12-22",
-   "forecast": 1687.5,
-   "low": 1469.5,
-   "high": 1937.3,
+   "first": "2026-12-17",
+   "last": "2026-12-23",
+   "forecast": 1652.4,
+   "low": 1434.4,
+   "high": 1902.1,
    "low_line": 1577.7,
    "warning": ""
   }
  ],
  "scorecard": {
-  "forecast_files": 30,
-  "scored_days": 16796,
+  "forecast_files": 31,
+  "scored_days": 17472,
   "methods": [
    {
     "method": "Same weekday last week",
-    "scored": 16796,
-    "MAE": 13.030185758513932,
-    "coverage": 0.8518099547511312,
+    "scored": 17472,
+    "MAE": 12.893257783882785,
+    "coverage": 0.856341575091575,
     "from": "2026-11-08",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    {
     "method": "Recent weekday average",
-    "scored": 16796,
-    "MAE": 8.525471540843059,
-    "coverage": 0.8421648011431293,
+    "scored": 17472,
+    "MAE": 8.440233516483516,
+    "coverage": 0.8452953296703297,
     "from": "2026-11-08",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    {
     "method": "Gradient-boosted trees",
-    "scored": 16796,
-    "MAE": 8.569300428673492,
-    "coverage": 0.820671588473446,
+    "scored": 17472,
+    "MAE": 8.473899954212452,
+    "coverage": 0.825606684981685,
     "from": "2026-11-08",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    }
   ],
   "first_issue": "2026-11-07",
-  "last_issue": "2026-12-08",
+  "last_issue": "2026-12-09",
   "weeks": {
-   "scored": 2132,
-   "really_low": 511,
+   "scored": 2184,
+   "really_low": 520,
    "warnings": 2,
    "warning_hit_rate": 0.0,
    "warning_catch_rate": 0.0,
-   "coverage": 0.851782363977486
+   "coverage": 0.8539377289377289
   }
  }
 }
