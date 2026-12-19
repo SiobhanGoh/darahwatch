@@ -1,14 +1,14 @@
 {
  "data": {
-  "rows": 497315,
+  "rows": 497770,
   "first_date": "2006-01-01",
-  "last_date": "2026-12-12",
+  "last_date": "2026-12-19",
   "states": 13,
   "missing_values": 0,
   "duplicate_keys": 0,
   "negative_counts": 0,
   "all_not_equal_to_sum_of_groups": 313,
-  "analysed_to": "2026-12-12",
+  "analysed_to": "2026-12-19",
   "missing_state_group_days": 0
  },
  "methods": [
@@ -38,26 +38,26 @@
     },
     {
      "method": "Recent weekday average",
-     "MAE": 10.938852478923287,
-     "days_1_7": 10.931660336582244,
-     "days_8_14": 10.94618643815556,
+     "MAE": 10.938853854367212,
+     "days_1_7": 10.931661698727677,
+     "days_8_14": 10.9461878271602,
      "by_day": {
       "Public holiday": 21.751937279383135,
       "Ramadan": 9.771479671341549,
       "Within 3 days of a holiday": 9.711158877329165,
-      "Other days": 10.461416964746956
+      "Other days": 10.461419107007764
      }
     },
     {
      "method": "Gradient-boosted trees",
-     "MAE": 10.350465206788016,
-     "days_1_7": 10.338451040489737,
-     "days_8_14": 10.362716272140064,
+     "MAE": 10.381429758418461,
+     "days_1_7": 10.363684186272918,
+     "days_8_14": 10.3995252432542,
      "by_day": {
-      "Public holiday": 14.920318353669865,
-      "Ramadan": 8.253334935565503,
-      "Within 3 days of a holiday": 9.82818976408897,
-      "Other days": 10.343877473828185
+      "Public holiday": 14.904113878504937,
+      "Ramadan": 8.360388531175774,
+      "Within 3 days of a holiday": 9.883654291117514,
+      "Other days": 10.361814336563766
      }
     }
    ]
@@ -81,26 +81,26 @@
     },
     {
      "method": "Recent weekday average",
-     "MAE": 10.518673426979568,
-     "days_1_7": 10.498043428987486,
-     "days_8_14": 10.539709070999585,
+     "MAE": 10.518669997934735,
+     "days_1_7": 10.498040033005067,
+     "days_8_14": 10.539705608242233,
      "by_day": {
       "Public holiday": 22.091585196893416,
-      "Ramadan": 10.73825069713664,
+      "Ramadan": 10.738233693803986,
       "Within 3 days of a holiday": 10.392523616241004,
-      "Other days": 9.651437798706398
+      "Other days": 9.651434681382808
      }
     },
     {
      "method": "Gradient-boosted trees",
-     "MAE": 10.008676889511133,
-     "days_1_7": 9.961793208964862,
-     "days_8_14": 10.056482440180503,
+     "MAE": 9.996167882831807,
+     "days_1_7": 9.95467998931533,
+     "days_8_14": 10.038471549535407,
      "by_day": {
-      "Public holiday": 13.900876106843635,
-      "Ramadan": 9.07767953334127,
-      "Within 3 days of a holiday": 10.262440236083103,
-      "Other days": 9.745973643923355
+      "Public holiday": 13.872042480649968,
+      "Ramadan": 9.00425235779488,
+      "Within 3 days of a holiday": 10.293500174495932,
+      "Other days": 9.728346850028899
      }
     }
    ],
@@ -113,24 +113,24 @@
     {
      "method": "Recent weekday average",
      "coverage": 0.7982889850066485,
-     "mean_width": 32.857596617746935
+     "mean_width": 32.85759747500814
     },
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.8023697443029849,
-     "mean_width": 31.260526568598813
+     "coverage": 0.8026028213788993,
+     "mean_width": 31.312631471225245
     }
    ],
    "weekly_range": [
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.7921566512029345,
-     "mean_width": 104.50426135577952
+     "coverage": 0.7947728989103463,
+     "mean_width": 105.34281529216199
     },
     {
      "method": "Recent weekday average",
      "coverage": 0.8211781206171108,
-     "mean_width": 117.5816308358991
+     "mean_width": 117.58175411006083
     },
     {
      "method": "Same weekday last week",
@@ -144,14 +144,14 @@
      "really_low_weeks": 6507,
      "base_rate": 0.17550436940338765,
      "likely_low": {
-      "flagged": 256,
-      "hit_rate": 0.8828125,
-      "catch_rate": 0.034731827262947594
+      "flagged": 234,
+      "hit_rate": 0.8888888888888888,
+      "catch_rate": 0.031965575534040266
      },
      "any_warning": {
-      "flagged": 2372,
-      "hit_rate": 0.5050590219224284,
-      "catch_rate": 0.18410942062394345
+      "flagged": 2358,
+      "hit_rate": 0.503392705682782,
+      "catch_rate": 0.18241893345627785
      }
     },
     "Recent weekday average": {
@@ -188,145 +188,145 @@
    "by_state": [
     {
      "state": "Johor",
-     "coverage": 0.7709616530896086,
-     "MAE": 8.044612906616047,
+     "coverage": 0.768030995430161,
+     "MAE": 8.072646843318724,
      "MAE_simple": 8.537271953822719,
      "weeks": 2852,
      "really_low_weeks": 480,
-     "warnings": 216,
-     "warning_hit_rate": 0.4444444444444444,
-     "warning_catch_rate": 0.2
+     "warnings": 207,
+     "warning_hit_rate": 0.45893719806763283,
+     "warning_catch_rate": 0.19791666666666666
     },
     {
      "state": "Kedah",
-     "coverage": 0.8148221736538843,
-     "MAE": 6.288729989447218,
+     "coverage": 0.8127856149413868,
+     "MAE": 6.298390206164824,
      "MAE_simple": 6.5382001227794,
      "weeks": 2852,
      "really_low_weeks": 818,
-     "warnings": 308,
-     "warning_hit_rate": 0.5844155844155844,
-     "warning_catch_rate": 0.2200488997555012
+     "warnings": 301,
+     "warning_hit_rate": 0.574750830564784,
+     "warning_catch_rate": 0.2114914425427873
     },
     {
      "state": "Kelantan",
-     "coverage": 0.7666898470097357,
-     "MAE": 6.966845521118121,
+     "coverage": 0.7672362408106497,
+     "MAE": 6.972360312366699,
      "MAE_simple": 7.062944820594334,
      "weeks": 2852,
      "really_low_weeks": 198,
-     "warnings": 61,
-     "warning_hit_rate": 0.5245901639344263,
-     "warning_catch_rate": 0.16161616161616163
+     "warnings": 57,
+     "warning_hit_rate": 0.49122807017543857,
+     "warning_catch_rate": 0.1414141414141414
     },
     {
      "state": "Melaka",
-     "coverage": 0.8170574210212597,
-     "MAE": 9.624242098433324,
+     "coverage": 0.820832505463938,
+     "MAE": 9.623748017320976,
      "MAE_simple": 9.73610930678038,
      "weeks": 2852,
      "really_low_weeks": 714,
-     "warnings": 219,
-     "warning_hit_rate": 0.4018264840182648,
-     "warning_catch_rate": 0.12324929971988796
+     "warnings": 244,
+     "warning_hit_rate": 0.36475409836065575,
+     "warning_catch_rate": 0.12464985994397759
     },
     {
      "state": "Negeri Sembilan",
-     "coverage": 0.7797039539042321,
-     "MAE": 6.665627118012632,
+     "coverage": 0.7812437909795351,
+     "MAE": 6.656214284892965,
      "MAE_simple": 6.901445651011018,
      "weeks": 2852,
      "really_low_weeks": 684,
-     "warnings": 156,
-     "warning_hit_rate": 0.5576923076923077,
-     "warning_catch_rate": 0.12719298245614036
+     "warnings": 149,
+     "warning_hit_rate": 0.6040268456375839,
+     "warning_catch_rate": 0.13157894736842105
     },
     {
      "state": "Pahang",
-     "coverage": 0.8556030200675542,
-     "MAE": 7.674188538886795,
-     "MAE_simple": 7.98784082746183,
+     "coverage": 0.8552056427577985,
+     "MAE": 7.667115496768199,
+     "MAE_simple": 7.987796249879003,
      "weeks": 2852,
      "really_low_weeks": 618,
-     "warnings": 150,
-     "warning_hit_rate": 0.56,
-     "warning_catch_rate": 0.13592233009708737
+     "warnings": 143,
+     "warning_hit_rate": 0.5734265734265734,
+     "warning_catch_rate": 0.13268608414239483
     },
     {
      "state": "Perak",
-     "coverage": 0.861861712696205,
-     "MAE": 10.463225583511342,
+     "coverage": 0.8592290880190742,
+     "MAE": 10.459799940161211,
      "MAE_simple": 10.875205056880997,
      "weeks": 2852,
      "really_low_weeks": 636,
-     "warnings": 140,
-     "warning_hit_rate": 0.4857142857142857,
-     "warning_catch_rate": 0.1069182389937107
+     "warnings": 132,
+     "warning_hit_rate": 0.5,
+     "warning_catch_rate": 0.10377358490566038
     },
     {
      "state": "Pulau Pinang",
-     "coverage": 0.783876415656666,
-     "MAE": 9.442200558267592,
+     "coverage": 0.7825849393999602,
+     "MAE": 9.467386840889182,
      "MAE_simple": 9.805461836494521,
      "weeks": 2852,
      "really_low_weeks": 332,
-     "warnings": 181,
-     "warning_hit_rate": 0.56353591160221,
-     "warning_catch_rate": 0.3072289156626506
+     "warnings": 176,
+     "warning_hit_rate": 0.5738636363636364,
+     "warning_catch_rate": 0.3042168674698795
     },
     {
      "state": "Sabah",
-     "coverage": 0.765944764553944,
-     "MAE": 11.247205146882164,
+     "coverage": 0.7632127955493742,
+     "MAE": 11.204977258788304,
      "MAE_simple": 11.15039807781463,
      "weeks": 2852,
      "really_low_weeks": 360,
-     "warnings": 56,
-     "warning_hit_rate": 0.5,
-     "warning_catch_rate": 0.07777777777777778
+     "warnings": 52,
+     "warning_hit_rate": 0.5192307692307693,
+     "warning_catch_rate": 0.075
     },
     {
      "state": "Sarawak",
-     "coverage": 0.7903834691039142,
-     "MAE": 8.078305765088853,
+     "coverage": 0.794754619511226,
+     "MAE": 8.033793617100052,
      "MAE_simple": 8.687506368226117,
      "weeks": 2852,
      "really_low_weeks": 453,
-     "warnings": 242,
-     "warning_hit_rate": 0.6074380165289256,
-     "warning_catch_rate": 0.32450331125827814
+     "warnings": 254,
+     "warning_hit_rate": 0.6023622047244095,
+     "warning_catch_rate": 0.33774834437086093
     },
     {
      "state": "Selangor",
-     "coverage": 0.7972382276971985,
-     "MAE": 10.082748605916182,
+     "coverage": 0.7968905225511623,
+     "MAE": 10.10174449821049,
      "MAE_simple": 10.94311582020205,
      "weeks": 2852,
      "really_low_weeks": 490,
-     "warnings": 115,
-     "warning_hit_rate": 0.5043478260869565,
+     "warnings": 119,
+     "warning_hit_rate": 0.48739495798319327,
      "warning_catch_rate": 0.11836734693877551
     },
     {
      "state": "Terengganu",
-     "coverage": 0.8067256109676137,
-     "MAE": 6.961280408963093,
+     "coverage": 0.8057818398569442,
+     "MAE": 6.969257554376838,
      "MAE_simple": 6.956448019991135,
      "weeks": 2852,
      "really_low_weeks": 322,
-     "warnings": 150,
-     "warning_hit_rate": 0.35333333333333333,
-     "warning_catch_rate": 0.16459627329192547
+     "warnings": 145,
+     "warning_hit_rate": 0.3448275862068966,
+     "warning_catch_rate": 0.15527950310559005
     },
     {
      "state": "W.P. Kuala Lumpur",
-     "coverage": 0.8199384065169879,
-     "MAE": 28.573587322501357,
+     "coverage": 0.8260480826544804,
+     "MAE": 28.422747606455022,
      "MAE_simple": 31.560806688675257,
      "weeks": 2852,
      "really_low_weeks": 402,
-     "warnings": 378,
-     "warning_hit_rate": 0.46296296296296297,
+     "warnings": 379,
+     "warning_hit_rate": 0.46174142480211083,
      "warning_catch_rate": 0.43532338308457713
     }
    ]
@@ -338,38 +338,38 @@
    "mae": [
     {
      "method": "Same weekday last week",
-     "MAE": 14.809941453246893,
+     "MAE": 14.80999509555995,
      "days_1_7": 14.547067573310667,
-     "days_8_14": 15.07799876180158,
+     "days_8_14": 15.078107104163442,
      "by_day": {
       "Public holiday": 21.607220857220856,
       "Ramadan": 16.867042440318304,
       "Within 3 days of a holiday": 14.163923598714744,
-      "Other days": 14.178553698494126
+      "Other days": 14.178636438854873
      }
     },
     {
      "method": "Recent weekday average",
-     "MAE": 10.678030191387128,
-     "days_1_7": 10.656537655926734,
-     "days_8_14": 10.699946523321387,
+     "MAE": 10.678030191387126,
+     "days_1_7": 10.65653833699945,
+     "days_8_14": 10.699945828819068,
      "by_day": {
-      "Public holiday": 19.738682301182305,
-      "Ramadan": 12.30596859484459,
+      "Public holiday": 19.738670051170054,
+      "Ramadan": 12.305977096510915,
       "Within 3 days of a holiday": 10.05850863702524,
       "Other days": 9.895423912509797
      }
     },
     {
      "method": "Gradient-boosted trees",
-     "MAE": 9.86097041688731,
-     "days_1_7": 9.830711501796616,
-     "days_8_14": 9.891825986641763,
+     "MAE": 9.837700612531005,
+     "days_1_7": 9.808159158880141,
+     "days_8_14": 9.867824573718648,
      "by_day": {
-      "Public holiday": 13.715062641422493,
-      "Ramadan": 8.722773867304488,
-      "Within 3 days of a holiday": 9.268809241437218,
-      "Other days": 9.865298419355437
+      "Public holiday": 13.631538701953378,
+      "Ramadan": 8.665570331413782,
+      "Within 3 days of a holiday": 9.224166616806022,
+      "Other days": 9.858556344365027
      }
     }
    ],
@@ -377,24 +377,24 @@
     {
      "method": "Same weekday last week",
      "coverage": 0.8106464665042071,
-     "mean_width": 41.20740417183932
+     "mean_width": 41.20735052952626
     },
     {
      "method": "Recent weekday average",
      "coverage": 0.782951706591874,
-     "mean_width": 32.189020258520586
+     "mean_width": 32.18906473939464
     },
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.7953047649700369,
-     "mean_width": 30.404363816122963
+     "coverage": 0.7939138964243567,
+     "mean_width": 30.289701500166068
     }
    ],
    "weekly_range": [
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.7933841826246889,
-     "mean_width": 102.52258370751491
+     "coverage": 0.7942226549821486,
+     "mean_width": 102.30572814176223
     },
     {
      "method": "Recent weekday average",
@@ -403,8 +403,8 @@
     },
     {
      "method": "Same weekday last week",
-     "coverage": 0.7858920263983555,
-     "mean_width": 146.92429406037002
+     "coverage": 0.7859461213891593,
+     "mean_width": 146.9242399653792
     }
    ],
    "low_week_rule": {
@@ -418,9 +418,9 @@
       "catch_rate": 0.03875968992248062
      },
      "any_warning": {
-      "flagged": 2803,
-      "hit_rate": 0.6928291116660721,
-      "catch_rate": 0.22469050098345483
+      "flagged": 2724,
+      "hit_rate": 0.697136563876652,
+      "catch_rate": 0.21971537660534537
      }
     },
     "Recent weekday average": {
@@ -457,245 +457,245 @@
    "by_state": [
     {
      "state": "Johor",
-     "coverage": 0.7843195855748157,
-     "MAE": 8.808090257054696,
+     "coverage": 0.7815301852958757,
+     "MAE": 8.81435742016865,
      "MAE_simple": 9.875611139209465,
      "weeks": 2844,
      "really_low_weeks": 568,
-     "warnings": 206,
-     "warning_hit_rate": 0.7572815533980582,
-     "warning_catch_rate": 0.2746478873239437
+     "warnings": 208,
+     "warning_hit_rate": 0.7644230769230769,
+     "warning_catch_rate": 0.27992957746478875
     },
     {
      "state": "Kedah",
-     "coverage": 0.7897987646941622,
-     "MAE": 6.052094919218725,
+     "coverage": 0.7870093644152222,
+     "MAE": 6.026372103004526,
      "MAE_simple": 6.397657491276737,
      "weeks": 2844,
      "really_low_weeks": 706,
      "warnings": 340,
-     "warning_hit_rate": 0.5470588235294118,
-     "warning_catch_rate": 0.26345609065155806
+     "warning_hit_rate": 0.55,
+     "warning_catch_rate": 0.26487252124645894
     },
     {
      "state": "Kelantan",
-     "coverage": 0.7820282924885436,
-     "MAE": 7.207943240127254,
+     "coverage": 0.7809324566646743,
+     "MAE": 7.1870806275748915,
      "MAE_simple": 7.308690437874538,
      "weeks": 2844,
      "really_low_weeks": 412,
-     "warnings": 149,
-     "warning_hit_rate": 0.7181208053691275,
-     "warning_catch_rate": 0.25970873786407767
+     "warnings": 143,
+     "warning_hit_rate": 0.7412587412587412,
+     "warning_catch_rate": 0.25728155339805825
     },
     {
      "state": "Melaka",
-     "coverage": 0.7919904363419008,
-     "MAE": 9.689629143152336,
+     "coverage": 0.7900976290097629,
+     "MAE": 9.694534898215409,
      "MAE_simple": 10.130654155235744,
      "weeks": 2844,
      "really_low_weeks": 796,
      "warnings": 213,
-     "warning_hit_rate": 0.7276995305164319,
-     "warning_catch_rate": 0.19472361809045227
+     "warning_hit_rate": 0.7230046948356808,
+     "warning_catch_rate": 0.1934673366834171
     },
     {
      "state": "Negeri Sembilan",
-     "coverage": 0.767931858936043,
-     "MAE": 6.741103323883689,
+     "coverage": 0.7678820482167763,
+     "MAE": 6.7575735320953445,
      "MAE_simple": 7.052923889220961,
      "weeks": 2844,
      "really_low_weeks": 722,
-     "warnings": 219,
-     "warning_hit_rate": 0.4885844748858447,
-     "warning_catch_rate": 0.1481994459833795
+     "warnings": 208,
+     "warning_hit_rate": 0.46153846153846156,
+     "warning_catch_rate": 0.1329639889196676
     },
     {
      "state": "Pahang",
-     "coverage": 0.7795377565252042,
-     "MAE": 7.8347663167777375,
-     "MAE_simple": 8.127268303523534,
+     "coverage": 0.7772464634389321,
+     "MAE": 7.831420129605229,
+     "MAE_simple": 8.127281714101798,
      "weeks": 2844,
      "really_low_weeks": 628,
-     "warnings": 144,
-     "warning_hit_rate": 0.9305555555555556,
-     "warning_catch_rate": 0.21337579617834396
+     "warnings": 131,
+     "warning_hit_rate": 0.9465648854961832,
+     "warning_catch_rate": 0.19745222929936307
     },
     {
      "state": "Perak",
-     "coverage": 0.7402370990237099,
-     "MAE": 11.449277577920775,
+     "coverage": 0.7404861526200438,
+     "MAE": 11.431457077696285,
      "MAE_simple": 11.475620845913735,
      "weeks": 2844,
      "really_low_weeks": 1003,
-     "warnings": 218,
-     "warning_hit_rate": 0.5321100917431193,
-     "warning_catch_rate": 0.1156530408773679
+     "warnings": 190,
+     "warning_hit_rate": 0.5421052631578948,
+     "warning_catch_rate": 0.10269192422731804
     },
     {
      "state": "Pulau Pinang",
-     "coverage": 0.8292488543534569,
-     "MAE": 8.50884071719578,
+     "coverage": 0.8257122932855151,
+     "MAE": 8.50344047855807,
      "MAE_simple": 9.297217049570605,
      "weeks": 2844,
      "really_low_weeks": 519,
-     "warnings": 201,
-     "warning_hit_rate": 0.5572139303482587,
-     "warning_catch_rate": 0.21579961464354527
+     "warnings": 191,
+     "warning_hit_rate": 0.5759162303664922,
+     "warning_catch_rate": 0.2119460500963391
     },
     {
      "state": "Sabah",
-     "coverage": 0.809872484558677,
-     "MAE": 11.166007538655832,
-     "MAE_simple": 11.38634055971922,
+     "coverage": 0.8042438732815301,
+     "MAE": 11.169984959635697,
+     "MAE_simple": 11.386327149140957,
      "weeks": 2844,
      "really_low_weeks": 785,
-     "warnings": 64,
-     "warning_hit_rate": 0.9375,
-     "warning_catch_rate": 0.07643312101910828
+     "warnings": 63,
+     "warning_hit_rate": 0.9365079365079365,
+     "warning_catch_rate": 0.0751592356687898
     },
     {
      "state": "Sarawak",
-     "coverage": 0.8089758916118749,
-     "MAE": 7.771606777214607,
+     "coverage": 0.8093743773660091,
+     "MAE": 7.7434935900562065,
      "MAE_simple": 8.8431859574642,
      "weeks": 2844,
      "really_low_weeks": 767,
-     "warnings": 332,
-     "warning_hit_rate": 0.8012048192771084,
-     "warning_catch_rate": 0.3468057366362451
+     "warnings": 327,
+     "warning_hit_rate": 0.8042813455657493,
+     "warning_catch_rate": 0.3428943937418514
     },
     {
      "state": "Selangor",
-     "coverage": 0.7963239689181112,
-     "MAE": 10.179761103585285,
+     "coverage": 0.7962741581988444,
+     "MAE": 10.171672660122182,
      "MAE_simple": 10.865469229747472,
      "weeks": 2844,
      "really_low_weeks": 540,
-     "warnings": 79,
-     "warning_hit_rate": 0.810126582278481,
-     "warning_catch_rate": 0.11851851851851852
+     "warnings": 75,
+     "warning_hit_rate": 0.8,
+     "warning_catch_rate": 0.1111111111111111
     },
     {
      "state": "Terengganu",
-     "coverage": 0.8237696752341104,
-     "MAE": 6.740144015751095,
+     "coverage": 0.8242179717075114,
+     "MAE": 6.7467757321258315,
      "MAE_simple": 6.885232590515018,
      "weeks": 2844,
      "really_low_weeks": 469,
-     "warnings": 189,
-     "warning_hit_rate": 0.6772486772486772,
-     "warning_catch_rate": 0.27292110874200426
+     "warnings": 200,
+     "warning_hit_rate": 0.665,
+     "warning_catch_rate": 0.2835820895522388
     },
     {
      "state": "W.P. Kuala Lumpur",
-     "coverage": 0.8349272763498705,
-     "MAE": 26.04335048899722,
+     "coverage": 0.8358736800159394,
+     "MAE": 25.811944754044752,
      "MAE_simple": 31.168520838761424,
      "weeks": 2844,
      "really_low_weeks": 728,
-     "warnings": 449,
-     "warning_hit_rate": 0.7817371937639198,
-     "warning_catch_rate": 0.48214285714285715
+     "warnings": 435,
+     "warning_hit_rate": 0.7931034482758621,
+     "warning_catch_rate": 0.4739010989010989
     }
    ]
   },
   {
    "year": 2026,
    "partial": true,
-   "forecasts": 247156,
+   "forecasts": 252252,
    "mae": [
     {
      "method": "Same weekday last week",
-     "MAE": 14.542200067973264,
-     "days_1_7": 14.22598756928203,
-     "days_8_14": 14.865000327053899,
+     "MAE": 14.47125097125097,
+     "days_1_7": 14.15668759811617,
+     "days_8_14": 14.792234005061994,
      "by_day": {
       "Public holiday": 22.71562913907285,
       "Ramadan": 15.766826923076923,
-      "Within 3 days of a holiday": 15.029986181483187,
-      "Other days": 13.534418610179968
+      "Within 3 days of a holiday": 15.014632913718645,
+      "Other days": 13.463644969867694
      }
     },
     {
      "method": "Recent weekday average",
-     "MAE": 10.407757728846432,
-     "days_1_7": 10.389312022357547,
-     "days_8_14": 10.42658772088717,
+     "MAE": 10.360330578050359,
+     "days_1_7": 10.342691251056635,
+     "days_8_14": 10.378329891309258,
      "by_day": {
       "Public holiday": 20.045891917133638,
-      "Ramadan": 12.028165944632292,
-      "Within 3 days of a holiday": 10.813466115107065,
-      "Other days": 9.24175622250385
+      "Ramadan": 12.028157139335024,
+      "Within 3 days of a holiday": 10.803800092828853,
+      "Other days": 9.208410262626765
      }
     },
     {
      "method": "Gradient-boosted trees",
-     "MAE": 9.83455340919538,
-     "days_1_7": 9.802720105257723,
-     "days_8_14": 9.867049906965072,
+     "MAE": 9.790518731859068,
+     "days_1_7": 9.757624811192594,
+     "days_8_14": 9.824083957028936,
      "by_day": {
-      "Public holiday": 14.820787817538216,
-      "Ramadan": 9.123918308035845,
-      "Within 3 days of a holiday": 10.391371736951243,
-      "Other days": 9.329456260542761
+      "Public holiday": 14.752963489516729,
+      "Ramadan": 9.114407914517455,
+      "Within 3 days of a holiday": 10.377859549464919,
+      "Other days": 9.289934595698238
      }
     }
    ],
    "daily_range": [
     {
      "method": "Same weekday last week",
-     "coverage": 0.816816099953066,
-     "mean_width": 41.519008237712214
+     "coverage": 0.8178527821384964,
+     "mean_width": 41.53324849753421
     },
     {
      "method": "Recent weekday average",
-     "coverage": 0.810111832203143,
-     "mean_width": 32.453475843762746
+     "coverage": 0.8114227042798471,
+     "mean_width": 32.45388900883406
     },
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.8042734143617796,
-     "mean_width": 29.889159509123225
+     "coverage": 0.8052384123812695,
+     "mean_width": 29.82925109664736
     }
    ],
    "weekly_range": [
     {
      "method": "Gradient-boosted trees",
-     "coverage": 0.8039490227454567,
-     "mean_width": 99.74353541407363
+     "coverage": 0.8047531071548539,
+     "mean_width": 99.3508994676438
     },
     {
      "method": "Recent weekday average",
-     "coverage": 0.803406103554692,
-     "mean_width": 113.53958162984193
+     "coverage": 0.8052569701041317,
+     "mean_width": 113.5373314355931
     },
     {
      "method": "Same weekday last week",
-     "coverage": 0.8028060349754258,
-     "mean_width": 154.14775974397074
+     "coverage": 0.804333221363789,
+     "mean_width": 154.1556376665547
     }
    ],
    "low_week_rule": {
     "Gradient-boosted trees": {
-     "weeks": 34996,
-     "really_low_weeks": 7998,
-     "base_rate": 0.22854040461767058,
+     "weeks": 35724,
+     "really_low_weeks": 8122,
+     "base_rate": 0.22735415966857014,
      "likely_low": {
-      "flagged": 694,
-      "hit_rate": 0.9481268011527377,
-      "catch_rate": 0.08227056764191047
+      "flagged": 680,
+      "hit_rate": 0.9529411764705882,
+      "catch_rate": 0.07978330460477714
      },
      "any_warning": {
-      "flagged": 2838,
-      "hit_rate": 0.7212825933756166,
-      "catch_rate": 0.25593898474618654
+      "flagged": 2809,
+      "hit_rate": 0.7255250978996084,
+      "catch_rate": 0.2509234178773701
      }
     },
     "Recent weekday average": {
-     "weeks": 34996,
-     "really_low_weeks": 7998,
-     "base_rate": 0.22854040461767058,
+     "weeks": 35724,
+     "really_low_weeks": 8122,
+     "base_rate": 0.22735415966857014,
      "likely_low": {
       "flagged": 0,
       "hit_rate": null,
@@ -708,164 +708,164 @@
      }
     },
     "Same weekday last week": {
-     "weeks": 34996,
-     "really_low_weeks": 7998,
-     "base_rate": 0.22854040461767058,
+     "weeks": 35724,
+     "really_low_weeks": 8122,
+     "base_rate": 0.22735415966857014,
      "likely_low": {
       "flagged": 442,
       "hit_rate": 0.35294117647058826,
-      "catch_rate": 0.019504876219054765
+      "catch_rate": 0.019207091849298204
      },
      "any_warning": {
-      "flagged": 8140,
-      "hit_rate": 0.24017199017199017,
-      "catch_rate": 0.24443610902725682
+      "flagged": 8277,
+      "hit_rate": 0.23909629092666426,
+      "catch_rate": 0.24365919724205862
      }
     }
    },
    "by_state": [
     {
      "state": "Johor",
-     "coverage": 0.7747738270565958,
-     "MAE": 9.607207335069404,
-     "MAE_simple": 10.342385308604014,
-     "weeks": 2692,
+     "coverage": 0.7736549165120594,
+     "MAE": 9.599375581672847,
+     "MAE_simple": 10.340380188594475,
+     "weeks": 2748,
      "really_low_weeks": 495,
-     "warnings": 174,
-     "warning_hit_rate": 0.7758620689655172,
-     "warning_catch_rate": 0.2727272727272727
+     "warnings": 177,
+     "warning_hit_rate": 0.768361581920904,
+     "warning_catch_rate": 0.27474747474747474
     },
     {
      "state": "Kedah",
-     "coverage": 0.7752998106459078,
-     "MAE": 6.973656610492477,
-     "MAE_simple": 6.943017770153263,
-     "weeks": 2692,
-     "really_low_weeks": 554,
-     "warnings": 227,
-     "warning_hit_rate": 0.5638766519823789,
-     "warning_catch_rate": 0.23104693140794225
+     "coverage": 0.7756132756132756,
+     "MAE": 6.962808328044193,
+     "MAE_simple": 6.915510085152942,
+     "weeks": 2748,
+     "really_low_weeks": 592,
+     "warnings": 224,
+     "warning_hit_rate": 0.5758928571428571,
+     "warning_catch_rate": 0.2179054054054054
     },
     {
      "state": "Kelantan",
-     "coverage": 0.7892909741216074,
-     "MAE": 7.4225711340037055,
-     "MAE_simple": 7.521052155993246,
-     "weeks": 2692,
-     "really_low_weeks": 507,
-     "warnings": 222,
-     "warning_hit_rate": 0.5315315315315315,
-     "warning_catch_rate": 0.23274161735700197
+     "coverage": 0.788754895897753,
+     "MAE": 7.370951065631561,
+     "MAE_simple": 7.467716807002522,
+     "weeks": 2748,
+     "really_low_weeks": 521,
+     "warnings": 218,
+     "warning_hit_rate": 0.536697247706422,
+     "warning_catch_rate": 0.22456813819577734
     },
     {
      "state": "Melaka",
-     "coverage": 0.83231643172733,
-     "MAE": 9.051885625409666,
-     "MAE_simple": 9.630236234065395,
-     "weeks": 2692,
-     "really_low_weeks": 747,
+     "coverage": 0.8341579055864771,
+     "MAE": 9.029711861305621,
+     "MAE_simple": 9.56649038791896,
+     "weeks": 2748,
+     "really_low_weeks": 767,
      "warnings": 202,
-     "warning_hit_rate": 0.8366336633663366,
-     "warning_catch_rate": 0.22623828647925034
+     "warning_hit_rate": 0.8415841584158416,
+     "warning_catch_rate": 0.22164276401564537
     },
     {
      "state": "Negeri Sembilan",
-     "coverage": 0.8199558173784978,
-     "MAE": 6.577496595892529,
-     "MAE_simple": 6.58011134667983,
-     "weeks": 2692,
-     "really_low_weeks": 683,
-     "warnings": 185,
-     "warning_hit_rate": 0.4594594594594595,
-     "warning_catch_rate": 0.12445095168374817
+     "coverage": 0.8226654298082869,
+     "MAE": 6.562262429793752,
+     "MAE_simple": 6.555358662501519,
+     "weeks": 2748,
+     "really_low_weeks": 703,
+     "warnings": 180,
+     "warning_hit_rate": 0.4777777777777778,
+     "warning_catch_rate": 0.12233285917496443
     },
     {
      "state": "Pahang",
-     "coverage": 0.8051756785188302,
-     "MAE": 7.519370189839182,
-     "MAE_simple": 7.739417277616836,
-     "weeks": 2692,
+     "coverage": 0.8084415584415584,
+     "MAE": 7.473930947035181,
+     "MAE_simple": 7.689188457045599,
+     "weeks": 2748,
      "really_low_weeks": 742,
-     "warnings": 156,
-     "warning_hit_rate": 0.9038461538461539,
-     "warning_catch_rate": 0.19002695417789758
+     "warnings": 153,
+     "warning_hit_rate": 0.9150326797385621,
+     "warning_catch_rate": 0.18867924528301888
     },
     {
      "state": "Perak",
-     "coverage": 0.8552493162213339,
-     "MAE": 9.487204535079403,
-     "MAE_simple": 10.096720964357194,
-     "weeks": 2692,
-     "really_low_weeks": 648,
+     "coverage": 0.8606988249845393,
+     "MAE": 9.490454654818715,
+     "MAE_simple": 10.057461718176002,
+     "weeks": 2748,
+     "really_low_weeks": 662,
      "warnings": 184,
-     "warning_hit_rate": 0.717391304347826,
-     "warning_catch_rate": 0.2037037037037037
+     "warning_hit_rate": 0.7663043478260869,
+     "warning_catch_rate": 0.21299093655589124
     },
     {
      "state": "Pulau Pinang",
-     "coverage": 0.7852934988428361,
-     "MAE": 8.934853853494715,
-     "MAE_simple": 9.4471079668981,
-     "weeks": 2692,
+     "coverage": 0.783498247783962,
+     "MAE": 8.933800362101545,
+     "MAE_simple": 9.466436011078867,
+     "weeks": 2748,
      "really_low_weeks": 486,
-     "warnings": 288,
-     "warning_hit_rate": 0.7916666666666666,
-     "warning_catch_rate": 0.4691358024691358
+     "warnings": 280,
+     "warning_hit_rate": 0.7714285714285715,
+     "warning_catch_rate": 0.4444444444444444
     },
     {
      "state": "Sabah",
-     "coverage": 0.7989164738060173,
-     "MAE": 11.343330866498905,
-     "MAE_simple": 11.738723383881705,
-     "weeks": 2692,
+     "coverage": 0.8030818387961245,
+     "MAE": 11.2735598144621,
+     "MAE_simple": 11.608981626838771,
+     "weeks": 2748,
      "really_low_weeks": 596,
-     "warnings": 199,
-     "warning_hit_rate": 0.7738693467336684,
-     "warning_catch_rate": 0.25838926174496646
+     "warnings": 201,
+     "warning_hit_rate": 0.7810945273631841,
+     "warning_catch_rate": 0.2634228187919463
     },
     {
      "state": "Sarawak",
-     "coverage": 0.7903955396591626,
-     "MAE": 7.828629985205583,
-     "MAE_simple": 8.435411575415257,
-     "weeks": 2692,
-     "really_low_weeks": 694,
-     "warnings": 284,
-     "warning_hit_rate": 0.7253521126760564,
-     "warning_catch_rate": 0.2968299711815562
+     "coverage": 0.7873118944547516,
+     "MAE": 7.769589965411196,
+     "MAE_simple": 8.387545655402798,
+     "weeks": 2748,
+     "really_low_weeks": 698,
+     "warnings": 272,
+     "warning_hit_rate": 0.7389705882352942,
+     "warning_catch_rate": 0.28796561604584525
     },
     {
      "state": "Selangor",
-     "coverage": 0.8194298337891858,
-     "MAE": 9.64559799908153,
-     "MAE_simple": 10.349798642692605,
-     "weeks": 2692,
-     "really_low_weeks": 635,
-     "warnings": 154,
-     "warning_hit_rate": 0.7337662337662337,
-     "warning_catch_rate": 0.17795275590551182
+     "coverage": 0.8180787466501752,
+     "MAE": 9.567779662115461,
+     "MAE_simple": 10.27289443360872,
+     "weeks": 2748,
+     "really_low_weeks": 649,
+     "warnings": 161,
+     "warning_hit_rate": 0.6956521739130435,
+     "warning_catch_rate": 0.17257318952234207
     },
     {
      "state": "Terengganu",
-     "coverage": 0.8015463917525774,
-     "MAE": 6.792504569081831,
-     "MAE_simple": 6.897904225131765,
-     "weeks": 2692,
+     "coverage": 0.8033910533910534,
+     "MAE": 6.779409656251309,
+     "MAE_simple": 6.886313752385181,
+     "weeks": 2748,
      "really_low_weeks": 585,
-     "warnings": 193,
-     "warning_hit_rate": 0.8704663212435233,
-     "warning_catch_rate": 0.28717948717948716
+     "warnings": 190,
+     "warning_hit_rate": 0.8736842105263158,
+     "warning_catch_rate": 0.28376068376068375
     },
     {
      "state": "W.P. Kuala Lumpur",
-     "coverage": 0.8079107931832527,
-     "MAE": 26.664885020391015,
-     "MAE_simple": 29.578963623514436,
-     "weeks": 2692,
+     "coverage": 0.8087507730364873,
+     "MAE": 26.463109185524388,
+     "MAE_simple": 29.470019728948298,
+     "weeks": 2748,
      "really_low_weeks": 626,
-     "warnings": 370,
-     "warning_hit_rate": 0.7297297297297297,
-     "warning_catch_rate": 0.43130990415335463
+     "warnings": 367,
+     "warning_hit_rate": 0.7275204359673024,
+     "warning_catch_rate": 0.426517571884984
     }
    ]
   }
