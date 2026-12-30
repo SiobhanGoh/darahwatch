@@ -1,40 +1,40 @@
 {
- "forecast_files": 50,
- "scored_days": 30940,
+ "forecast_files": 51,
+ "scored_days": 31668,
  "methods": [
   {
    "method": "Same weekday last week",
-   "scored": 30940,
-   "MAE": 12.447866839043309,
-   "coverage": 0.8551389786683904,
+   "scored": 31668,
+   "MAE": 12.406624984211192,
+   "coverage": 0.8558165971959075,
    "from": "2026-11-08",
-   "to": "2026-12-28"
+   "to": "2026-12-29"
   },
   {
    "method": "Recent weekday average",
-   "scored": 30940,
-   "MAE": 8.829875242404652,
-   "coverage": 0.8383322559793148,
+   "scored": 31668,
+   "MAE": 8.765952065176204,
+   "coverage": 0.8405014525704181,
    "from": "2026-11-08",
-   "to": "2026-12-28"
+   "to": "2026-12-29"
   },
   {
    "method": "Gradient-boosted trees",
-   "scored": 30940,
-   "MAE": 8.662552036199095,
-   "coverage": 0.8259534583063994,
+   "scored": 31668,
+   "MAE": 8.595728811418468,
+   "coverage": 0.8288808892257168,
    "from": "2026-11-08",
-   "to": "2026-12-28"
+   "to": "2026-12-29"
   }
  ],
  "first_issue": "2026-11-07",
- "last_issue": "2026-12-28",
+ "last_issue": "2026-12-29",
  "weeks": {
-  "scored": 4108,
-  "really_low": 950,
-  "warnings": 55,
-  "warning_hit_rate": 0.6363636363636364,
-  "warning_catch_rate": 0.03684210526315789,
-  "coverage": 0.8648977604673808
+  "scored": 4212,
+  "really_low": 998,
+  "warnings": 78,
+  "warning_hit_rate": 0.6025641025641025,
+  "warning_catch_rate": 0.047094188376753505,
+  "coverage": 0.8660968660968661
  }
 }
