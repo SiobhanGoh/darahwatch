@@ -1,0 +1,313 @@
+state,blood_type,method,week,first,last,forecast,low,high,low_line,warning,issued
+Johor,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,225.8,185.1,266.7,197.0,,2026-12-31
+Johor,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,243.9,203.6,287.2,197.0,,2026-12-31
+Johor,A,Recent weekday average,1,2027-01-01,2027-01-07,217.4,170.1,273.2,197.0,,2026-12-31
+Johor,A,Recent weekday average,2,2027-01-08,2027-01-14,217.4,170.0,273.9,197.0,,2026-12-31
+Johor,A,Same weekday last week,1,2027-01-01,2027-01-07,161.0,88.0,220.0,197.0,Watch,2026-12-31
+Johor,A,Same weekday last week,2,2027-01-08,2027-01-14,161.0,84.0,233.0,197.0,Watch,2026-12-31
+Johor,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,53.9,39.8,69.3,41.0,,2026-12-31
+Johor,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,57.2,42.6,72.6,41.0,,2026-12-31
+Johor,AB,Recent weekday average,1,2027-01-01,2027-01-07,47.7,36.7,69.2,41.0,,2026-12-31
+Johor,AB,Recent weekday average,2,2027-01-08,2027-01-14,47.7,36.7,67.9,41.0,,2026-12-31
+Johor,AB,Same weekday last week,1,2027-01-01,2027-01-07,38.0,16.0,58.0,41.0,Watch,2026-12-31
+Johor,AB,Same weekday last week,2,2027-01-08,2027-01-14,38.0,13.0,58.0,41.0,Watch,2026-12-31
+Johor,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,253.3,201.0,310.0,219.0,,2026-12-31
+Johor,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,269.3,219.1,329.6,219.0,,2026-12-31
+Johor,B,Recent weekday average,1,2027-01-01,2027-01-07,241.3,188.0,322.4,219.0,,2026-12-31
+Johor,B,Recent weekday average,2,2027-01-08,2027-01-14,241.3,187.7,322.7,219.0,,2026-12-31
+Johor,B,Same weekday last week,1,2027-01-01,2027-01-07,175.0,92.0,248.0,219.0,Watch,2026-12-31
+Johor,B,Same weekday last week,2,2027-01-08,2027-01-14,175.0,86.0,263.0,219.0,Watch,2026-12-31
+Johor,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,412.5,336.8,475.9,362.0,,2026-12-31
+Johor,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,443.3,367.8,509.5,362.0,,2026-12-31
+Johor,O,Recent weekday average,1,2027-01-01,2027-01-07,393.4,316.5,484.6,362.0,,2026-12-31
+Johor,O,Recent weekday average,2,2027-01-08,2027-01-14,393.4,316.6,485.9,362.0,,2026-12-31
+Johor,O,Same weekday last week,1,2027-01-01,2027-01-07,320.0,202.0,419.0,362.0,Watch,2026-12-31
+Johor,O,Same weekday last week,2,2027-01-08,2027-01-14,320.0,199.0,426.0,362.0,Watch,2026-12-31
+Kedah,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,116.4,90.5,144.6,89.0,,2026-12-31
+Kedah,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,108.3,82.1,137.2,89.0,,2026-12-31
+Kedah,A,Recent weekday average,1,2027-01-01,2027-01-07,102.7,73.6,137.8,89.0,,2026-12-31
+Kedah,A,Recent weekday average,2,2027-01-08,2027-01-14,102.7,73.1,138.0,89.0,,2026-12-31
+Kedah,A,Same weekday last week,1,2027-01-01,2027-01-07,77.0,39.0,113.0,89.0,Watch,2026-12-31
+Kedah,A,Same weekday last week,2,2027-01-08,2027-01-14,77.0,30.0,120.0,89.0,Watch,2026-12-31
+Kedah,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,29.5,22.2,39.9,22.0,,2026-12-31
+Kedah,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,28.4,21.0,38.8,22.0,,2026-12-31
+Kedah,AB,Recent weekday average,1,2027-01-01,2027-01-07,26.3,18.6,38.0,22.0,,2026-12-31
+Kedah,AB,Recent weekday average,2,2027-01-08,2027-01-14,26.3,18.6,38.6,22.0,,2026-12-31
+Kedah,AB,Same weekday last week,1,2027-01-01,2027-01-07,24.0,11.0,35.0,22.0,,2026-12-31
+Kedah,AB,Same weekday last week,2,2027-01-08,2027-01-14,24.0,11.0,37.0,22.0,,2026-12-31
+Kedah,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,132.3,101.5,166.9,99.0,,2026-12-31
+Kedah,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,123.6,94.0,156.7,99.0,,2026-12-31
+Kedah,B,Recent weekday average,1,2027-01-01,2027-01-07,117.0,85.3,156.3,99.0,,2026-12-31
+Kedah,B,Recent weekday average,2,2027-01-08,2027-01-14,117.0,84.8,154.1,99.0,,2026-12-31
+Kedah,B,Same weekday last week,1,2027-01-01,2027-01-07,92.0,45.0,144.0,99.0,Watch,2026-12-31
+Kedah,B,Same weekday last week,2,2027-01-08,2027-01-14,92.0,25.0,145.0,99.0,Watch,2026-12-31
+Kedah,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,180.8,135.1,229.6,146.0,,2026-12-31
+Kedah,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,175.9,130.0,223.3,146.0,,2026-12-31
+Kedah,O,Recent weekday average,1,2027-01-01,2027-01-07,169.6,121.1,232.6,146.0,,2026-12-31
+Kedah,O,Recent weekday average,2,2027-01-08,2027-01-14,169.6,121.1,233.4,146.0,,2026-12-31
+Kedah,O,Same weekday last week,1,2027-01-01,2027-01-07,113.0,40.0,180.0,146.0,Watch,2026-12-31
+Kedah,O,Same weekday last week,2,2027-01-08,2027-01-14,113.0,29.0,187.0,146.0,Watch,2026-12-31
+Kelantan,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,106.3,77.2,150.9,81.0,,2026-12-31
+Kelantan,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,114.6,84.4,158.6,81.0,,2026-12-31
+Kelantan,A,Recent weekday average,1,2027-01-01,2027-01-07,99.6,71.2,148.5,81.0,,2026-12-31
+Kelantan,A,Recent weekday average,2,2027-01-08,2027-01-14,99.6,70.4,148.8,81.0,,2026-12-31
+Kelantan,A,Same weekday last week,1,2027-01-01,2027-01-07,127.0,71.0,187.0,81.0,,2026-12-31
+Kelantan,A,Same weekday last week,2,2027-01-08,2027-01-14,127.0,68.0,186.0,81.0,,2026-12-31
+Kelantan,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,26.6,17.4,37.5,20.0,,2026-12-31
+Kelantan,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,28.9,19.5,39.5,20.0,,2026-12-31
+Kelantan,AB,Recent weekday average,1,2027-01-01,2027-01-07,25.0,17.2,37.8,20.0,,2026-12-31
+Kelantan,AB,Recent weekday average,2,2027-01-08,2027-01-14,25.0,17.2,38.0,20.0,,2026-12-31
+Kelantan,AB,Same weekday last week,1,2027-01-01,2027-01-07,39.0,23.0,55.0,20.0,,2026-12-31
+Kelantan,AB,Same weekday last week,2,2027-01-08,2027-01-14,39.0,21.0,54.0,20.0,,2026-12-31
+Kelantan,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,103.3,73.8,141.8,79.0,,2026-12-31
+Kelantan,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,111.4,82.4,150.0,79.0,,2026-12-31
+Kelantan,B,Recent weekday average,1,2027-01-01,2027-01-07,97.3,70.9,143.9,79.0,,2026-12-31
+Kelantan,B,Recent weekday average,2,2027-01-08,2027-01-14,97.3,70.9,145.3,79.0,,2026-12-31
+Kelantan,B,Same weekday last week,1,2027-01-01,2027-01-07,125.0,72.0,181.0,79.0,,2026-12-31
+Kelantan,B,Same weekday last week,2,2027-01-08,2027-01-14,125.0,73.0,178.0,79.0,,2026-12-31
+Kelantan,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,156.8,112.5,211.3,125.0,,2026-12-31
+Kelantan,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,167.1,122.9,224.1,125.0,,2026-12-31
+Kelantan,O,Recent weekday average,1,2027-01-01,2027-01-07,149.9,113.4,214.8,125.0,,2026-12-31
+Kelantan,O,Recent weekday average,2,2027-01-08,2027-01-14,149.9,113.6,214.6,125.0,,2026-12-31
+Kelantan,O,Same weekday last week,1,2027-01-01,2027-01-07,201.0,113.0,281.0,125.0,,2026-12-31
+Kelantan,O,Same weekday last week,2,2027-01-08,2027-01-14,201.0,120.0,279.0,125.0,,2026-12-31
+Melaka,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,126.7,89.1,157.5,123.0,,2026-12-31
+Melaka,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,145.1,108.6,174.9,123.0,,2026-12-31
+Melaka,A,Recent weekday average,1,2027-01-01,2027-01-07,138.5,103.1,170.7,123.0,,2026-12-31
+Melaka,A,Recent weekday average,2,2027-01-08,2027-01-14,138.5,102.3,170.7,123.0,,2026-12-31
+Melaka,A,Same weekday last week,1,2027-01-01,2027-01-07,105.0,48.0,159.0,123.0,Watch,2026-12-31
+Melaka,A,Same weekday last week,2,2027-01-08,2027-01-14,105.0,51.0,166.0,123.0,Watch,2026-12-31
+Melaka,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,31.5,20.1,43.7,30.0,,2026-12-31
+Melaka,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,34.8,23.7,46.5,30.0,,2026-12-31
+Melaka,AB,Recent weekday average,1,2027-01-01,2027-01-07,34.5,23.0,47.1,30.0,,2026-12-31
+Melaka,AB,Recent weekday average,2,2027-01-08,2027-01-14,34.5,23.1,47.0,30.0,,2026-12-31
+Melaka,AB,Same weekday last week,1,2027-01-01,2027-01-07,21.0,2.0,40.0,30.0,Watch,2026-12-31
+Melaka,AB,Same weekday last week,2,2027-01-08,2027-01-14,21.0,3.0,39.0,30.0,Watch,2026-12-31
+Melaka,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,133.5,90.7,169.1,131.0,,2026-12-31
+Melaka,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,154.7,112.1,191.2,131.0,,2026-12-31
+Melaka,B,Recent weekday average,1,2027-01-01,2027-01-07,146.7,105.9,187.5,131.0,,2026-12-31
+Melaka,B,Recent weekday average,2,2027-01-08,2027-01-14,146.7,105.8,188.1,131.0,,2026-12-31
+Melaka,B,Same weekday last week,1,2027-01-01,2027-01-07,108.0,51.0,168.0,131.0,Watch,2026-12-31
+Melaka,B,Same weekday last week,2,2027-01-08,2027-01-14,108.0,50.0,170.0,131.0,Watch,2026-12-31
+Melaka,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,216.3,148.6,270.2,210.0,,2026-12-31
+Melaka,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,241.7,175.0,295.1,210.0,,2026-12-31
+Melaka,O,Recent weekday average,1,2027-01-01,2027-01-07,233.6,175.7,291.5,210.0,,2026-12-31
+Melaka,O,Recent weekday average,2,2027-01-08,2027-01-14,233.6,172.6,292.1,210.0,,2026-12-31
+Melaka,O,Same weekday last week,1,2027-01-01,2027-01-07,195.0,105.0,288.0,210.0,Watch,2026-12-31
+Melaka,O,Same weekday last week,2,2027-01-08,2027-01-14,195.0,101.0,285.0,210.0,Watch,2026-12-31
+Negeri Sembilan,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,72.6,46.4,106.7,68.0,,2026-12-31
+Negeri Sembilan,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,78.9,52.2,113.8,68.0,,2026-12-31
+Negeri Sembilan,A,Recent weekday average,1,2027-01-01,2027-01-07,81.4,54.8,122.2,68.0,,2026-12-31
+Negeri Sembilan,A,Recent weekday average,2,2027-01-08,2027-01-14,81.4,54.6,122.2,68.0,,2026-12-31
+Negeri Sembilan,A,Same weekday last week,1,2027-01-01,2027-01-07,101.0,54.0,144.0,68.0,,2026-12-31
+Negeri Sembilan,A,Same weekday last week,2,2027-01-08,2027-01-14,101.0,46.0,151.0,68.0,,2026-12-31
+Negeri Sembilan,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,16.4,4.6,27.8,10.0,,2026-12-31
+Negeri Sembilan,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,17.2,4.1,29.0,10.0,,2026-12-31
+Negeri Sembilan,AB,Recent weekday average,1,2027-01-01,2027-01-07,15.3,3.3,28.5,10.0,,2026-12-31
+Negeri Sembilan,AB,Recent weekday average,2,2027-01-08,2027-01-14,15.3,2.7,28.5,10.0,,2026-12-31
+Negeri Sembilan,AB,Same weekday last week,1,2027-01-01,2027-01-07,17.0,0.0,32.0,10.0,,2026-12-31
+Negeri Sembilan,AB,Same weekday last week,2,2027-01-08,2027-01-14,17.0,0.0,34.0,10.0,,2026-12-31
+Negeri Sembilan,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,86.3,58.0,120.3,75.0,,2026-12-31
+Negeri Sembilan,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,91.9,61.9,125.5,75.0,,2026-12-31
+Negeri Sembilan,B,Recent weekday average,1,2027-01-01,2027-01-07,89.7,61.5,127.6,75.0,,2026-12-31
+Negeri Sembilan,B,Recent weekday average,2,2027-01-08,2027-01-14,89.7,61.2,128.0,75.0,,2026-12-31
+Negeri Sembilan,B,Same weekday last week,1,2027-01-01,2027-01-07,103.0,55.0,150.0,75.0,,2026-12-31
+Negeri Sembilan,B,Same weekday last week,2,2027-01-08,2027-01-14,103.0,53.0,158.0,75.0,,2026-12-31
+Negeri Sembilan,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,135.1,87.8,193.7,124.0,,2026-12-31
+Negeri Sembilan,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,148.4,101.6,207.2,124.0,,2026-12-31
+Negeri Sembilan,O,Recent weekday average,1,2027-01-01,2027-01-07,144.7,103.4,215.3,124.0,,2026-12-31
+Negeri Sembilan,O,Recent weekday average,2,2027-01-08,2027-01-14,144.7,103.6,217.1,124.0,,2026-12-31
+Negeri Sembilan,O,Same weekday last week,1,2027-01-01,2027-01-07,173.0,95.0,244.0,124.0,,2026-12-31
+Negeri Sembilan,O,Same weekday last week,2,2027-01-08,2027-01-14,173.0,90.0,262.0,124.0,,2026-12-31
+Pahang,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,114.1,71.9,150.5,101.0,,2026-12-31
+Pahang,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,124.6,79.3,161.9,101.0,,2026-12-31
+Pahang,A,Recent weekday average,1,2027-01-01,2027-01-07,117.5,76.7,161.9,101.0,,2026-12-31
+Pahang,A,Recent weekday average,2,2027-01-08,2027-01-14,117.5,75.8,162.7,101.0,,2026-12-31
+Pahang,A,Same weekday last week,1,2027-01-01,2027-01-07,89.0,44.0,143.0,101.0,Watch,2026-12-31
+Pahang,A,Same weekday last week,2,2027-01-08,2027-01-14,89.0,29.0,148.0,101.0,Watch,2026-12-31
+Pahang,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,27.1,15.9,38.6,23.0,,2026-12-31
+Pahang,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,29.7,17.9,40.8,23.0,,2026-12-31
+Pahang,AB,Recent weekday average,1,2027-01-01,2027-01-07,28.1,17.5,42.2,23.0,,2026-12-31
+Pahang,AB,Recent weekday average,2,2027-01-08,2027-01-14,28.1,17.3,42.2,23.0,,2026-12-31
+Pahang,AB,Same weekday last week,1,2027-01-01,2027-01-07,17.0,1.0,31.0,23.0,Watch,2026-12-31
+Pahang,AB,Same weekday last week,2,2027-01-08,2027-01-14,17.0,0.0,34.0,23.0,Watch,2026-12-31
+Pahang,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,121.4,80.7,157.0,115.0,,2026-12-31
+Pahang,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,135.8,94.3,172.2,115.0,,2026-12-31
+Pahang,B,Recent weekday average,1,2027-01-01,2027-01-07,130.0,96.8,175.1,115.0,,2026-12-31
+Pahang,B,Recent weekday average,2,2027-01-08,2027-01-14,130.0,95.8,175.1,115.0,,2026-12-31
+Pahang,B,Same weekday last week,1,2027-01-01,2027-01-07,84.0,30.0,135.0,115.0,Watch,2026-12-31
+Pahang,B,Same weekday last week,2,2027-01-08,2027-01-14,84.0,28.0,151.0,115.0,Watch,2026-12-31
+Pahang,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,179.1,120.6,225.1,166.0,,2026-12-31
+Pahang,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,196.5,135.7,243.3,166.0,,2026-12-31
+Pahang,O,Recent weekday average,1,2027-01-01,2027-01-07,189.6,134.4,255.7,166.0,,2026-12-31
+Pahang,O,Recent weekday average,2,2027-01-08,2027-01-14,189.6,133.9,256.6,166.0,,2026-12-31
+Pahang,O,Same weekday last week,1,2027-01-01,2027-01-07,100.0,25.0,179.0,166.0,Watch,2026-12-31
+Pahang,O,Same weekday last week,2,2027-01-08,2027-01-14,100.0,20.0,191.0,166.0,Watch,2026-12-31
+Perak,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,221.4,157.3,276.7,198.0,,2026-12-31
+Perak,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,242.8,179.0,296.3,198.0,,2026-12-31
+Perak,A,Recent weekday average,1,2027-01-01,2027-01-07,219.7,164.5,278.9,198.0,,2026-12-31
+Perak,A,Recent weekday average,2,2027-01-08,2027-01-14,219.7,164.6,280.5,198.0,,2026-12-31
+Perak,A,Same weekday last week,1,2027-01-01,2027-01-07,258.0,171.0,350.0,198.0,,2026-12-31
+Perak,A,Same weekday last week,2,2027-01-08,2027-01-14,258.0,177.0,343.0,198.0,,2026-12-31
+Perak,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,54.4,36.0,71.6,46.0,,2026-12-31
+Perak,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,60.2,41.1,78.5,46.0,,2026-12-31
+Perak,AB,Recent weekday average,1,2027-01-01,2027-01-07,53.5,34.8,72.4,46.0,,2026-12-31
+Perak,AB,Recent weekday average,2,2027-01-08,2027-01-14,53.5,34.7,72.5,46.0,,2026-12-31
+Perak,AB,Same weekday last week,1,2027-01-01,2027-01-07,56.0,32.0,86.0,46.0,,2026-12-31
+Perak,AB,Same weekday last week,2,2027-01-08,2027-01-14,56.0,32.0,84.0,46.0,,2026-12-31
+Perak,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,245.3,176.3,307.3,216.0,,2026-12-31
+Perak,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,269.5,202.0,330.5,216.0,,2026-12-31
+Perak,B,Recent weekday average,1,2027-01-01,2027-01-07,242.9,182.8,313.0,216.0,,2026-12-31
+Perak,B,Recent weekday average,2,2027-01-08,2027-01-14,242.9,181.8,313.3,216.0,,2026-12-31
+Perak,B,Same weekday last week,1,2027-01-01,2027-01-07,244.0,144.0,346.0,216.0,,2026-12-31
+Perak,B,Same weekday last week,2,2027-01-08,2027-01-14,244.0,159.0,336.0,216.0,,2026-12-31
+Perak,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,387.5,282.6,473.6,337.0,,2026-12-31
+Perak,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,418.0,311.2,502.7,337.0,,2026-12-31
+Perak,O,Recent weekday average,1,2027-01-01,2027-01-07,377.2,290.2,468.0,337.0,,2026-12-31
+Perak,O,Recent weekday average,2,2027-01-08,2027-01-14,377.2,286.4,469.6,337.0,,2026-12-31
+Perak,O,Same weekday last week,1,2027-01-01,2027-01-07,419.0,282.0,557.0,337.0,,2026-12-31
+Perak,O,Same weekday last week,2,2027-01-08,2027-01-14,419.0,288.0,567.0,337.0,,2026-12-31
+Pulau Pinang,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,204.3,165.5,248.0,189.0,,2026-12-31
+Pulau Pinang,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,229.7,190.2,272.1,189.0,,2026-12-31
+Pulau Pinang,A,Recent weekday average,1,2027-01-01,2027-01-07,207.4,168.3,259.1,189.0,,2026-12-31
+Pulau Pinang,A,Recent weekday average,2,2027-01-08,2027-01-14,207.4,168.9,259.0,189.0,,2026-12-31
+Pulau Pinang,A,Same weekday last week,1,2027-01-01,2027-01-07,234.0,176.0,304.0,189.0,,2026-12-31
+Pulau Pinang,A,Same weekday last week,2,2027-01-08,2027-01-14,234.0,163.0,310.0,189.0,,2026-12-31
+Pulau Pinang,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,55.1,39.4,68.0,47.0,,2026-12-31
+Pulau Pinang,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,59.3,44.6,72.1,47.0,,2026-12-31
+Pulau Pinang,AB,Recent weekday average,1,2027-01-01,2027-01-07,52.9,36.8,69.0,47.0,,2026-12-31
+Pulau Pinang,AB,Recent weekday average,2,2027-01-08,2027-01-14,52.9,37.3,69.3,47.0,,2026-12-31
+Pulau Pinang,AB,Same weekday last week,1,2027-01-01,2027-01-07,53.0,34.0,73.0,47.0,,2026-12-31
+Pulau Pinang,AB,Same weekday last week,2,2027-01-08,2027-01-14,53.0,32.0,77.0,47.0,,2026-12-31
+Pulau Pinang,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,223.0,172.2,258.2,200.7,,2026-12-31
+Pulau Pinang,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,249.1,196.4,286.6,200.7,,2026-12-31
+Pulau Pinang,B,Recent weekday average,1,2027-01-01,2027-01-07,225.1,176.4,279.2,200.7,,2026-12-31
+Pulau Pinang,B,Recent weekday average,2,2027-01-08,2027-01-14,225.1,175.7,279.8,200.7,,2026-12-31
+Pulau Pinang,B,Same weekday last week,1,2027-01-01,2027-01-07,250.0,179.0,316.0,200.7,,2026-12-31
+Pulau Pinang,B,Same weekday last week,2,2027-01-08,2027-01-14,250.0,173.0,335.0,200.7,,2026-12-31
+Pulau Pinang,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,357.4,276.7,431.1,315.0,,2026-12-31
+Pulau Pinang,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,384.8,302.8,459.9,315.0,,2026-12-31
+Pulau Pinang,O,Recent weekday average,1,2027-01-01,2027-01-07,351.6,278.6,436.3,315.0,,2026-12-31
+Pulau Pinang,O,Recent weekday average,2,2027-01-08,2027-01-14,351.6,278.6,438.3,315.0,,2026-12-31
+Pulau Pinang,O,Same weekday last week,1,2027-01-01,2027-01-07,369.0,271.0,480.0,315.0,,2026-12-31
+Pulau Pinang,O,Same weekday last week,2,2027-01-08,2027-01-14,369.0,258.0,492.0,315.0,,2026-12-31
+Sabah,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,154.1,99.5,203.1,147.0,,2026-12-31
+Sabah,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,174.6,120.2,223.9,147.0,,2026-12-31
+Sabah,A,Recent weekday average,1,2027-01-01,2027-01-07,172.9,115.7,229.9,147.0,,2026-12-31
+Sabah,A,Recent weekday average,2,2027-01-08,2027-01-14,172.9,115.6,230.6,147.0,,2026-12-31
+Sabah,A,Same weekday last week,1,2027-01-01,2027-01-07,133.0,65.0,213.0,147.0,Watch,2026-12-31
+Sabah,A,Same weekday last week,2,2027-01-08,2027-01-14,133.0,57.0,217.0,147.0,Watch,2026-12-31
+Sabah,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,31.9,12.5,52.7,29.0,,2026-12-31
+Sabah,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,35.4,15.2,56.5,29.0,,2026-12-31
+Sabah,AB,Recent weekday average,1,2027-01-01,2027-01-07,36.9,18.7,59.4,29.0,,2026-12-31
+Sabah,AB,Recent weekday average,2,2027-01-08,2027-01-14,36.9,18.6,60.4,29.0,,2026-12-31
+Sabah,AB,Same weekday last week,1,2027-01-01,2027-01-07,18.0,0.0,45.0,29.0,Watch,2026-12-31
+Sabah,AB,Same weekday last week,2,2027-01-08,2027-01-14,18.0,0.0,43.0,29.0,Watch,2026-12-31
+Sabah,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,171.2,107.4,224.7,156.0,,2026-12-31
+Sabah,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,191.7,125.6,248.4,156.0,,2026-12-31
+Sabah,B,Recent weekday average,1,2027-01-01,2027-01-07,185.0,119.0,251.7,156.0,,2026-12-31
+Sabah,B,Recent weekday average,2,2027-01-08,2027-01-14,185.0,120.2,251.7,156.0,,2026-12-31
+Sabah,B,Same weekday last week,1,2027-01-01,2027-01-07,159.0,86.0,239.0,156.0,,2026-12-31
+Sabah,B,Same weekday last week,2,2027-01-08,2027-01-14,159.0,73.0,260.0,156.0,,2026-12-31
+Sabah,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,347.4,232.2,441.4,320.0,,2026-12-31
+Sabah,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,392.7,277.1,486.6,320.0,,2026-12-31
+Sabah,O,Recent weekday average,1,2027-01-01,2027-01-07,373.3,251.5,498.0,320.0,,2026-12-31
+Sabah,O,Recent weekday average,2,2027-01-08,2027-01-14,373.3,257.3,501.2,320.0,,2026-12-31
+Sabah,O,Same weekday last week,1,2027-01-01,2027-01-07,339.0,206.0,499.0,320.0,,2026-12-31
+Sabah,O,Same weekday last week,2,2027-01-08,2027-01-14,339.0,172.0,543.0,320.0,,2026-12-31
+Sarawak,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,198.1,157.0,238.9,177.0,,2026-12-31
+Sarawak,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,202.3,161.5,243.2,177.0,,2026-12-31
+Sarawak,A,Recent weekday average,1,2027-01-01,2027-01-07,193.4,145.3,245.1,177.0,,2026-12-31
+Sarawak,A,Recent weekday average,2,2027-01-08,2027-01-14,193.4,144.4,246.2,177.0,,2026-12-31
+Sarawak,A,Same weekday last week,1,2027-01-01,2027-01-07,148.0,84.0,208.0,177.0,Watch,2026-12-31
+Sarawak,A,Same weekday last week,2,2027-01-08,2027-01-14,148.0,66.0,232.0,177.0,Watch,2026-12-31
+Sarawak,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,50.0,37.4,68.6,44.0,,2026-12-31
+Sarawak,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,52.1,39.2,70.9,44.0,,2026-12-31
+Sarawak,AB,Recent weekday average,1,2027-01-01,2027-01-07,50.7,34.8,71.4,44.0,,2026-12-31
+Sarawak,AB,Recent weekday average,2,2027-01-08,2027-01-14,50.7,34.6,71.4,44.0,,2026-12-31
+Sarawak,AB,Same weekday last week,1,2027-01-01,2027-01-07,31.0,8.0,55.0,44.0,Watch,2026-12-31
+Sarawak,AB,Same weekday last week,2,2027-01-08,2027-01-14,31.0,3.0,58.0,44.0,Watch,2026-12-31
+Sarawak,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,242.1,191.1,292.0,208.0,,2026-12-31
+Sarawak,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,238.8,185.6,289.3,208.0,,2026-12-31
+Sarawak,B,Recent weekday average,1,2027-01-01,2027-01-07,229.1,170.5,299.8,208.0,,2026-12-31
+Sarawak,B,Recent weekday average,2,2027-01-08,2027-01-14,229.1,169.1,299.1,208.0,,2026-12-31
+Sarawak,B,Same weekday last week,1,2027-01-01,2027-01-07,166.0,86.0,237.0,208.0,Watch,2026-12-31
+Sarawak,B,Same weekday last week,2,2027-01-08,2027-01-14,166.0,62.0,266.0,208.0,Watch,2026-12-31
+Sarawak,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,347.6,271.4,414.5,308.0,,2026-12-31
+Sarawak,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,349.4,274.0,415.1,308.0,,2026-12-31
+Sarawak,O,Recent weekday average,1,2027-01-01,2027-01-07,334.9,258.5,427.0,308.0,,2026-12-31
+Sarawak,O,Recent weekday average,2,2027-01-08,2027-01-14,334.9,258.2,425.2,308.0,,2026-12-31
+Sarawak,O,Same weekday last week,1,2027-01-01,2027-01-07,259.0,150.0,371.0,308.0,Watch,2026-12-31
+Sarawak,O,Same weekday last week,2,2027-01-08,2027-01-14,259.0,125.0,419.0,308.0,Watch,2026-12-31
+Selangor,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,150.3,106.7,190.8,135.0,,2026-12-31
+Selangor,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,157.7,112.9,197.0,135.0,,2026-12-31
+Selangor,A,Recent weekday average,1,2027-01-01,2027-01-07,150.0,112.5,198.8,135.0,,2026-12-31
+Selangor,A,Recent weekday average,2,2027-01-08,2027-01-14,150.0,113.5,199.1,135.0,,2026-12-31
+Selangor,A,Same weekday last week,1,2027-01-01,2027-01-07,207.0,139.0,280.0,135.0,,2026-12-31
+Selangor,A,Same weekday last week,2,2027-01-08,2027-01-14,207.0,156.0,265.0,135.0,,2026-12-31
+Selangor,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,31.2,14.7,46.2,27.0,,2026-12-31
+Selangor,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,32.5,15.0,47.5,27.0,,2026-12-31
+Selangor,AB,Recent weekday average,1,2027-01-01,2027-01-07,33.1,16.0,50.9,27.0,,2026-12-31
+Selangor,AB,Recent weekday average,2,2027-01-08,2027-01-14,33.1,15.8,50.9,27.0,,2026-12-31
+Selangor,AB,Same weekday last week,1,2027-01-01,2027-01-07,9.0,0.0,29.0,27.0,Watch,2026-12-31
+Selangor,AB,Same weekday last week,2,2027-01-08,2027-01-14,9.0,0.0,34.0,27.0,Watch,2026-12-31
+Selangor,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,167.6,122.2,207.0,150.0,,2026-12-31
+Selangor,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,174.9,127.3,214.6,150.0,,2026-12-31
+Selangor,B,Recent weekday average,1,2027-01-01,2027-01-07,169.0,134.5,219.3,150.0,,2026-12-31
+Selangor,B,Recent weekday average,2,2027-01-08,2027-01-14,169.0,136.4,219.7,150.0,,2026-12-31
+Selangor,B,Same weekday last week,1,2027-01-01,2027-01-07,209.0,140.0,280.0,150.0,,2026-12-31
+Selangor,B,Same weekday last week,2,2027-01-08,2027-01-14,209.0,154.0,270.0,150.0,,2026-12-31
+Selangor,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,263.1,195.4,328.3,239.0,,2026-12-31
+Selangor,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,268.1,193.7,333.1,239.0,,2026-12-31
+Selangor,O,Recent weekday average,1,2027-01-01,2027-01-07,263.4,209.9,350.3,239.0,,2026-12-31
+Selangor,O,Recent weekday average,2,2027-01-08,2027-01-14,263.4,210.7,351.3,239.0,,2026-12-31
+Selangor,O,Same weekday last week,1,2027-01-01,2027-01-07,315.0,201.0,446.0,239.0,,2026-12-31
+Selangor,O,Same weekday last week,2,2027-01-08,2027-01-14,315.0,223.0,409.0,239.0,,2026-12-31
+Terengganu,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,101.5,77.0,136.3,87.0,,2026-12-31
+Terengganu,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,102.2,78.1,138.4,87.0,,2026-12-31
+Terengganu,A,Recent weekday average,1,2027-01-01,2027-01-07,101.2,79.2,146.2,87.0,,2026-12-31
+Terengganu,A,Recent weekday average,2,2027-01-08,2027-01-14,101.2,79.1,147.1,87.0,,2026-12-31
+Terengganu,A,Same weekday last week,1,2027-01-01,2027-01-07,106.0,62.0,148.0,87.0,,2026-12-31
+Terengganu,A,Same weekday last week,2,2027-01-08,2027-01-14,106.0,49.0,165.0,87.0,,2026-12-31
+Terengganu,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,29.2,20.5,39.8,25.0,,2026-12-31
+Terengganu,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,28.7,19.6,38.6,25.0,,2026-12-31
+Terengganu,AB,Recent weekday average,1,2027-01-01,2027-01-07,29.1,20.2,42.2,25.0,,2026-12-31
+Terengganu,AB,Recent weekday average,2,2027-01-08,2027-01-14,29.1,20.1,42.0,25.0,,2026-12-31
+Terengganu,AB,Same weekday last week,1,2027-01-01,2027-01-07,25.0,10.0,39.0,25.0,,2026-12-31
+Terengganu,AB,Same weekday last week,2,2027-01-08,2027-01-14,25.0,8.0,41.0,25.0,,2026-12-31
+Terengganu,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,113.1,83.9,147.7,98.0,,2026-12-31
+Terengganu,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,114.9,84.3,150.2,98.0,,2026-12-31
+Terengganu,B,Recent weekday average,1,2027-01-01,2027-01-07,113.8,89.6,160.6,98.0,,2026-12-31
+Terengganu,B,Recent weekday average,2,2027-01-08,2027-01-14,113.8,89.0,160.8,98.0,,2026-12-31
+Terengganu,B,Same weekday last week,1,2027-01-01,2027-01-07,117.0,74.0,159.0,98.0,,2026-12-31
+Terengganu,B,Same weekday last week,2,2027-01-08,2027-01-14,117.0,57.0,173.0,98.0,,2026-12-31
+Terengganu,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,170.4,132.3,226.7,149.0,,2026-12-31
+Terengganu,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,168.5,130.5,226.3,149.0,,2026-12-31
+Terengganu,O,Recent weekday average,1,2027-01-01,2027-01-07,167.7,131.8,235.6,149.0,,2026-12-31
+Terengganu,O,Recent weekday average,2,2027-01-08,2027-01-14,167.7,130.5,236.0,149.0,,2026-12-31
+Terengganu,O,Same weekday last week,1,2027-01-01,2027-01-07,151.0,94.0,220.0,149.0,,2026-12-31
+Terengganu,O,Same weekday last week,2,2027-01-08,2027-01-14,151.0,75.0,235.0,149.0,,2026-12-31
+W.P. Kuala Lumpur,A,Gradient-boosted trees,1,2027-01-01,2027-01-07,987.3,817.7,1134.3,941.0,,2026-12-31
+W.P. Kuala Lumpur,A,Gradient-boosted trees,2,2027-01-08,2027-01-14,1064.7,899.7,1206.2,941.0,,2026-12-31
+W.P. Kuala Lumpur,A,Recent weekday average,1,2027-01-01,2027-01-07,1004.1,839.2,1229.7,941.0,,2026-12-31
+W.P. Kuala Lumpur,A,Recent weekday average,2,2027-01-08,2027-01-14,1004.1,835.8,1235.1,941.0,,2026-12-31
+W.P. Kuala Lumpur,A,Same weekday last week,1,2027-01-01,2027-01-07,1052.0,833.0,1266.0,941.0,,2026-12-31
+W.P. Kuala Lumpur,A,Same weekday last week,2,2027-01-08,2027-01-14,1052.0,801.0,1292.0,941.0,,2026-12-31
+W.P. Kuala Lumpur,AB,Gradient-boosted trees,1,2027-01-01,2027-01-07,219.4,123.8,277.3,194.7,,2026-12-31
+W.P. Kuala Lumpur,AB,Gradient-boosted trees,2,2027-01-08,2027-01-14,228.4,119.8,290.4,194.7,,2026-12-31
+W.P. Kuala Lumpur,AB,Recent weekday average,1,2027-01-01,2027-01-07,204.0,86.4,268.8,194.7,,2026-12-31
+W.P. Kuala Lumpur,AB,Recent weekday average,2,2027-01-08,2027-01-14,204.0,86.0,268.7,194.7,,2026-12-31
+W.P. Kuala Lumpur,AB,Same weekday last week,1,2027-01-01,2027-01-07,221.0,125.0,331.0,194.7,,2026-12-31
+W.P. Kuala Lumpur,AB,Same weekday last week,2,2027-01-08,2027-01-14,221.0,73.0,370.0,194.7,,2026-12-31
+W.P. Kuala Lumpur,B,Gradient-boosted trees,1,2027-01-01,2027-01-07,1060.5,894.0,1222.9,1007.0,,2026-12-31
+W.P. Kuala Lumpur,B,Gradient-boosted trees,2,2027-01-08,2027-01-14,1140.4,978.9,1300.9,1007.0,,2026-12-31
+W.P. Kuala Lumpur,B,Recent weekday average,1,2027-01-01,2027-01-07,1077.2,893.4,1305.9,1007.0,,2026-12-31
+W.P. Kuala Lumpur,B,Recent weekday average,2,2027-01-08,2027-01-14,1077.2,890.8,1316.8,1007.0,,2026-12-31
+W.P. Kuala Lumpur,B,Same weekday last week,1,2027-01-01,2027-01-07,1107.0,893.0,1348.0,1007.0,,2026-12-31
+W.P. Kuala Lumpur,B,Same weekday last week,2,2027-01-08,2027-01-14,1107.0,842.0,1398.0,1007.0,,2026-12-31
+W.P. Kuala Lumpur,O,Gradient-boosted trees,1,2027-01-01,2027-01-07,1751.6,1518.7,1987.3,1598.0,,2026-12-31
+W.P. Kuala Lumpur,O,Gradient-boosted trees,2,2027-01-08,2027-01-14,1768.0,1549.8,2028.7,1598.0,,2026-12-31
+W.P. Kuala Lumpur,O,Recent weekday average,1,2027-01-01,2027-01-07,1703.8,1428.1,2048.3,1598.0,,2026-12-31
+W.P. Kuala Lumpur,O,Recent weekday average,2,2027-01-08,2027-01-14,1703.8,1423.0,2054.2,1598.0,,2026-12-31
+W.P. Kuala Lumpur,O,Same weekday last week,1,2027-01-01,2027-01-07,1792.0,1457.0,2166.0,1598.0,,2026-12-31
+W.P. Kuala Lumpur,O,Same weekday last week,2,2027-01-08,2027-01-14,1792.0,1408.0,2170.0,1598.0,,2026-12-31
